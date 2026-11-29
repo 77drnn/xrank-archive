@@ -1529,9 +1529,10 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
-  "latest_archive_day": "2026-11-27",
+  "latest_archive_day": "2026-11-28",
   "backfill_started": true,
   "backfill_complete": true,
   "history_format_version": 2
