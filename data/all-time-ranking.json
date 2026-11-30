@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T00:05:03Z",
+  "generated_at": "2026-11-30T08:03:52Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39017,
+    "total_players": 39027,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -971,6 +971,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:qsr2eovtnpjvc7hjanmm",
+        "name": "Remakun",
+        "name_at_record": "Remakun",
+        "rank": 1,
+        "rank_at_record": 1,
+        "x_power": 3787.6,
+        "weapon": "Splattershot",
+        "name_id": "1257",
+        "rule": "rainmaker",
+        "season": "p-17",
+        "at": "2026-11-29T23:22:36Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:asjrh33t4kj6kpydsnmm",
         "name": "めった",
         "name_at_record": "ss_めた",
@@ -1317,7 +1332,7 @@
       },
       {
         "player_key": "uid:qabpfovesrnzgajgsnmm",
-        "name": "41",
+        "name": "つきあかりのみち",
         "name_at_record": "さとちゃんねる",
         "rank": 4,
         "rank_at_record": 4,
@@ -1448,21 +1463,6 @@
         "season": "p-16",
         "at": "2026-09-01T07:20:41Z",
         "date": "2026-09-01",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qsr2eovtnpjvc7hjanmm",
-        "name": "Remakun",
-        "name_at_record": "Remakun",
-        "rank": 1,
-        "rank_at_record": 1,
-        "x_power": 3699.8,
-        "weapon": "Splattershot",
-        "name_id": "1257",
-        "rule": "rainmaker",
-        "season": "p-17",
-        "at": "2026-11-28T03:23:00Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -1782,7 +1782,7 @@
       },
       {
         "player_key": "uid:q4uom3jeoznmomhhanmm",
-        "name": "ダークドレアム",
+        "name": "yae",
         "name_at_record": "やえち",
         "rank": 4,
         "rank_at_record": 4,
@@ -2231,6 +2231,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:qkbtewhrhz5ttgd4qocn",
+        "name": "ぱわーオブらぶ",
+        "name_at_record": "ぱわーオブらぶ",
+        "rank": 6,
+        "rank_at_record": 6,
+        "x_power": 3609.7,
+        "weapon": "Ballpoint Splatling",
+        "name_id": "1267",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T11:22:15Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:qnq6rmjgfmogcx52gomm",
         "name": "れもんてぃー",
         "name_at_record": "れもんてぃーようつべ",
@@ -2391,8 +2406,8 @@
         "name_id": "2593",
         "rule": "splatzones",
         "season": "p-17",
-        "at": "2026-11-28T18:21:57Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:09Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -2513,21 +2528,6 @@
         "season": "p-6",
         "at": "2024-02-28T06:21:24Z",
         "date": "2024-02-28",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qkbtewhrhz5ttgd4qocn",
-        "name": "おいしい",
-        "name_at_record": "クーゲルシュライバー",
-        "rank": 9,
-        "rank_at_record": 9,
-        "x_power": 3575.1,
-        "weapon": "Ballpoint Splatling",
-        "name_id": "4867",
-        "rule": "splatzones",
-        "season": "p-16",
-        "at": "2026-09-01T07:20:41Z",
-        "date": "2026-09-01",
         "source": "archive"
       },
       {
@@ -3432,7 +3432,7 @@
       },
       {
         "player_key": "uid:autmh33t4kj6k7kmonmm",
-        "name": "ねむい",
+        "name": "みずいろ",
         "name_at_record": "みず~",
         "rank": 4,
         "rank_at_record": 4,
@@ -3546,8 +3546,8 @@
         "name_id": "7233a",
         "rule": "rainmaker",
         "season": "p-17",
-        "at": "2026-11-28T00:22:47Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:34Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -3651,8 +3651,8 @@
         "name_id": "2378",
         "rule": "clamblitz",
         "season": "p-17",
-        "at": "2026-11-28T00:22:31Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:21Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -3696,8 +3696,8 @@
         "name_id": "2419",
         "rule": "rainmaker",
         "season": "p-17",
-        "at": "2026-11-28T00:22:47Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:34Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -3791,6 +3791,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:a5hcc7hsinmd6dcliiom",
+        "name": "ヒーロー！",
+        "name_at_record": "ヒーロー！",
+        "rank": 3,
+        "rank_at_record": 3,
+        "x_power": 3502.9,
+        "weapon": "Dynamo Roller",
+        "name_id": "3088",
+        "rule": "clamblitz",
+        "season": "p-17",
+        "at": "2026-11-29T10:22:18Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:aqcuuox6afilfyxsnnmm",
         "name": "じんぎかいほう",
         "name_at_record": "ファルキングもつなべ",
@@ -3848,6 +3863,21 @@
         "season": "p-14",
         "at": "2026-03-02T04:21:25Z",
         "date": "2026-03-02",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:a7p2aatzqusrostlcnmm",
+        "name": "ナナツカゼ",
+        "name_at_record": "ナナツカゼ",
+        "rank": 12,
+        "rank_at_record": 12,
+        "x_power": 3500.1,
+        "weapon": "Explosher",
+        "name_id": "3084",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T20:22:00Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -3953,21 +3983,6 @@
         "season": "p-16",
         "at": "2026-08-28T00:20:44Z",
         "date": "2026-08-28",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:a5hcc7hsinmd6dcliiom",
-        "name": "ヒーロー！",
-        "name_at_record": "ヒーロー！",
-        "rank": 3,
-        "rank_at_record": 3,
-        "x_power": 3492.9,
-        "weapon": "Dynamo Roller",
-        "name_id": "3088",
-        "rule": "clamblitz",
-        "season": "p-17",
-        "at": "2026-11-28T00:22:31Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -4251,8 +4266,8 @@
         "name_id": "8030",
         "rule": "rainmaker",
         "season": "p-17",
-        "at": "2026-11-28T04:22:51Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:34Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -4328,6 +4343,21 @@
         "season": "p-7",
         "at": "2024-05-30T17:21:23Z",
         "date": "2024-05-30",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:ajgwwd4vm44hxic7pnmm",
+        "name": "しゃー",
+        "name_at_record": "しゃー",
+        "rank": 15,
+        "rank_at_record": 15,
+        "x_power": 3477.3,
+        "weapon": "Splash-o-matic",
+        "name_id": "2502",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T11:22:15Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -4512,7 +4542,7 @@
       },
       {
         "player_key": "uid:qf74hxsyk5ufq6mspnmm",
-        "name": "いんたい",
+        "name": "やみおちがんこちゃん",
         "name_at_record": "やみおちがんこちゃん",
         "rank": 5,
         "rank_at_record": 5,
@@ -4733,6 +4763,21 @@
         "season": "p-8",
         "at": "2024-08-31T03:21:38Z",
         "date": "2024-08-31",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qxkusxcultmuss6jenmm",
+        "name": "トゲキッス",
+        "name_at_record": "トゲキッス",
+        "rank": 16,
+        "rank_at_record": 16,
+        "x_power": 3460.2,
+        "weapon": "Tenta Sorella Brella",
+        "name_id": "1536",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T20:22:00Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -5051,21 +5096,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:ajgwwd4vm44hxic7pnmm",
-        "name": "しゃー",
-        "name_at_record": "しゃー",
-        "rank": 15,
-        "rank_at_record": 15,
-        "x_power": 3447.3,
-        "weapon": "Splash-o-matic",
-        "name_id": "2502",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-28T17:22:03Z",
-        "date": "2026-11-28",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:qeztmpursmipaga6mncn",
         "name": "むくわれない",
         "name_at_record": "ι",
@@ -5307,7 +5337,7 @@
       },
       {
         "player_key": "uid:azs25noclwmkrbj2pdqm",
-        "name": "きゃぴ",
+        "name": "きらら",
         "name_at_record": "Minun-γ",
         "rank": 28,
         "rank_at_record": 28,
@@ -5378,21 +5408,6 @@
         "season": "p-8",
         "at": "2024-08-30T10:21:24Z",
         "date": "2024-08-30",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:a7p2aatzqusrostlcnmm",
-        "name": "ナナツカゼ",
-        "name_at_record": "ナナツカゼ",
-        "rank": 17,
-        "rank_at_record": 17,
-        "x_power": 3436.6,
-        "weapon": "Explosher",
-        "name_id": "3084",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-28T18:21:57Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -5783,6 +5798,21 @@
         "season": "p-6",
         "at": "2024-02-29T13:21:25Z",
         "date": "2024-02-29",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qzacypsazn3uis65jnmm",
+        "name": "くあっどつかい",
+        "name_at_record": "くあっどつかい",
+        "rank": 18,
+        "rank_at_record": 18,
+        "x_power": 3421.8,
+        "weapon": "Dark Tetra Dualies",
+        "name_id": "1735",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T12:22:05Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -6251,21 +6281,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:qxkusxcultmuss6jenmm",
-        "name": "トゲキッス",
-        "name_at_record": "トゲキッス",
-        "rank": 11,
-        "rank_at_record": 11,
-        "x_power": 3409.1,
-        "weapon": "Tenta Sorella Brella",
-        "name_id": "1536",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-23T06:22:02Z",
-        "date": "2026-11-23",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:ahei5hnfm3yy653gzzgn",
         "name": "Lads",
         "name_at_record": "Lads",
@@ -6327,7 +6342,7 @@
       },
       {
         "player_key": "uid:qqqghmsq5cfs7k56fomm",
-        "name": "ふうた",
+        "name": "Psyduck",
         "name_at_record": "パステル　ドリーム",
         "rank": 31,
         "rank_at_record": 31,
@@ -6458,6 +6473,21 @@
         "season": "p-6",
         "at": "2024-02-16T06:21:54Z",
         "date": "2024-02-16",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:advtn3umrfntlngnonmm",
+        "name": ":)",
+        "name_at_record": ":)",
+        "rank": 21,
+        "rank_at_record": 21,
+        "x_power": 3406.1,
+        "weapon": "Bamboozler 14 Mk II",
+        "name_id": "1225",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T20:22:00Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -6653,6 +6683,21 @@
         "season": "p-10",
         "at": "2025-02-25T06:20:36Z",
         "date": "2025-02-25",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:ayipajx7ygk4plmsknmm",
+        "name": "たちうおwドラゴン",
+        "name_at_record": "たちうおwドラゴン",
+        "rank": 13,
+        "rank_at_record": 13,
+        "x_power": 3400.1,
+        "weapon": "Splattershot",
+        "name_id": "9105",
+        "rule": "towercontrol",
+        "season": "p-17",
+        "at": "2026-11-29T22:22:47Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -6957,7 +7002,7 @@
       },
       {
         "player_key": "uid:q5xsxx4hwqm2difbw6om",
-        "name": "インフィニティ",
+        "name": "れもん",
         "name_at_record": "れもん",
         "rank": 12,
         "rank_at_record": 12,
@@ -7148,6 +7193,21 @@
         "season": "p-6",
         "at": "2024-02-19T00:21:51Z",
         "date": "2024-02-19",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:ab4cmx5yfk4lrvwexomm",
+        "name": "Parallax",
+        "name_at_record": "Parallax",
+        "rank": 25,
+        "rank_at_record": 25,
+        "x_power": 3383.7,
+        "weapon": "Mint Decavitator",
+        "name_id": "1914",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T21:22:06Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -7376,6 +7436,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:ax3h6vfrlqdmcogornmm",
+        "name": "x▼x",
+        "name_at_record": "x▼x",
+        "rank": 16,
+        "rank_at_record": 16,
+        "x_power": 3376.7,
+        "weapon": "E-liter 4K Scope",
+        "name_id": "2166",
+        "rule": "towercontrol",
+        "season": "p-17",
+        "at": "2026-11-29T01:23:15Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:a7j6i4kdafo5zm5hanmm",
         "name": "グランフェンリル",
         "name_at_record": "Pamela",
@@ -7403,6 +7478,21 @@
         "season": "p-7",
         "at": "2024-05-21T00:21:43Z",
         "date": "2024-05-21",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:a4dyt3x76psxpslmspmm",
+        "name": "ごぼう",
+        "name_at_record": "ごぼう",
+        "rank": 28,
+        "rank_at_record": 28,
+        "x_power": 3375.8,
+        "weapon": "Dread Wringer",
+        "name_id": "9720",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T19:22:08Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -7598,21 +7688,6 @@
         "season": "p-8",
         "at": "2024-08-16T00:22:19Z",
         "date": "2024-08-16",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:ax3h6vfrlqdmcogornmm",
-        "name": "x▼x",
-        "name_at_record": "x▼x",
-        "rank": 16,
-        "rank_at_record": 16,
-        "x_power": 3373.0,
-        "weapon": "E-liter 4K Scope",
-        "name_id": "2166",
-        "rule": "towercontrol",
-        "season": "p-17",
-        "at": "2026-11-28T17:22:44Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -7823,6 +7898,21 @@
         "season": "p-14",
         "at": "2026-02-08T13:20:35Z",
         "date": "2026-02-08",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qhbjthnfmmqubrplo5fn",
+        "name": "　　ΩタコキングΩ",
+        "name_at_record": "　　ΩタコキングΩ",
+        "rank": 27,
+        "rank_at_record": 27,
+        "x_power": 3363.1,
+        "weapon": "Dark Tetra Dualies",
+        "name_id": "1319",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T11:22:15Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -8156,21 +8246,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:ab4cmx5yfk4lrvwexomm",
-        "name": "Parallax",
-        "name_at_record": "ANDORXOR",
-        "rank": 23,
-        "rank_at_record": 23,
-        "x_power": 3359.1,
-        "weapon": "Mint Decavitator",
-        "name_id": "6494",
-        "rule": "splatzones",
-        "season": "p-13",
-        "at": "2025-11-29T11:20:43Z",
-        "date": "2025-11-29",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:qbwytnetciafaheeknmm",
         "name": "unknown",
         "name_at_record": "ne-san",
@@ -8396,18 +8471,18 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:a4dyt3x76psxpslmspmm",
-        "name": "ごぼう",
-        "name_at_record": "ごぼう",
-        "rank": 27,
-        "rank_at_record": 27,
-        "x_power": 3353.5,
-        "weapon": "Dread Wringer",
-        "name_id": "9720",
+        "player_key": "uid:ahijrmjgfmogchshanmm",
+        "name": "でんき",
+        "name_at_record": "でんき",
+        "rank": 31,
+        "rank_at_record": 31,
+        "x_power": 3354.1,
+        "weapon": "Sorella Brella",
+        "name_id": "1616",
         "rule": "splatzones",
         "season": "p-17",
-        "at": "2026-11-28T10:22:05Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T21:22:06Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -8603,21 +8678,6 @@
         "season": "p-7",
         "at": "2024-05-31T13:21:27Z",
         "date": "2024-05-31",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:advtn3umrfntlngnonmm",
-        "name": ":)",
-        "name_at_record": "しえるにゃーく",
-        "rank": 40,
-        "rank_at_record": 40,
-        "x_power": 3347.1,
-        "weapon": "Bamboozler 14 Mk II",
-        "name_id": "2405",
-        "rule": "splatzones",
-        "season": "p-14",
-        "at": "2026-02-27T15:20:42Z",
-        "date": "2026-02-27",
         "source": "archive"
       },
       {
@@ -9021,8 +9081,8 @@
         "name_id": "1160",
         "rule": "rainmaker",
         "season": "p-17",
-        "at": "2026-11-28T19:22:20Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:34Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -9461,21 +9521,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:qzacypsazn3uis65jnmm",
-        "name": "くあっどつかい",
-        "name_at_record": "くあっどつかい",
-        "rank": 26,
-        "rank_at_record": 26,
-        "x_power": 3331.0,
-        "weapon": "Dark Tetra Dualies",
-        "name_id": "1735",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-26T00:22:06Z",
-        "date": "2026-11-26",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:qyo7kzvwvc27i3yianmm",
         "name": "まゆしき",
         "name_at_record": "∴∵∴まゆしき∵∴∵",
@@ -9743,21 +9788,6 @@
         "season": "p-6",
         "at": "2024-02-15T17:21:26Z",
         "date": "2024-02-15",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qhbjthnfmmqubrplo5fn",
-        "name": "　　ΩタコキングΩ",
-        "name_at_record": "Doraken",
-        "rank": 7,
-        "rank_at_record": 7,
-        "x_power": 3326.6,
-        "weapon": "Dark Tetra Dualies",
-        "name_id": "2342",
-        "rule": "splatzones",
-        "season": "p-15",
-        "at": "2026-04-10T17:20:42Z",
-        "date": "2026-04-10",
         "source": "archive"
       },
       {
@@ -10302,7 +10332,7 @@
       },
       {
         "player_key": "uid:qm6ub72jhu3nazybgnmm",
-        "name": "Nighthawks",
+        "name": "あ",
         "name_at_record": "Nighthawks",
         "rank": 20,
         "rank_at_record": 20,
@@ -11021,6 +11051,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:az5cq4fg2zhsvishgeqm",
+        "name": "はかいしんチ=ギウテ",
+        "name_at_record": "はかいしんチ=ギウテ",
+        "rank": 38,
+        "rank_at_record": 38,
+        "x_power": 3311.5,
+        "weapon": "Dapple Dualies Nouveau",
+        "name_id": "1324",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T12:22:05Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:aidezru4xn5nndaxonmm",
         "name": "おこちゃまランチ",
         "name_at_record": "ハルハルンルン",
@@ -11138,21 +11183,6 @@
         "season": "p-8",
         "at": "2024-08-26T21:21:48Z",
         "date": "2024-08-26",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:ayipajx7ygk4plmsknmm",
-        "name": "たちうおwドラゴン",
-        "name_at_record": "たちうおwドラゴン",
-        "rank": 19,
-        "rank_at_record": 19,
-        "x_power": 3309.6,
-        "weapon": ".52 Gal Deco",
-        "name_id": "9105",
-        "rule": "towercontrol",
-        "season": "p-17",
-        "at": "2026-11-28T16:22:50Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -11513,21 +11543,6 @@
         "season": "p-6",
         "at": "2024-02-29T19:21:22Z",
         "date": "2024-02-29",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:ahijrmjgfmogchshanmm",
-        "name": "でんき",
-        "name_at_record": "でんるーん",
-        "rank": 33,
-        "rank_at_record": 33,
-        "x_power": 3305.4,
-        "weapon": "Sorella Brella",
-        "name_id": "2127",
-        "rule": "splatzones",
-        "season": "p-15",
-        "at": "2026-05-28T10:20:38Z",
-        "date": "2026-05-28",
         "source": "archive"
       },
       {
@@ -12792,7 +12807,7 @@
       },
       {
         "player_key": "uid:aopaham6r5acp2u6qnmm",
-        "name": "Try again.",
+        "name": "いツキミにあえるかな",
         "name_at_record": "Try again.",
         "rank": 46,
         "rank_at_record": 46,
@@ -12852,7 +12867,7 @@
       },
       {
         "player_key": "uid:qfewu5pa65u3tbxulxmm",
-        "name": "へずまようつべ",
+        "name": "EXILE",
         "name_at_record": "サンビスカス",
         "rank": 100,
         "rank_at_record": 100,
@@ -13601,21 +13616,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:az5cq4fg2zhsvishgeqm",
-        "name": "はかいしんチ=ギウテ",
-        "name_at_record": "はかいしんチ=ギウテ",
-        "rank": 52,
-        "rank_at_record": 52,
-        "x_power": 3273.3,
-        "weapon": "Dapple Dualies Nouveau",
-        "name_id": "1324",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-28T18:21:57Z",
-        "date": "2026-11-28",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:q6qrn3umrfntlfuilnmm",
         "name": "コケコッコーちんブリ",
         "name_at_record": "ワキガです。",
@@ -13641,8 +13641,8 @@
         "name_id": "2314",
         "rule": "splatzones",
         "season": "p-17",
-        "at": "2026-11-28T19:21:55Z",
-        "date": "2026-11-28",
+        "at": "2026-11-29T00:22:09Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -13658,6 +13658,21 @@
         "season": "p-10",
         "at": "2025-02-03T00:20:39Z",
         "date": "2025-02-03",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:arahowbfmuupiy7gytkn",
+        "name": "tsumiki",
+        "name_at_record": "tsumiki",
+        "rank": 51,
+        "rank_at_record": 51,
+        "x_power": 3272.7,
+        "weapon": "Dark Tetra Dualies",
+        "name_id": "1879",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T05:22:10Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -14456,6 +14471,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:q3zmxccbaaoq4a2hsnmm",
+        "name": "*☆Nanami☆*",
+        "name_at_record": "*☆Nanami☆*",
+        "rank": 26,
+        "rank_at_record": 26,
+        "x_power": 3262.8,
+        "weapon": "Splat Charger",
+        "name_id": "1172",
+        "rule": "towercontrol",
+        "season": "p-17",
+        "at": "2026-11-29T14:22:42Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:acazsjbgz7xovwhianmm",
         "name": "IKZ_Hanfri",
         "name_at_record": "けんではへいわなんて",
@@ -14801,21 +14831,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:q3zmxccbaaoq4a2hsnmm",
-        "name": "*☆Nanami☆*",
-        "name_at_record": "*☆Nanami☆*",
-        "rank": 17,
-        "rank_at_record": 17,
-        "x_power": 3258.7,
-        "weapon": "Splat Charger",
-        "name_id": "1172",
-        "rule": "towercontrol",
-        "season": "p-15",
-        "at": "2026-05-17T07:20:37Z",
-        "date": "2026-05-17",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:q4lechkeaqrzh6xjb5pm",
         "name": "いずみ",
         "name_at_record": "いずみ",
@@ -14888,6 +14903,21 @@
         "season": "p-7",
         "at": "2024-05-26T00:22:19Z",
         "date": "2024-05-26",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:q2coxlrew23t7kq2rnmm",
+        "name": "くろまめ",
+        "name_at_record": "くろまめ",
+        "rank": 65,
+        "rank_at_record": 65,
+        "x_power": 3256.6,
+        "weapon": "Recycled Brella 24 Mk II",
+        "name_id": "22291",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T20:22:00Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -15173,6 +15203,21 @@
         "season": "p-7",
         "at": "2024-05-31T20:21:23Z",
         "date": "2024-05-31",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:a55um3jeoznmoukennmm",
+        "name": "らっきー",
+        "name_at_record": "らっきー",
+        "rank": 20,
+        "rank_at_record": 20,
+        "x_power": 3253.7,
+        "weapon": "N-ZAP '85",
+        "name_id": "1908",
+        "rule": "rainmaker",
+        "season": "p-17",
+        "at": "2026-11-29T23:22:36Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -15758,6 +15803,21 @@
         "season": "p-15",
         "at": "2026-05-08T03:20:36Z",
         "date": "2026-05-08",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qfpm5eb2l5zzjl4tonmm",
+        "name": "しゃんはいがに2",
+        "name_at_record": "しゃんはいがに2",
+        "rank": 28,
+        "rank_at_record": 28,
+        "x_power": 3247.1,
+        "weapon": "Dapple Dualies Nouveau",
+        "name_id": "9583",
+        "rule": "towercontrol",
+        "season": "p-17",
+        "at": "2026-11-29T13:22:57Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -16661,6 +16721,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:ao6slwjysqo22pouukym",
+        "name": "ゆ",
+        "name_at_record": "ゆ",
+        "rank": 33,
+        "rank_at_record": 33,
+        "x_power": 3239.0,
+        "weapon": "Rapid Blaster Pro Deco",
+        "name_id": "24621",
+        "rule": "towercontrol",
+        "season": "p-17",
+        "at": "2026-11-29T13:22:57Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:ar6g3ish266yxb7qbomm",
         "name": "ハコワレ",
         "name_at_record": "はいご",
@@ -16737,7 +16812,7 @@
       },
       {
         "player_key": "uid:qytblzvwvc27itq3enmm",
-        "name": "るる",
+        "name": "かなた",
         "name_at_record": "ぇる",
         "rank": 32,
         "rank_at_record": 32,
@@ -18011,6 +18086,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:as6gyf6l27c5kvy3eh2m",
+        "name": "モプD3300TV♪",
+        "name_at_record": "モプD3300TV♪",
+        "rank": 73,
+        "rank_at_record": 73,
+        "x_power": 3228.8,
+        "weapon": "Dread Wringer",
+        "name_id": "4086",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T11:22:15Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:avnsgmsq5cfs7sxianmm",
         "name": "purplepill",
         "name_at_record": "A-might",
@@ -18417,7 +18507,7 @@
       },
       {
         "player_key": "uid:a6ojqiurqakjne7j7nmm",
-        "name": "BG",
+        "name": "くんZERO",
         "name_at_record": "BG",
         "rank": 20,
         "rank_at_record": 20,
@@ -18611,21 +18701,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:ao6slwjysqo22pouukym",
-        "name": "あ",
-        "name_at_record": "あ",
-        "rank": 9,
-        "rank_at_record": 9,
-        "x_power": 3224.0,
-        "weapon": "Rapid Blaster Pro Deco",
-        "name_id": "2970b",
-        "rule": "towercontrol",
-        "season": "p-17",
-        "at": "2026-10-11T15:20:24Z",
-        "date": "2026-10-11",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:qslk6fqplcu3qtjqonmm",
         "name": "すがら",
         "name_at_record": "Hi",
@@ -18717,7 +18792,7 @@
       },
       {
         "player_key": "uid:ap3wn3umrfntln3frnmm",
-        "name": "リョーカイリョーカイ",
+        "name": "フローナイト",
         "name_at_record": "しまだごんぱちろう",
         "rank": 129,
         "rank_at_record": 129,
@@ -18882,7 +18957,7 @@
       },
       {
         "player_key": "uid:azjaqiurqakjnuepqnmm",
-        "name": "Failurere",
+        "name": "シュガーコート",
         "name_at_record": "ace。ぱぶろっぴ",
         "rank": 15,
         "rank_at_record": 15,
@@ -19433,6 +19508,21 @@
         "season": "p-8",
         "at": "2024-08-25T15:21:25Z",
         "date": "2024-08-25",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qbhzgosvz6f4orrky73m",
+        "name": "ーωー",
+        "name_at_record": "ーωー",
+        "rank": 84,
+        "rank_at_record": 84,
+        "x_power": 3217.3,
+        "weapon": "Dynamo Roller",
+        "name_id": "1131",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T12:22:05Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -20786,6 +20876,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:ahuxz2qltugdq2cuonmm",
+        "name": "うららか",
+        "name_at_record": "うららか",
+        "rank": 92,
+        "rank_at_record": 92,
+        "x_power": 3209.2,
+        "weapon": "N-ZAP '85",
+        "name_id": "2071",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T20:22:00Z",
+        "date": "2026-11-29",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:adiz2mq4swjioi6tc3ym",
         "name": "ダイヤモンド・ソード",
         "name_at_record": "もえちゃんねる",
@@ -20952,7 +21057,7 @@
       },
       {
         "player_key": "uid:q6hg4kzxkao7afiianmm",
-        "name": "なまたまご",
+        "name": "モジカ",
         "name_at_record": "オノマトペ",
         "rank": 77,
         "rank_at_record": 77,
@@ -21173,21 +21278,6 @@
         "season": "p-6",
         "at": "2024-02-11T21:21:26Z",
         "date": "2024-02-11",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:arahowbfmuupiy7gytkn",
-        "name": "tsumiki",
-        "name_at_record": "tsumiki",
-        "rank": 74,
-        "rank_at_record": 74,
-        "x_power": 3207.3,
-        "weapon": "Dark Tetra Dualies",
-        "name_id": "1879",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-28T17:22:03Z",
-        "date": "2026-11-28",
         "source": "archive"
       },
       {
@@ -21746,21 +21836,6 @@
         "source": "archive"
       },
       {
-        "player_key": "uid:qbhzgosvz6f4orrky73m",
-        "name": "ーωー",
-        "name_at_record": "ーωー",
-        "rank": 80,
-        "rank_at_record": 80,
-        "x_power": 3204.5,
-        "weapon": "Dynamo Roller",
-        "name_id": "1131",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-11-28T09:22:14Z",
-        "date": "2026-11-28",
-        "source": "archive"
-      },
-      {
         "player_key": "uid:avjpxccbaaoq4yxhunmm",
         "name": "たけなかゆみちこ",
         "name_at_record": "たけなかゆみちこ",
@@ -21897,7 +21972,7 @@
       },
       {
         "player_key": "uid:qrzzhpmfyijfmkgzstvm",
-        "name": "ひなちゃんねる",
+        "name": "ヒマナッツちゃんねる",
         "name_at_record": "カキ",
         "rank": 61,
         "rank_at_record": 61,
@@ -21983,6 +22058,21 @@
         "season": "p-17",
         "at": "2026-11-24T17:22:06Z",
         "date": "2026-11-24",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:qio2ypsazn3ui2fqspmm",
+        "name": "プロセキューター",
+        "name_at_record": "プロセキューター",
+        "rank": 84,
+        "rank_at_record": 84,
+        "x_power": 3203.0,
+        "weapon": "E-liter 4K Scope",
+        "name_id": "1929",
+        "rule": "splatzones",
+        "season": "p-17",
+        "at": "2026-11-29T05:22:10Z",
+        "date": "2026-11-29",
         "source": "archive"
       },
       {
@@ -22419,102 +22509,12 @@
         "at": "2024-08-31T11:21:29Z",
         "date": "2024-08-31",
         "source": "archive"
-      },
-      {
-        "player_key": "uid:q23skoaq5r2xb56hanmm",
-        "name": "モブノデレラ",
-        "name_at_record": ".n3f8",
-        "rank": 197,
-        "rank_at_record": 197,
-        "x_power": 3200.8,
-        "weapon": "Splash-o-matic",
-        "name_id": "2555",
-        "rule": "splatzones",
-        "season": "p-6",
-        "at": "2024-02-21T05:21:19Z",
-        "date": "2024-02-21",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qdnj6fgmkeqviahydcqm",
-        "name": "AyanokojI",
-        "name_at_record": "AyanokojI",
-        "rank": 258,
-        "rank_at_record": 258,
-        "x_power": 3200.8,
-        "weapon": "Tri-Slosher Nouveau",
-        "name_id": "7548",
-        "rule": "splatzones",
-        "season": "p-6",
-        "at": "2024-02-28T00:21:15Z",
-        "date": "2024-02-28",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qdwysjbgz7xov62hanmm",
-        "name": "N.bar",
-        "name_at_record": "ゴラーリ",
-        "rank": 40,
-        "rank_at_record": 40,
-        "x_power": 3200.7,
-        "weapon": "Hero Shot Replica",
-        "name_id": "2875",
-        "rule": "rainmaker",
-        "season": "p-6",
-        "at": "2024-02-10T04:21:45Z",
-        "date": "2024-02-10",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qij22ish266yxzgfonmm",
-        "name": "たくみ",
-        "name_at_record": "シツガイキおいとけや",
-        "rank": 43,
-        "rank_at_record": 43,
-        "x_power": 3200.7,
-        "weapon": "Splash-o-matic",
-        "name_id": "1358",
-        "rule": "splatzones",
-        "season": "p-2",
-        "at": "2023-08-30T23:35:34Z",
-        "date": "2023-08-30",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:a2kyaxya35jimufak6pm",
-        "name": "えみるみる！",
-        "name_at_record": "グロウパンチ",
-        "rank": 199,
-        "rank_at_record": 199,
-        "x_power": 3200.7,
-        "weapon": "Snipewriter 5H",
-        "name_id": "1969",
-        "rule": "splatzones",
-        "season": "p-8",
-        "at": "2024-09-03T08:23:32Z",
-        "date": "2024-09-03",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:q6lcxccbaaoq4iykanmm",
-        "name": "つだ　22さい",
-        "name_at_record": "おめでとう！！",
-        "rank": 60,
-        "rank_at_record": 60,
-        "x_power": 3200.6,
-        "weapon": "Slosher",
-        "name_id": "6839",
-        "rule": "towercontrol",
-        "season": "p-8",
-        "at": "2024-08-28T13:22:09Z",
-        "date": "2024-08-28",
-        "source": "archive"
       }
     ]
   },
   "rules": {
     "splatzones": {
-      "total_players": 17215,
+      "total_players": 17218,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23612,6 +23612,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:ajirwibpoxyqs4x24opm",
+          "name": "ちょけったりー",
+          "name_at_record": "ダークハムスター",
+          "rank": 4,
+          "rank_at_record": 4,
+          "x_power": 3651.8,
+          "weapon": "Dapple Dualies Nouveau",
+          "name_id": "1181",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T11:22:15Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qhtukldyq7y5tijkanmm",
           "name": "バケツ",
           "name_at_record": "ジョンジョン",
@@ -23867,6 +23882,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qkbtewhrhz5ttgd4qocn",
+          "name": "ぱわーオブらぶ",
+          "name_at_record": "ぱわーオブらぶ",
+          "rank": 6,
+          "rank_at_record": 6,
+          "x_power": 3609.7,
+          "weapon": "Ballpoint Splatling",
+          "name_id": "1267",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T11:22:15Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:akxj443tmcu3yrj4jnmm",
           "name": "яıρ σ_σ",
           "name_at_record": "りっぷ o.o",
@@ -24012,8 +24042,8 @@
           "name_id": "2593",
           "rule": "splatzones",
           "season": "p-17",
-          "at": "2026-11-28T18:21:57Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:09Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -24089,21 +24119,6 @@
           "season": "p-6",
           "at": "2024-02-28T06:21:24Z",
           "date": "2024-02-28",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:qkbtewhrhz5ttgd4qocn",
-          "name": "おいしい",
-          "name_at_record": "クーゲルシュライバー",
-          "rank": 9,
-          "rank_at_record": 9,
-          "x_power": 3575.1,
-          "weapon": "Ballpoint Splatling",
-          "name_id": "4867",
-          "rule": "splatzones",
-          "season": "p-16",
-          "at": "2026-09-01T07:20:41Z",
-          "date": "2026-09-01",
           "source": "archive"
         },
         {
@@ -24299,21 +24314,6 @@
           "season": "p-6",
           "at": "2024-02-13T07:21:23Z",
           "date": "2024-02-13",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ちょけったりー",
-          "name_at_record": "ダークハムスター",
-          "rank": 6,
-          "rank_at_record": 6,
-          "x_power": 3541.8,
-          "weapon": "Dapple Dualies Nouveau",
-          "name_id": "1181",
-          "rule": "splatzones",
-          "season": "p-17",
-          "at": "2026-11-28T10:22:05Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -24902,6 +24902,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:a7p2aatzqusrostlcnmm",
+          "name": "ナナツカゼ",
+          "name_at_record": "ナナツカゼ",
+          "rank": 12,
+          "rank_at_record": 12,
+          "x_power": 3500.1,
+          "weapon": "Explosher",
+          "name_id": "3084",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T20:22:00Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qopgxp7t65u3tjiianmm",
           "name": "アフロ・ヒュー",
           "name_at_record": "おそめのパブロン",
@@ -25199,6 +25214,21 @@
           "season": "p-7",
           "at": "2024-05-30T17:21:23Z",
           "date": "2024-05-30",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:ajgwwd4vm44hxic7pnmm",
+          "name": "しゃー",
+          "name_at_record": "しゃー",
+          "rank": 15,
+          "rank_at_record": 15,
+          "x_power": 3477.3,
+          "weapon": "Splash-o-matic",
+          "name_id": "2502",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T11:22:15Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -25637,6 +25667,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qxkusxcultmuss6jenmm",
+          "name": "トゲキッス",
+          "name_at_record": "トゲキッス",
+          "rank": 16,
+          "rank_at_record": 16,
+          "x_power": 3460.2,
+          "weapon": "Tenta Sorella Brella",
+          "name_id": "1536",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T20:22:00Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:ag6jfovtnpjvc7pe2nmm",
           "name": "ああ",
           "name_at_record": "1",
@@ -25862,21 +25907,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:ajgwwd4vm44hxic7pnmm",
-          "name": "しゃー",
-          "name_at_record": "しゃー",
-          "rank": 15,
-          "rank_at_record": 15,
-          "x_power": 3447.3,
-          "weapon": "Splash-o-matic",
-          "name_id": "2502",
-          "rule": "splatzones",
-          "season": "p-17",
-          "at": "2026-11-28T17:22:03Z",
-          "date": "2026-11-28",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qb25l4pexvyfe5igjenm",
           "name": "Player",
           "name_at_record": "Player",
@@ -25953,7 +25983,7 @@
         },
         {
           "player_key": "uid:azs25noclwmkrbj2pdqm",
-          "name": "きゃぴ",
+          "name": "きらら",
           "name_at_record": "Minun-γ",
           "rank": 28,
           "rank_at_record": 28,
@@ -26024,21 +26054,6 @@
           "season": "p-8",
           "at": "2024-08-30T10:21:24Z",
           "date": "2024-08-30",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:a7p2aatzqusrostlcnmm",
-          "name": "ナナツカゼ",
-          "name_at_record": "ナナツカゼ",
-          "rank": 17,
-          "rank_at_record": 17,
-          "x_power": 3436.6,
-          "weapon": "Explosher",
-          "name_id": "3084",
-          "rule": "splatzones",
-          "season": "p-17",
-          "at": "2026-11-28T18:21:57Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -26372,6 +26387,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qzacypsazn3uis65jnmm",
+          "name": "くあっどつかい",
+          "name_at_record": "くあっどつかい",
+          "rank": 18,
+          "rank_at_record": 18,
+          "x_power": 3421.8,
+          "weapon": "Dark Tetra Dualies",
+          "name_id": "1735",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T12:22:05Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:axobvyyitg7rcokhkdbn",
           "name": "ふりかけたまごのあじ",
           "name_at_record": "ふりかけたまごのあじ",
@@ -26672,6 +26702,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qyzxfxnsmuwseqe7csmm",
+          "name": "うえー",
+          "name_at_record": "うえー",
+          "rank": 19,
+          "rank_at_record": 19,
+          "x_power": 3410.7,
+          "weapon": "Splatana Wiper",
+          "name_id": "4922",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T20:22:00Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qd4tn3umrfntlv5sonmm",
           "name": "SOMBR",
           "name_at_record": "MIDZY",
@@ -26747,21 +26792,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qxkusxcultmuss6jenmm",
-          "name": "トゲキッス",
-          "name_at_record": "トゲキッス",
-          "rank": 11,
-          "rank_at_record": 11,
-          "x_power": 3409.1,
-          "weapon": "Tenta Sorella Brella",
-          "name_id": "1536",
-          "rule": "splatzones",
-          "season": "p-17",
-          "at": "2026-11-23T06:22:02Z",
-          "date": "2026-11-23",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:a5ovhwieeknzhrhhanmm",
           "name": "ちかドラグーン",
           "name_at_record": "ちかしドラゴン",
@@ -26808,7 +26838,7 @@
         },
         {
           "player_key": "uid:qqqghmsq5cfs7k56fomm",
-          "name": "ふうた",
+          "name": "Psyduck",
           "name_at_record": "パステル　ドリーム",
           "rank": 31,
           "rank_at_record": 31,
@@ -26879,6 +26909,21 @@
           "season": "p-7",
           "at": "2024-05-25T16:21:24Z",
           "date": "2024-05-25",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:advtn3umrfntlngnonmm",
+          "name": ":)",
+          "name_at_record": ":)",
+          "rank": 21,
+          "rank_at_record": 21,
+          "x_power": 3406.1,
+          "weapon": "Bamboozler 14 Mk II",
+          "name_id": "1225",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T20:22:00Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -27018,7 +27063,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "つきあかりのみち",
           "name_at_record": "デュランダル",
           "rank": 41,
           "rank_at_record": 41,
@@ -27362,18 +27407,18 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
-          "name_at_record": "うえー",
+          "player_key": "uid:ab4cmx5yfk4lrvwexomm",
+          "name": "Parallax",
+          "name_at_record": "Parallax",
           "rank": 25,
           "rank_at_record": 25,
           "x_power": 3383.7,
-          "weapon": "Splatana Wiper",
-          "name_id": "4922",
+          "weapon": "Mint Decavitator",
+          "name_id": "1914",
           "rule": "splatzones",
           "season": "p-17",
-          "at": "2026-11-28T19:21:55Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T21:22:06Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -27617,6 +27662,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:a4dyt3x76psxpslmspmm",
+          "name": "ごぼう",
+          "name_at_record": "ごぼう",
+          "rank": 28,
+          "rank_at_record": 28,
+          "x_power": 3375.8,
+          "weapon": "Dread Wringer",
+          "name_id": "9720",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T19:22:08Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:ae5eipxt57ytvacianmm",
           "name": "がんばる",
           "name_at_record": "RIG_ひいらぎ",
@@ -27854,6 +27914,21 @@
           "season": "p-6",
           "at": "2024-02-26T13:21:23Z",
           "date": "2024-02-26",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:qhbjthnfmmqubrplo5fn",
+          "name": "　　ΩタコキングΩ",
+          "name_at_record": "　　ΩタコキングΩ",
+          "rank": 27,
+          "rank_at_record": 27,
+          "x_power": 3363.1,
+          "weapon": "Dark Tetra Dualies",
+          "name_id": "1319",
+          "rule": "splatzones",
+          "season": "p-17",
+          "at": "2026-11-29T11:22:15Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -28097,21 +28172,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:ab4cmx5yfk4lrvwexomm",
-          "name": "Parallax",
-          "name_at_record": "ANDORXOR",
-          "rank": 23,
-          "rank_at_record": 23,
-          "x_power": 3359.1,
-          "weapon": "Mint Decavitator",
-          "name_id": "6494",
-          "rule": "splatzones",
-          "season": "p-13",
-          "at": "2025-11-29T11:20:43Z",
-          "date": "2025-11-29",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:a46mjfnus4hat2rjanmm",
           "name": "ゆうな",
           "name_at_record": "いいむ",
@@ -28232,18 +28292,18 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:a4dyt3x76psxpslmspmm",
-          "name": "ごぼう",
-          "name_at_record": "ごぼう",
-          "rank": 27,
-          "rank_at_record": 27,
-          "x_power": 3353.5,
-          "weapon": "Dread Wringer",
-          "name_id": "9720",
+          "player_key": "uid:ahijrmjgfmogchshanmm",
+          "name": "でんき",
+          "name_at_record": "でんき",
+          "rank": 31,
+          "rank_at_record": 31,
+          "x_power": 3354.1,
+          "weapon": "Sorella Brella",
+          "name_id": "1616",
           "rule": "splatzones",
           "season": "p-17",
-          "at": "2026-11-28T10:22:05Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T21:22:06Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -28409,21 +28469,6 @@
           "season": "p-15",
           "at": "2026-05-30T15:20:37Z",
           "date": "2026-05-30",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:advtn3umrfntlngnonmm",
-          "name": ":)",
-          "name_at_record": "しえるにゃーく",
-          "rank": 40,
-          "rank_at_record": 40,
-          "x_power": 3347.1,
-          "weapon": "Bamboozler 14 Mk II",
-          "name_id": "2405",
-          "rule": "splatzones",
-          "season": "p-14",
-          "at": "2026-02-27T15:20:42Z",
-          "date": "2026-02-27",
           "source": "archive"
         },
         {
@@ -28967,21 +29012,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qzacypsazn3uis65jnmm",
-          "name": "くあっどつかい",
-          "name_at_record": "くあっどつかい",
-          "rank": 26,
-          "rank_at_record": 26,
-          "x_power": 3331.0,
-          "weapon": "Dark Tetra Dualies",
-          "name_id": "1735",
-          "rule": "splatzones",
-          "season": "p-17",
-          "at": "2026-11-26T00:22:06Z",
-          "date": "2026-11-26",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qyo7kzvwvc27i3yianmm",
           "name": "まゆしき",
           "name_at_record": "∴∵∴まゆしき∵∴∵",
@@ -29204,21 +29234,6 @@
           "season": "p-7",
           "at": "2024-05-27T09:21:31Z",
           "date": "2024-05-27",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:qhbjthnfmmqubrplo5fn",
-          "name": "　　ΩタコキングΩ",
-          "name_at_record": "Doraken",
-          "rank": 7,
-          "rank_at_record": 7,
-          "x_power": 3326.6,
-          "weapon": "Dark Tetra Dualies",
-          "name_id": "2342",
-          "rule": "splatzones",
-          "season": "p-15",
-          "at": "2026-04-10T17:20:42Z",
-          "date": "2026-04-10",
           "source": "archive"
         },
         {
@@ -30000,26 +30015,11 @@
           "at": "2026-02-09T15:20:35Z",
           "date": "2026-02-09",
           "source": "archive"
-        },
-        {
-          "player_key": "uid:ai4zw57moksseqzhanmm",
-          "name": "サリア^^～¥",
-          "name_at_record": "ナス",
-          "rank": 48,
-          "rank_at_record": 48,
-          "x_power": 3313.5,
-          "weapon": "Splattershot",
-          "name_id": "1915",
-          "rule": "splatzones",
-          "season": "p-10",
-          "at": "2025-02-28T17:20:37Z",
-          "date": "2025-02-28",
-          "source": "archive"
         }
       ]
     },
     "towercontrol": {
-      "total_players": 19603,
+      "total_players": 19611,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30247,6 +30247,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qibqm3jeoznmoeqjanmm",
+          "name": "そっぴなのだ！！",
+          "name_at_record": "そっぴなのだ！！",
+          "rank": 2,
+          "rank_at_record": 2,
+          "x_power": 3915.4,
+          "weapon": ".52 Gal",
+          "name_id": "1459",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T13:22:57Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:asibtjbgz7xov6reqnmm",
           "name": "Λ",
           "name_at_record": "マニュ1TOP=ME",
@@ -30289,21 +30304,6 @@
           "season": "p-13",
           "at": "2025-12-01T07:21:13Z",
           "date": "2025-12-01",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:qibqm3jeoznmoeqjanmm",
-          "name": "そっぴなのだ！！",
-          "name_at_record": "そっぴなのだ！！",
-          "rank": 2,
-          "rank_at_record": 2,
-          "x_power": 3873.9,
-          "weapon": "Splattershot",
-          "name_id": "1459",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-11-28T16:22:50Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -30394,6 +30394,21 @@
           "season": "p-12",
           "at": "2025-08-31T17:20:40Z",
           "date": "2025-08-31",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:al5u652wr46c2hyfonmm",
+          "name": "°ν°",
+          "name_at_record": "°ν°",
+          "rank": 3,
+          "rank_at_record": 3,
+          "x_power": 3779.3,
+          "weapon": "Dapple Dualies Nouveau",
+          "name_id": "7681",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T14:22:42Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -30608,7 +30623,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "つきあかりのみち",
           "name_at_record": "ボンボンB2",
           "rank": 5,
           "rank_at_record": 5,
@@ -30739,21 +30754,6 @@
           "season": "p-8",
           "at": "2024-08-13T00:22:15Z",
           "date": "2024-08-13",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:al5u652wr46c2hyfonmm",
-          "name": "°ν°",
-          "name_at_record": "ニートスパッタリー",
-          "rank": 11,
-          "rank_at_record": 11,
-          "x_power": 3655.5,
-          "weapon": "Dapple Dualies Nouveau",
-          "name_id": "1259",
-          "rule": "towercontrol",
-          "season": "p-6",
-          "at": "2024-03-01T05:22:59Z",
-          "date": "2024-03-01",
           "source": "archive"
         },
         {
@@ -32107,6 +32107,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:ayipajx7ygk4plmsknmm",
+          "name": "たちうおwドラゴン",
+          "name_at_record": "たちうおwドラゴン",
+          "rank": 13,
+          "rank_at_record": 13,
+          "x_power": 3400.1,
+          "weapon": "Splattershot",
+          "name_id": "9105",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T22:22:47Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qtpmoyyieljlmisvlnmm",
           "name": "queue",
           "name_at_record": "waddle doo",
@@ -32119,6 +32134,21 @@
           "season": "p-6",
           "at": "2024-02-09T00:21:55Z",
           "date": "2024-02-09",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:aezzbatzqusrocyihsmm",
+          "name": "いかのどれいch",
+          "name_at_record": "いかのどれいch",
+          "rank": 14,
+          "rank_at_record": 14,
+          "x_power": 3398.4,
+          "weapon": "Carbon Roller Deco",
+          "name_id": "2523",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T22:22:47Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -32198,7 +32228,7 @@
         },
         {
           "player_key": "uid:q5xsxx4hwqm2difbw6om",
-          "name": "インフィニティ",
+          "name": "れもん",
           "name_at_record": "れもん",
           "rank": 12,
           "rank_at_record": 12,
@@ -32377,6 +32407,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:ax3h6vfrlqdmcogornmm",
+          "name": "x▼x",
+          "name_at_record": "x▼x",
+          "rank": 16,
+          "rank_at_record": 16,
+          "x_power": 3376.7,
+          "weapon": "E-liter 4K Scope",
+          "name_id": "2166",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T01:23:15Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qyi6tnetciafap5crnmm",
           "name": "める",
           "name_at_record": "ヤグラホコオオカブト",
@@ -32527,21 +32572,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:ax3h6vfrlqdmcogornmm",
-          "name": "x▼x",
-          "name_at_record": "x▼x",
-          "rank": 16,
-          "rank_at_record": 16,
-          "x_power": 3373.0,
-          "weapon": "E-liter 4K Scope",
-          "name_id": "2166",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-11-28T17:22:44Z",
-          "date": "2026-11-28",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qicgahs3npgnne7xrnmm",
           "name": "2",
           "name_at_record": "dolphin",
@@ -32554,21 +32584,6 @@
           "season": "p-10",
           "at": "2025-02-14T05:20:37Z",
           "date": "2025-02-14",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:aezzbatzqusrocyihsmm",
-          "name": "いかのどれいch",
-          "name_at_record": "ひつじかいKおし",
-          "rank": 3,
-          "rank_at_record": 3,
-          "x_power": 3370.6,
-          "weapon": "Carbon Roller Deco",
-          "name_id": "2913",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-10-13T07:20:23Z",
-          "date": "2026-10-13",
           "source": "archive"
         },
         {
@@ -32888,7 +32903,7 @@
         },
         {
           "player_key": "uid:qkbtewhrhz5ttgd4qocn",
-          "name": "おいしい",
+          "name": "ぱわーオブらぶ",
           "name_at_record": "クーゲルシュライバー",
           "rank": 14,
           "rank_at_record": 14,
@@ -33502,21 +33517,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:ayipajx7ygk4plmsknmm",
-          "name": "たちうおwドラゴン",
-          "name_at_record": "たちうおwドラゴン",
-          "rank": 19,
-          "rank_at_record": 19,
-          "x_power": 3309.6,
-          "weapon": ".52 Gal Deco",
-          "name_id": "9105",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-11-28T16:22:50Z",
-          "date": "2026-11-28",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qbpeuj7rhknjq3lkanmm",
           "name": "バーボン",
           "name_at_record": "バーボン",
@@ -33638,7 +33638,7 @@
         },
         {
           "player_key": "uid:qf74hxsyk5ufq6mspnmm",
-          "name": "いんたい",
+          "name": "やみおちがんこちゃん",
           "name_at_record": "やみおちがんこちゃん",
           "rank": 17,
           "rank_at_record": 17,
@@ -34132,6 +34132,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:aq4m5eb2l5zzjd27onmm",
+          "name": "ワイドローラーオメガ",
+          "name_at_record": "ワイドローラーオメガ",
+          "rank": 27,
+          "rank_at_record": 27,
+          "x_power": 3274.2,
+          "weapon": "Big Swig Roller Express",
+          "name_id": "1665",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T06:22:50Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qfew3vbcjzybamzeonmm",
           "name": "あほじゃぱ",
           "name_at_record": "vietnam",
@@ -34522,6 +34537,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:q3zmxccbaaoq4a2hsnmm",
+          "name": "*☆Nanami☆*",
+          "name_at_record": "*☆Nanami☆*",
+          "rank": 26,
+          "rank_at_record": 26,
+          "x_power": 3262.8,
+          "weapon": "Splat Charger",
+          "name_id": "1172",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T14:22:42Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:a5ovhwieeknzhrhhanmm",
           "name": "ちかドラグーン",
           "name_at_record": "ちかしドラゴン",
@@ -34624,21 +34654,6 @@
           "season": "p-8",
           "at": "2024-08-29T03:22:19Z",
           "date": "2024-08-29",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:q3zmxccbaaoq4a2hsnmm",
-          "name": "*☆Nanami☆*",
-          "name_at_record": "*☆Nanami☆*",
-          "rank": 17,
-          "rank_at_record": 17,
-          "x_power": 3258.7,
-          "weapon": "Splat Charger",
-          "name_id": "1172",
-          "rule": "towercontrol",
-          "season": "p-15",
-          "at": "2026-05-17T07:20:37Z",
-          "date": "2026-05-17",
           "source": "archive"
         },
         {
@@ -34759,21 +34774,6 @@
           "season": "p-6",
           "at": "2024-03-01T05:22:59Z",
           "date": "2024-03-01",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-          "name": "ワイドローラーオメガ",
-          "name_at_record": "ワイドローラーオメガ",
-          "rank": 24,
-          "rank_at_record": 24,
-          "x_power": 3254.9,
-          "weapon": "Big Swig Roller Express",
-          "name_id": "1665",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-11-26T09:23:06Z",
-          "date": "2026-11-26",
           "source": "archive"
         },
         {
@@ -34969,6 +34969,21 @@
           "season": "p-6",
           "at": "2024-01-02T06:22:09Z",
           "date": "2024-01-02",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:qfpm5eb2l5zzjl4tonmm",
+          "name": "しゃんはいがに2",
+          "name_at_record": "しゃんはいがに2",
+          "rank": 28,
+          "rank_at_record": 28,
+          "x_power": 3247.1,
+          "weapon": "Dapple Dualies Nouveau",
+          "name_id": "9583",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T13:22:57Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -35197,6 +35212,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:ao6slwjysqo22pouukym",
+          "name": "ゆ",
+          "name_at_record": "ゆ",
+          "rank": 33,
+          "rank_at_record": 33,
+          "x_power": 3239.0,
+          "weapon": "Rapid Blaster Pro Deco",
+          "name_id": "24621",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T13:22:57Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:q2iztwbjjfxo5ki75dnm",
           "name": "やんよ",
           "name_at_record": "やまだでやソよ",
@@ -35408,7 +35438,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "yae",
           "name_at_record": "Yae",
           "rank": 10,
           "rank_at_record": 10,
@@ -35558,7 +35588,7 @@
         },
         {
           "player_key": "uid:qm6ub72jhu3nazybgnmm",
-          "name": "Nighthawks",
+          "name": "あ",
           "name_at_record": "Décolleté",
           "rank": 21,
           "rank_at_record": 21,
@@ -35903,7 +35933,7 @@
         },
         {
           "player_key": "uid:a6ojqiurqakjne7j7nmm",
-          "name": "BG",
+          "name": "くんZERO",
           "name_at_record": "BG",
           "rank": 20,
           "rank_at_record": 20,
@@ -35959,21 +35989,6 @@
           "season": "p-4",
           "at": "2023-08-30T11:03:00Z",
           "date": "2023-08-30",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:ao6slwjysqo22pouukym",
-          "name": "あ",
-          "name_at_record": "あ",
-          "rank": 9,
-          "rank_at_record": 9,
-          "x_power": 3224.0,
-          "weapon": "Rapid Blaster Pro Deco",
-          "name_id": "2970b",
-          "rule": "towercontrol",
-          "season": "p-17",
-          "at": "2026-10-11T15:20:24Z",
-          "date": "2026-10-11",
           "source": "archive"
         },
         {
@@ -37117,6 +37132,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:adwkiwtdglilrm5whx5m",
+          "name": "いっち~♪",
+          "name_at_record": "いっち~♪",
+          "rank": 41,
+          "rank_at_record": 41,
+          "x_power": 3205.2,
+          "weapon": "Tri-Slosher Nouveau",
+          "name_id": "2674",
+          "rule": "towercontrol",
+          "season": "p-17",
+          "at": "2026-11-29T06:22:50Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:a4vpbuve73vt36olnnmm",
           "name": "ヒーリングドリーム",
           "name_at_record": "まろちゃ",
@@ -37388,7 +37418,7 @@
         },
         {
           "player_key": "uid:qytblzvwvc27itq3enmm",
-          "name": "るる",
+          "name": "かなた",
           "name_at_record": "アンコールはいらない",
           "rank": 37,
           "rank_at_record": 37,
@@ -37490,41 +37520,11 @@
           "at": "2024-05-31T06:22:22Z",
           "date": "2024-05-31",
           "source": "archive"
-        },
-        {
-          "player_key": "uid:qawb6vfrlqdmcorujnmm",
-          "name": "ザルツブルガートルテ",
-          "name_at_record": "はんま　ゆうじろう",
-          "rank": 57,
-          "rank_at_record": 57,
-          "x_power": 3198.6,
-          "weapon": "Range Blaster",
-          "name_id": "1690",
-          "rule": "towercontrol",
-          "season": "p-7",
-          "at": "2024-05-26T04:22:13Z",
-          "date": "2024-05-26",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:ak5slolxolklhya5dnmm",
-          "name": "SYF いきりと",
-          "name_at_record": "SYF いきりと",
-          "rank": 45,
-          "rank_at_record": 45,
-          "x_power": 3198.4,
-          "weapon": "Z+F Splat Charger",
-          "name_id": "3091",
-          "rule": "towercontrol",
-          "season": "p-6",
-          "at": "2024-02-05T00:21:55Z",
-          "date": "2024-02-05",
-          "source": "archive"
         }
       ]
     },
     "rainmaker": {
-      "total_players": 19640,
+      "total_players": 19642,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37797,6 +37797,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qsr2eovtnpjvc7hjanmm",
+          "name": "Remakun",
+          "name_at_record": "Remakun",
+          "rank": 1,
+          "rank_at_record": 1,
+          "x_power": 3787.6,
+          "weapon": "Splattershot",
+          "name_id": "1257",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T23:22:36Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qvedzru4xn5nndxxnnmm",
           "name": "Wönta-to",
           "name_at_record": "Mekatang",
@@ -37843,7 +37858,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "つきあかりのみち",
           "name_at_record": "さとちゃんねる",
           "rank": 4,
           "rank_at_record": 4,
@@ -37899,21 +37914,6 @@
           "season": "p-8",
           "at": "2024-08-31T09:21:59Z",
           "date": "2024-08-31",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:qsr2eovtnpjvc7hjanmm",
-          "name": "Remakun",
-          "name_at_record": "Remakun",
-          "rank": 1,
-          "rank_at_record": 1,
-          "x_power": 3699.8,
-          "weapon": "Splattershot",
-          "name_id": "1257",
-          "rule": "rainmaker",
-          "season": "p-17",
-          "at": "2026-11-28T03:23:00Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -38008,7 +38008,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "yae",
           "name_at_record": "やえち",
           "rank": 4,
           "rank_at_record": 4,
@@ -38587,8 +38587,8 @@
           "name_id": "7233a",
           "rule": "rainmaker",
           "season": "p-17",
-          "at": "2026-11-28T00:22:47Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:34Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -38632,8 +38632,8 @@
           "name_id": "2419",
           "rule": "rainmaker",
           "season": "p-17",
-          "at": "2026-11-28T00:22:47Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:34Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -38797,8 +38797,8 @@
           "name_id": "8030",
           "rule": "rainmaker",
           "season": "p-17",
-          "at": "2026-11-28T04:22:51Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:34Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -39208,7 +39208,7 @@
         },
         {
           "player_key": "uid:qf74hxsyk5ufq6mspnmm",
-          "name": "いんたい",
+          "name": "やみおちがんこちゃん",
           "name_at_record": "やみおちがんこちゃん",
           "rank": 11,
           "rank_at_record": 11,
@@ -39907,8 +39907,8 @@
           "name_id": "1160",
           "rule": "rainmaker",
           "season": "p-17",
-          "at": "2026-11-28T19:22:20Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:34Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -40077,6 +40077,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:acdngmtznhdfmirikvom",
+          "name": "デスナイスのあにき",
+          "name_at_record": "デスナイスのあにき",
+          "rank": 14,
+          "rank_at_record": 14,
+          "x_power": 3330.1,
+          "weapon": "Charcoal Decavitator",
+          "name_id": "2382",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T08:22:46Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:q5526jjiicwslcy6snmm",
           "name": "のあつむりタイム",
           "name_at_record": "a",
@@ -40213,7 +40228,7 @@
         },
         {
           "player_key": "uid:qm6ub72jhu3nazybgnmm",
-          "name": "Nighthawks",
+          "name": "あ",
           "name_at_record": "Nighthawks",
           "rank": 20,
           "rank_at_record": 20,
@@ -40419,21 +40434,6 @@
           "season": "p-6",
           "at": "2024-02-28T11:21:48Z",
           "date": "2024-02-28",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:acdngmtznhdfmirikvom",
-          "name": "デスナイスのあにき",
-          "name_at_record": "デスナイスのあにき",
-          "rank": 18,
-          "rank_at_record": 18,
-          "x_power": 3309.0,
-          "weapon": "Charcoal Decavitator",
-          "name_id": "2382",
-          "rule": "rainmaker",
-          "season": "p-17",
-          "at": "2026-11-28T20:22:20Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -41397,8 +41397,23 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:a55um3jeoznmoukennmm",
+          "name": "らっきー",
+          "name_at_record": "らっきー",
+          "rank": 20,
+          "rank_at_record": 20,
+          "x_power": 3253.7,
+          "weapon": "N-ZAP '85",
+          "name_id": "1908",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T23:22:36Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "ねむい",
+          "name": "みずいろ",
           "name_at_record": "みず~",
           "rank": 26,
           "rank_at_record": 26,
@@ -41788,7 +41803,7 @@
         },
         {
           "player_key": "uid:qytblzvwvc27itq3enmm",
-          "name": "るる",
+          "name": "かなた",
           "name_at_record": "ぇる",
           "rank": 32,
           "rank_at_record": 32,
@@ -42253,7 +42268,7 @@
         },
         {
           "player_key": "uid:azjaqiurqakjnuepqnmm",
-          "name": "Failurere",
+          "name": "シュガーコート",
           "name_at_record": "ace。ぱぶろっぴ",
           "rank": 15,
           "rank_at_record": 15,
@@ -42762,6 +42777,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qjkzfd3ux62vp3ushiym",
+          "name": "どぶヒッセンようつべ",
+          "name_at_record": "どぶヒッセンようつべ",
+          "rank": 29,
+          "rank_at_record": 29,
+          "x_power": 3210.2,
+          "weapon": "Tri-Slosher Nouveau",
+          "name_id": "2078",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T23:22:36Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qf4mcnkwg76nyr7uehzm",
           "name": "・",
           "name_at_record": "すみません",
@@ -43002,21 +43032,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qjkzfd3ux62vp3ushiym",
-          "name": "どぶヒッセンようつべ",
-          "name_at_record": "どぶヒッセンようつべ",
-          "rank": 29,
-          "rank_at_record": 29,
-          "x_power": 3205.2,
-          "weapon": "Tri-Slosher Nouveau",
-          "name_id": "2078",
-          "rule": "rainmaker",
-          "season": "p-16",
-          "at": "2026-08-20T00:20:38Z",
-          "date": "2026-08-20",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qmzlozblwlu2mmrkanmm",
           "name": "まんじゅうしょうかい",
           "name_at_record": "まんじゅうしょうかい",
@@ -43104,6 +43119,21 @@
           "season": "p-10",
           "at": "2025-03-04T06:21:16Z",
           "date": "2025-03-04",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:q7i6lbzzyam5g6s2enmm",
+          "name": "あかね",
+          "name_at_record": "あかね",
+          "rank": 35,
+          "rank_at_record": 35,
+          "x_power": 3203.2,
+          "weapon": "Dualie Squelchers",
+          "name_id": "7491",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T23:22:36Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -43647,21 +43677,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:a55um3jeoznmoukennmm",
-          "name": "らっきー",
-          "name_at_record": "らっきー",
-          "rank": 34,
-          "rank_at_record": 34,
-          "x_power": 3192.3,
-          "weapon": "N-ZAP '85",
-          "name_id": "1908",
-          "rule": "rainmaker",
-          "season": "p-17",
-          "at": "2026-11-28T19:22:20Z",
-          "date": "2026-11-28",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qhkkpfdmm37vhf6uomnm",
           "name": "ChinGUH??",
           "name_at_record": "Holly Luya",
@@ -43764,6 +43779,21 @@
           "season": "p-7",
           "at": "2024-04-29T23:22:03Z",
           "date": "2024-04-29",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:arahowbfmuupiy7gytkn",
+          "name": "tsumiki",
+          "name_at_record": "tsumiki",
+          "rank": 36,
+          "rank_at_record": 36,
+          "x_power": 3189.5,
+          "weapon": "Dark Tetra Dualies",
+          "name_id": "1879",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T08:22:46Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -44007,6 +44037,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:q3zmxccbaaoq4a2hsnmm",
+          "name": "*☆Nanami☆*",
+          "name_at_record": "*☆Nanami☆*",
+          "rank": 37,
+          "rank_at_record": 37,
+          "x_power": 3184.1,
+          "weapon": "Splat Charger",
+          "name_id": "1172",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T08:22:46Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qy2s5eb2l5zzjdbstnmm",
           "name": "☆²",
           "name_at_record": "`KP´かぼちゃ©*",
@@ -44214,6 +44259,21 @@
           "season": "p-9",
           "at": "2024-11-11T00:22:13Z",
           "date": "2024-11-11",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:avjclnsf4xfttv4admgn",
+          "name": "defender",
+          "name_at_record": "defender",
+          "rank": 43,
+          "rank_at_record": 43,
+          "x_power": 3180.0,
+          "weapon": "Mini Splatling",
+          "name_id": "2890",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T23:22:36Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -44892,6 +44952,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qkv5qxobziesqdcianmm",
+          "name": "zapper",
+          "name_at_record": "zapper",
+          "rank": 47,
+          "rank_at_record": 47,
+          "x_power": 3165.4,
+          "weapon": "N-ZAP '85",
+          "name_id": "1835",
+          "rule": "rainmaker",
+          "season": "p-17",
+          "at": "2026-11-29T17:22:34Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qd5cfovtnpjvc7qvqnmm",
           "name": "まかおぞくΨしゃか",
           "name_at_record": "ぱおん　ようつべ",
@@ -44950,86 +45025,11 @@
           "at": "2024-12-02T04:23:46Z",
           "date": "2024-12-02",
           "source": "archive"
-        },
-        {
-          "player_key": "uid:azfyomwwot2cvq2zonmm",
-          "name": "cわからん",
-          "name_at_record": "cわからん",
-          "rank": 30,
-          "rank_at_record": 30,
-          "x_power": 3164.1,
-          "weapon": "Carbon Roller Deco",
-          "name_id": "2141",
-          "rule": "rainmaker",
-          "season": "p-9",
-          "at": "2024-11-20T13:21:59Z",
-          "date": "2024-11-20",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:aqvv3qntkfp25qmu7f7m",
-          "name": "いもがき",
-          "name_at_record": "おれのほんき96デコ",
-          "rank": 20,
-          "rank_at_record": 20,
-          "x_power": 3163.8,
-          "weapon": "Enperry Splat Dualies",
-          "name_id": "2345",
-          "rule": "rainmaker",
-          "season": "p-11",
-          "at": "2025-05-05T00:20:45Z",
-          "date": "2025-05-05",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:arcuozblwlu2m4mxqnmm",
-          "name": "ぐーぐー★ロロイト",
-          "name_at_record": "ごめん、おれいくわ",
-          "rank": 25,
-          "rank_at_record": 25,
-          "x_power": 3163.5,
-          "weapon": ".52 Gal",
-          "name_id": "2119",
-          "rule": "rainmaker",
-          "season": "p-8",
-          "at": "2024-07-29T04:22:06Z",
-          "date": "2024-07-29",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:av6olx5yfk4lrfl3knmm",
-          "name": "perfume",
-          "name_at_record": "Amputee",
-          "rank": 20,
-          "rank_at_record": 20,
-          "x_power": 3163.3,
-          "weapon": "Carbon Roller Deco",
-          "name_id": "2978",
-          "rule": "rainmaker",
-          "season": "p-7",
-          "at": "2024-05-02T02:22:08Z",
-          "date": "2024-05-02",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:qbjpwx2t6k7kouooonmm",
-          "name": "§",
-          "name_at_record": "Iament  ©♪",
-          "rank": 88,
-          "rank_at_record": 88,
-          "x_power": 3162.7,
-          "weapon": "Snipewriter 5H",
-          "name_id": "1593",
-          "rule": "rainmaker",
-          "season": "p-6",
-          "at": "2024-02-27T00:21:53Z",
-          "date": "2024-02-27",
-          "source": "archive"
         }
       ]
     },
     "clamblitz": {
-      "total_players": 20404,
+      "total_players": 20410,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45513,7 +45513,7 @@
         },
         {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "ねむい",
+          "name": "みずいろ",
           "name_at_record": "みず~",
           "rank": 4,
           "rank_at_record": 4,
@@ -45567,8 +45567,8 @@
           "name_id": "2378",
           "rule": "clamblitz",
           "season": "p-17",
-          "at": "2026-11-28T00:22:31Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T00:22:21Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -45599,6 +45599,21 @@
           "season": "p-7",
           "at": "2024-05-24T11:21:55Z",
           "date": "2024-05-24",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:a5hcc7hsinmd6dcliiom",
+          "name": "ヒーロー！",
+          "name_at_record": "ヒーロー！",
+          "rank": 3,
+          "rank_at_record": 3,
+          "x_power": 3502.9,
+          "weapon": "Dynamo Roller",
+          "name_id": "3088",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T10:22:18Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -45644,21 +45659,6 @@
           "season": "p-16",
           "at": "2026-08-28T00:20:44Z",
           "date": "2026-08-28",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:a5hcc7hsinmd6dcliiom",
-          "name": "ヒーロー！",
-          "name_at_record": "ヒーロー！",
-          "rank": 3,
-          "rank_at_record": 3,
-          "x_power": 3492.9,
-          "weapon": "Dynamo Roller",
-          "name_id": "3088",
-          "rule": "clamblitz",
-          "season": "p-17",
-          "at": "2026-11-28T00:22:31Z",
-          "date": "2026-11-28",
           "source": "archive"
         },
         {
@@ -45768,7 +45768,7 @@
         },
         {
           "player_key": "uid:qf74hxsyk5ufq6mspnmm",
-          "name": "いんたい",
+          "name": "やみおちがんこちゃん",
           "name_at_record": "やみおちがんこちゃん",
           "rank": 5,
           "rank_at_record": 5,
@@ -46353,7 +46353,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "つきあかりのみち",
           "name_at_record": "Booo!",
           "rank": 7,
           "rank_at_record": 7,
@@ -47583,7 +47583,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "yae",
           "name_at_record": "やえち",
           "rank": 12,
           "rank_at_record": 12,
@@ -47879,6 +47879,21 @@
           "season": "p-10",
           "at": "2025-02-24T13:20:36Z",
           "date": "2025-02-24",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:qw4zgmsq5cfs7s2vpnmm",
+          "name": "ワカメ☆スター",
+          "name_at_record": "ワカメ☆スター",
+          "rank": 17,
+          "rank_at_record": 17,
+          "x_power": 3242.8,
+          "weapon": "N-ZAP '85",
+          "name_id": "6115",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T10:22:18Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -48752,21 +48767,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qw4zgmsq5cfs7s2vpnmm",
-          "name": "ワカメ☆スター",
-          "name_at_record": "あ",
-          "rank": 9,
-          "rank_at_record": 9,
-          "x_power": 3203.3,
-          "weapon": "Squeezer",
-          "name_id": "2024",
-          "rule": "clamblitz",
-          "season": "p-2",
-          "at": "2023-02-27T00:03:00Z",
-          "date": "2023-02-27",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:qoz4hwieeknzhz3sonmm",
           "name": "とんちんかんサッつん",
           "name_at_record": "クリッターカントリー",
@@ -48948,7 +48948,7 @@
         },
         {
           "player_key": "uid:ap3wn3umrfntln3frnmm",
-          "name": "リョーカイリョーカイ",
+          "name": "フローナイト",
           "name_at_record": "わふうなようかい",
           "rank": 30,
           "rank_at_record": 30,
@@ -50222,6 +50222,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qvumipxt57ytvqlvpnmm",
+          "name": "INSOMNIA",
+          "name_at_record": "INSOMNIA",
+          "rank": 26,
+          "rank_at_record": 26,
+          "x_power": 3156.8,
+          "weapon": "Nautilus 47",
+          "name_id": "2466",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T10:22:18Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qbmljw4zebg662rwrupm",
           "name": "        §",
           "name_at_record": " avocado",
@@ -50268,7 +50283,7 @@
         },
         {
           "player_key": "uid:qii3koaq5r2xbfvcqnmm",
-          "name": "バクータ",
+          "name": "いかたん",
           "name_at_record": "かったん☆ミ",
           "rank": 40,
           "rank_at_record": 40,
@@ -50313,7 +50328,7 @@
         },
         {
           "player_key": "uid:aodd752wr46c2hbxfomm",
-          "name": "テイクイットイージー",
+          "name": "みずたろう",
           "name_at_record": "すいそぶんし",
           "rank": 34,
           "rank_at_record": 34,
@@ -51002,6 +51017,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:akflkem22amj2dhfnnmm",
+          "name": "いも",
+          "name_at_record": "いも",
+          "rank": 33,
+          "rank_at_record": 33,
+          "x_power": 3139.2,
+          "weapon": "Splatana Wiper",
+          "name_id": "3244",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T18:22:10Z",
+          "date": "2026-11-29",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:ahheu6koo5376hirurtm",
           "name": "キャンマジ0ばん",
           "name_at_record": "su-nya",
@@ -51104,6 +51134,21 @@
           "season": "p-7",
           "at": "2024-06-03T03:23:59Z",
           "date": "2024-06-03",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:ajmvssy7n2hsciloxsqm",
+          "name": "にゃーねこ",
+          "name_at_record": "にゃーねこ",
+          "rank": 35,
+          "rank_at_record": 35,
+          "x_power": 3137.0,
+          "weapon": ".52 Gal",
+          "name_id": "2205",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T17:22:20Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -51768,7 +51813,7 @@
         },
         {
           "player_key": "uid:a6ojqiurqakjne7j7nmm",
-          "name": "BG",
+          "name": "くんZERO",
           "name_at_record": "ふるえてねむれや",
           "rank": 30,
           "rank_at_record": 30,
@@ -52250,15 +52295,15 @@
           "player_key": "uid:qmtvomwwot2cvyfklnmm",
           "name": "まいける",
           "name_at_record": "まいける",
-          "rank": 46,
-          "rank_at_record": 46,
+          "rank": 44,
+          "rank_at_record": 44,
           "x_power": 3118.9,
           "weapon": "Annaki Splattershot Nova",
           "name_id": "3349",
           "rule": "clamblitz",
           "season": "p-17",
-          "at": "2026-11-28T21:22:07Z",
-          "date": "2026-11-28",
+          "at": "2026-11-29T02:22:33Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -52349,6 +52394,21 @@
           "season": "p-6",
           "at": "2024-02-22T00:21:42Z",
           "date": "2024-02-22",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:asv2c77viv3lph5dokpm",
+          "name": "しぶがき",
+          "name_at_record": "しぶがき",
+          "rank": 50,
+          "rank_at_record": 50,
+          "x_power": 3117.7,
+          "weapon": "Carbon Roller Deco",
+          "name_id": "2662",
+          "rule": "clamblitz",
+          "season": "p-17",
+          "at": "2026-11-29T18:22:10Z",
+          "date": "2026-11-29",
           "source": "archive"
         },
         {
@@ -52470,73 +52530,13 @@
           "at": "2024-04-05T23:21:40Z",
           "date": "2024-04-05",
           "source": "archive"
-        },
-        {
-          "player_key": "uid:awfxsxcultmuscb7mnmm",
-          "name": "おーるまいてぃごうだ",
-          "name_at_record": "おーるまいてぃごうだ",
-          "rank": 57,
-          "rank_at_record": 57,
-          "x_power": 3115.5,
-          "weapon": "Squeezer",
-          "name_id": "2399",
-          "rule": "clamblitz",
-          "season": "p-6",
-          "at": "2024-02-20T00:21:34Z",
-          "date": "2024-02-20",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:avgatjbgz7xovw4dpnmm",
-          "name": "ただいま",
-          "name_at_record": "TOTOのかんりにん",
-          "rank": 41,
-          "rank_at_record": 41,
-          "x_power": 3115.3,
-          "weapon": "Bulbz Tri-Stringer",
-          "name_id": "1059",
-          "rule": "clamblitz",
-          "season": "p-12",
-          "at": "2025-08-29T00:20:38Z",
-          "date": "2025-08-29",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:ahmdkfnus4hatcdoromm",
-          "name": "ばっち",
-          "name_at_record": "ばっち",
-          "rank": 66,
-          "rank_at_record": 66,
-          "x_power": 3114.9,
-          "weapon": ".52 Gal",
-          "name_id": "2992",
-          "rule": "clamblitz",
-          "season": "p-6",
-          "at": "2024-02-27T03:21:34Z",
-          "date": "2024-02-27",
-          "source": "archive"
-        },
-        {
-          "player_key": "uid:a6xxvuqok4h77vdimnmm",
-          "name": "ある・どらごんにーと",
-          "name_at_record": "Laplace♪*",
-          "rank": 28,
-          "rank_at_record": 28,
-          "x_power": 3114.8,
-          "weapon": "Squeezer",
-          "name_id": "4352",
-          "rule": "clamblitz",
-          "season": "p-6",
-          "at": "2024-01-21T15:21:34Z",
-          "date": "2024-01-21",
-          "source": "archive"
         }
       ]
     }
   },
   "stats": {
     "archive_files": 8064,
-    "valid_records": 17962374,
+    "valid_records": 17977178,
     "records_skipped_without_player_key": 0
   }
 }
