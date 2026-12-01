@@ -1,6 +1,6 @@
 {
-  "latest_season": "p-17",
-  "latest_snapshot_at": "2026-11-30T21:18:56Z",
+  "latest_season": "p-18",
+  "latest_snapshot_at": "2026-12-01T10:48:03Z",
   "seasons": {
     "p-17": {
       "splatzones": [
@@ -18,6 +18,20 @@
       "clamblitz": [
         "2026-10",
         "2026-11"
+      ]
+    },
+    "p-18": {
+      "splatzones": [
+        "2026-12"
+      ],
+      "towercontrol": [
+        "2026-12"
+      ],
+      "rainmaker": [
+        "2026-12"
+      ],
+      "clamblitz": [
+        "2026-12"
       ]
     }
   }

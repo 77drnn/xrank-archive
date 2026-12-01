@@ -1,9 +1,35 @@
 {
-  "generated_at": "2026-11-30T21:19:16Z",
+  "generated_at": "2026-12-01T10:48:41Z",
   "source": "https://assets.splatoon3.ink/data/xrank/",
   "scope": "X Match rankings only; no Splatfest, gear, or schedule data",
-  "latest_season": "p-17",
+  "latest_season": "p-18",
   "seasons": [
+    {
+      "key": "p-18",
+      "label": "P-18",
+      "rules": {
+        "splatzones": {
+          "url": "data/seasons/p-18/splatzones.json",
+          "count": 500,
+          "source_url": "https://assets.splatoon3.ink/data/xrank/xrank.detail.p-18.splatzones.json"
+        },
+        "towercontrol": {
+          "url": "data/seasons/p-18/towercontrol.json",
+          "count": 500,
+          "source_url": "https://assets.splatoon3.ink/data/xrank/xrank.detail.p-18.towercontrol.json"
+        },
+        "rainmaker": {
+          "url": "data/seasons/p-18/rainmaker.json",
+          "count": 500,
+          "source_url": "https://assets.splatoon3.ink/data/xrank/xrank.detail.p-18.rainmaker.json"
+        },
+        "clamblitz": {
+          "url": "data/seasons/p-18/clamblitz.json",
+          "count": 500,
+          "source_url": "https://assets.splatoon3.ink/data/xrank/xrank.detail.p-18.clamblitz.json"
+        }
+      }
+    },
     {
       "key": "p-17",
       "label": "P-17",
@@ -421,11 +447,11 @@
       }
     }
   ],
-  "archive_days_processed": 1532,
+  "archive_days_processed": 1533,
   "archive_days_total": 1508,
   "archive_days_remaining": 0,
   "archive_backfill_started": true,
   "archive_backfill_complete": true,
-  "archive_latest_day": "2026-11-29",
+  "archive_latest_day": "2026-11-30",
   "failures": []
 }
