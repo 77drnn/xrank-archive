@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T10:48:18Z",
+  "generated_at": "2026-12-02T08:55:12Z",
   "scope": "P-season X Match rankings only",
   "history_format_version": 2,
-  "days_processed": 1533,
-  "latest_archive_day": "2026-11-30",
+  "days_processed": 1534,
+  "latest_archive_day": "2026-12-01",
   "seasons": {
     "p-10": {
       "towercontrol": [
@@ -217,22 +217,26 @@
       "towercontrol": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "rainmaker": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "splatzones": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "clamblitz": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ]
     },
     "p-11": {
@@ -259,6 +263,20 @@
         "2025-04",
         "2025-05",
         "2025-06"
+      ]
+    },
+    "p-18": {
+      "towercontrol": [
+        "2026-12"
+      ],
+      "rainmaker": [
+        "2026-12"
+      ],
+      "splatzones": [
+        "2026-12"
+      ],
+      "clamblitz": [
+        "2026-12"
       ]
     },
     "p-13": {
