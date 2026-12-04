@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T11:28:49Z",
+  "generated_at": "2026-12-04T07:52:34Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39700,
+    "total_players": 39735,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -552,7 +552,7 @@
       },
       {
         "player_key": "uid:ajirwibpoxyqs4x24opm",
-        "name": "ちょけったりー",
+        "name": "ダークハムスター",
         "name_at_record": "かばん　ようつべ",
         "rank": 3,
         "rank_at_record": 3,
@@ -3012,7 +3012,7 @@
       },
       {
         "player_key": "uid:qt2g4kzxkao7a5akanmm",
-        "name": "ニンニン・クロタマゴ",
+        "name": "ı",
         "name_at_record": "みやにし　そら",
         "rank": 3,
         "rank_at_record": 3,
@@ -3522,7 +3522,7 @@
       },
       {
         "player_key": "uid:afmayztr6caxmfxwq5pm",
-        "name": "イッペイ",
+        "name": "ブースティングよう1",
         "name_at_record": "Tempo-UP!!",
         "rank": 24,
         "rank_at_record": 24,
@@ -4707,7 +4707,7 @@
       },
       {
         "player_key": "uid:ar6f5eb2l5zzjdlianmm",
-        "name": "うぅ(´;ω; `)",
+        "name": "ブースティングよう2",
         "name_at_record": "に",
         "rank": 32,
         "rank_at_record": 32,
@@ -4932,7 +4932,7 @@
       },
       {
         "player_key": "uid:ab4u2ish266yxzokanmm",
-        "name": "おくむら　りん",
+        "name": "Go EXCEED！",
         "name_at_record": "…カッコよかったよ",
         "rank": 14,
         "rank_at_record": 14,
@@ -5142,7 +5142,7 @@
       },
       {
         "player_key": "uid:aebfeio7d5tnffkmpnmm",
-        "name": "Lemon Tang",
+        "name": "ayune",
         "name_at_record": "jellyous",
         "rank": 5,
         "rank_at_record": 5,
@@ -5772,7 +5772,7 @@
       },
       {
         "player_key": "uid:qfk4piixzny4ufmipnmm",
-        "name": "さくた",
+        "name": "バトルドーム",
         "name_at_record": "sksk",
         "rank": 11,
         "rank_at_record": 11,
@@ -11052,7 +11052,7 @@
       },
       {
         "player_key": "uid:q3yweirwzcp5wqnypnmm",
-        "name": "いまいゆいてぃー",
+        "name": "VYTOeee",
         "name_at_record": "いまい",
         "rank": 91,
         "rank_at_record": 91,
@@ -11412,7 +11412,7 @@
       },
       {
         "player_key": "uid:qqmxrmjgfmogchwgunmm",
-        "name": "いぬのたこ",
+        "name": "どれい",
         "name_at_record": "たこうちゅう",
         "rank": 51,
         "rank_at_record": 51,
@@ -13287,7 +13287,7 @@
       },
       {
         "player_key": "uid:qbhzgosvz6f4orrky73m",
-        "name": "ーωー",
+        "name": "つき",
         "name_at_record": "ーωー",
         "rank": 59,
         "rank_at_record": 59,
@@ -14067,7 +14067,7 @@
       },
       {
         "player_key": "uid:aqow76nhst35riwhanmm",
-        "name": "やはた うみり♪",
+        "name": "みすみ ういか♪",
         "name_at_record": "ルアン・メェイ",
         "rank": 67,
         "rank_at_record": 67,
@@ -17067,7 +17067,7 @@
       },
       {
         "player_key": "uid:ab73kldyq7y5tqo4pnmm",
-        "name": "すしすし★すしたん！",
+        "name": "しょこらみす♪",
         "name_at_record": "しょこらみす♪",
         "rank": 8,
         "rank_at_record": 8,
@@ -17382,7 +17382,7 @@
       },
       {
         "player_key": "uid:qmsfpmwwot2cva4tfomm",
-        "name": "スーモなのだ！！",
+        "name": "カービィなのだ！！",
         "name_at_record": "スーモなのだ！！",
         "rank": 15,
         "rank_at_record": 15,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17524,
+      "total_players": 17543,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23613,7 +23613,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ちょけったりー",
+          "name": "ダークハムスター",
           "name_at_record": "ダークハムスター",
           "rank": 4,
           "rank_at_record": 4,
@@ -24378,7 +24378,7 @@
         },
         {
           "player_key": "uid:qt2g4kzxkao7a5akanmm",
-          "name": "ニンニン・クロタマゴ",
+          "name": "ı",
           "name_at_record": "みやにし　そら",
           "rank": 3,
           "rank_at_record": 3,
@@ -24798,7 +24798,7 @@
         },
         {
           "player_key": "uid:afmayztr6caxmfxwq5pm",
-          "name": "イッペイ",
+          "name": "ブースティングよう1",
           "name_at_record": "Tempo-UP!!",
           "rank": 24,
           "rank_at_record": 24,
@@ -25638,7 +25638,7 @@
         },
         {
           "player_key": "uid:ar6f5eb2l5zzjdlianmm",
-          "name": "うぅ(´;ω; `)",
+          "name": "ブースティングよう2",
           "name_at_record": "に",
           "rank": 32,
           "rank_at_record": 32,
@@ -25788,7 +25788,7 @@
         },
         {
           "player_key": "uid:ab4u2ish266yxzokanmm",
-          "name": "おくむら　りん",
+          "name": "Go EXCEED！",
           "name_at_record": "…カッコよかったよ",
           "rank": 14,
           "rank_at_record": 14,
@@ -27363,7 +27363,7 @@
         },
         {
           "player_key": "uid:aebfeio7d5tnffkmpnmm",
-          "name": "Lemon Tang",
+          "name": "ayune",
           "name_at_record": "jellyous",
           "rank": 28,
           "rank_at_record": 28,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20043,
+      "total_players": 20063,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30218,7 +30218,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ちょけったりー",
+          "name": "ダークハムスター",
           "name_at_record": "かばん　ようつべ",
           "rank": 3,
           "rank_at_record": 3,
@@ -33773,7 +33773,7 @@
         },
         {
           "player_key": "uid:qt2g4kzxkao7a5akanmm",
-          "name": "ニンニン・クロタマゴ",
+          "name": "ı",
           "name_at_record": "わんうえい",
           "rank": 32,
           "rank_at_record": 32,
@@ -35378,7 +35378,7 @@
         },
         {
           "player_key": "uid:ab73kldyq7y5tqo4pnmm",
-          "name": "すしすし★すしたん！",
+          "name": "しょこらみす♪",
           "name_at_record": "しょこらみす♪",
           "rank": 8,
           "rank_at_record": 8,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20069,
+      "total_players": 20091,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -38128,7 +38128,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ちょけったりー",
+          "name": "ダークハムスター",
           "name_at_record": "クアトロ・エスパーダ",
           "rank": 5,
           "rank_at_record": 5,
@@ -43723,7 +43723,7 @@
         },
         {
           "player_key": "uid:qt2g4kzxkao7a5akanmm",
-          "name": "ニンニン・クロタマゴ",
+          "name": "ı",
           "name_at_record": "わんうえい",
           "rank": 68,
           "rank_at_record": 68,
@@ -44203,7 +44203,7 @@
         },
         {
           "player_key": "uid:ab73kldyq7y5tqo4pnmm",
-          "name": "すしすし★すしたん！",
+          "name": "しょこらみす♪",
           "name_at_record": "すしすし★すしたん！",
           "rank": 23,
           "rank_at_record": 23,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20742,
+      "total_players": 20756,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45483,7 +45483,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ちょけったりー",
+          "name": "ダークハムスター",
           "name_at_record": "める",
           "rank": 2,
           "rank_at_record": 2,
@@ -45933,7 +45933,7 @@
         },
         {
           "player_key": "uid:aebfeio7d5tnffkmpnmm",
-          "name": "Lemon Tang",
+          "name": "ayune",
           "name_at_record": "jellyous",
           "rank": 5,
           "rank_at_record": 5,
@@ -46053,7 +46053,7 @@
         },
         {
           "player_key": "uid:qfk4piixzny4ufmipnmm",
-          "name": "さくた",
+          "name": "バトルドーム",
           "name_at_record": "sksk",
           "rank": 11,
           "rank_at_record": 11,
@@ -46083,7 +46083,7 @@
         },
         {
           "player_key": "uid:qt2g4kzxkao7a5akanmm",
-          "name": "ニンニン・クロタマゴ",
+          "name": "ı",
           "name_at_record": "みやにし　そら",
           "rank": 7,
           "rank_at_record": 7,
@@ -48048,7 +48048,7 @@
         },
         {
           "player_key": "uid:qmsfpmwwot2cva4tfomm",
-          "name": "スーモなのだ！！",
+          "name": "カービィなのだ！！",
           "name_at_record": "スーモなのだ！！",
           "rank": 15,
           "rank_at_record": 15,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18026965,
+    "valid_records": 18043538,
     "records_skipped_without_player_key": 0
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T11:27:02Z",
+  "generated_at": "2026-12-04T07:51:03Z",
   "scope": "P-season X Match rankings only",
   "history_format_version": 2,
-  "days_processed": 1535,
-  "latest_archive_day": "2026-12-02",
+  "days_processed": 1536,
+  "latest_archive_day": "2026-12-03",
   "seasons": {
     "p-10": {
       "towercontrol": [
