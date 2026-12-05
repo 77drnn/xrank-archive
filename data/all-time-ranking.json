@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T23:54:21Z",
+  "generated_at": "2026-12-05T07:36:14Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39735,
+    "total_players": 39759,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -192,7 +192,7 @@
       },
       {
         "player_key": "uid:qc6imarrn6qq457lrnmm",
-        "name": "ラストスコア",
+        "name": "Same Blue",
         "name_at_record": "なえなえーロたべる♪",
         "rank": 1,
         "rank_at_record": 1,
@@ -522,7 +522,7 @@
       },
       {
         "player_key": "uid:astxvuqok4h77nfamnmm",
-        "name": "りり",
+        "name": "こんたこ",
         "name_at_record": "ヤチヨ",
         "rank": 1,
         "rank_at_record": 1,
@@ -777,7 +777,7 @@
       },
       {
         "player_key": "uid:avrvpcadcx77ronennmm",
-        "name": "らら",
+        "name": "C_c",
         "name_at_record": "つきにゃん",
         "rank": 7,
         "rank_at_record": 7,
@@ -1617,7 +1617,7 @@
       },
       {
         "player_key": "uid:qigx423svr7w4r5zxomm",
-        "name": "リーナチャン",
+        "name": "ミカリーナ",
         "name_at_record": "なえなえ",
         "rank": 4,
         "rank_at_record": 4,
@@ -2187,7 +2187,7 @@
       },
       {
         "player_key": "uid:qw6kajx7ygk4pd3hanmm",
-        "name": "シラネコ",
+        "name": "アウトレイジもりわき",
         "name_at_record": "シラネコ",
         "rank": 3,
         "rank_at_record": 3,
@@ -7062,7 +7062,7 @@
       },
       {
         "player_key": "uid:qnpljfnus4hat2chanmm",
-        "name": "ヒー",
+        "name": "'_'",
         "name_at_record": "おはよう",
         "rank": 50,
         "rank_at_record": 50,
@@ -8982,7 +8982,7 @@
       },
       {
         "player_key": "uid:awlzuj7rhknjqtowiomm",
-        "name": "たぷんたぷんよ",
+        "name": "グラたんたんおうじ☆",
         "name_at_record": "せんぷくしません！！",
         "rank": 51,
         "rank_at_record": 51,
@@ -9552,7 +9552,7 @@
       },
       {
         "player_key": "uid:augcwl5pceisvcgzspmm",
-        "name": "RD1258~れの~",
+        "name": "れの",
         "name_at_record": "tib",
         "rank": 34,
         "rank_at_record": 34,
@@ -9792,7 +9792,7 @@
       },
       {
         "player_key": "uid:acddfovtnpjvchp2qnmm",
-        "name": "4くみのほうせんくん",
+        "name": "4くみのばかちん",
         "name_at_record": "4くみのドブちんぱん",
         "rank": 6,
         "rank_at_record": 6,
@@ -10917,7 +10917,7 @@
       },
       {
         "player_key": "uid:axij2rqo2v4dwv6hanmm",
-        "name": "shy",
+        "name": "オーバー！",
         "name_at_record": "あいるびーばっく！",
         "rank": 21,
         "rank_at_record": 21,
@@ -11052,7 +11052,7 @@
       },
       {
         "player_key": "uid:q3yweirwzcp5wqnypnmm",
-        "name": "VYTOeee",
+        "name": "いまいゆいてぃー",
         "name_at_record": "いまい",
         "rank": 91,
         "rank_at_record": 91,
@@ -21177,7 +21177,7 @@
       },
       {
         "player_key": "uid:qyddfovesrnzgijhanmm",
-        "name": "みどり",
+        "name": "れんごくきょうじろう",
         "name_at_record": "おォン！！",
         "rank": 51,
         "rank_at_record": 51,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17543,
+      "total_players": 17559,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22848,7 +22848,7 @@
         },
         {
           "player_key": "uid:astxvuqok4h77nfamnmm",
-          "name": "りり",
+          "name": "こんたこ",
           "name_at_record": "ヤチヨ",
           "rank": 1,
           "rank_at_record": 1,
@@ -22998,7 +22998,7 @@
         },
         {
           "player_key": "uid:qc6imarrn6qq457lrnmm",
-          "name": "ラストスコア",
+          "name": "Same Blue",
           "name_at_record": "†ゾルトラーク†",
           "rank": 4,
           "rank_at_record": 4,
@@ -23073,7 +23073,7 @@
         },
         {
           "player_key": "uid:avrvpcadcx77ronennmm",
-          "name": "らら",
+          "name": "C_c",
           "name_at_record": "つきにゃん",
           "rank": 7,
           "rank_at_record": 7,
@@ -25563,7 +25563,7 @@
         },
         {
           "player_key": "uid:qigx423svr7w4r5zxomm",
-          "name": "リーナチャン",
+          "name": "ミカリーナ",
           "name_at_record": "なえなえ",
           "rank": 15,
           "rank_at_record": 15,
@@ -27318,7 +27318,7 @@
         },
         {
           "player_key": "uid:qnpljfnus4hat2chanmm",
-          "name": "ヒー",
+          "name": "'_'",
           "name_at_record": "おはよう",
           "rank": 50,
           "rank_at_record": 50,
@@ -28683,7 +28683,7 @@
         },
         {
           "player_key": "uid:awlzuj7rhknjqtowiomm",
-          "name": "たぷんたぷんよ",
+          "name": "グラたんたんおうじ☆",
           "name_at_record": "せんぷくしません！！",
           "rank": 51,
           "rank_at_record": 51,
@@ -29043,7 +29043,7 @@
         },
         {
           "player_key": "uid:augcwl5pceisvcgzspmm",
-          "name": "RD1258~れの~",
+          "name": "れの",
           "name_at_record": "tib",
           "rank": 34,
           "rank_at_record": 34,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20063,
+      "total_players": 20081,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30203,7 +30203,7 @@
         },
         {
           "player_key": "uid:qc6imarrn6qq457lrnmm",
-          "name": "ラストスコア",
+          "name": "Same Blue",
           "name_at_record": "レゼ",
           "rank": 2,
           "rank_at_record": 2,
@@ -30848,7 +30848,7 @@
         },
         {
           "player_key": "uid:avrvpcadcx77ronennmm",
-          "name": "らら",
+          "name": "C_c",
           "name_at_record": "ハンニバルささき",
           "rank": 8,
           "rank_at_record": 8,
@@ -30938,7 +30938,7 @@
         },
         {
           "player_key": "uid:qw6kajx7ygk4pd3hanmm",
-          "name": "シラネコ",
+          "name": "アウトレイジもりわき",
           "name_at_record": "シラネコ",
           "rank": 3,
           "rank_at_record": 3,
@@ -32618,7 +32618,7 @@
         },
         {
           "player_key": "uid:astxvuqok4h77nfamnmm",
-          "name": "りり",
+          "name": "こんたこ",
           "name_at_record": "ヤチヨ",
           "rank": 12,
           "rank_at_record": 12,
@@ -33188,7 +33188,7 @@
         },
         {
           "player_key": "uid:qigx423svr7w4r5zxomm",
-          "name": "リーナチャン",
+          "name": "ミカリーナ",
           "name_at_record": "フリちゃんす",
           "rank": 10,
           "rank_at_record": 10,
@@ -34058,7 +34058,7 @@
         },
         {
           "player_key": "uid:augcwl5pceisvcgzspmm",
-          "name": "RD1258~れの~",
+          "name": "れの",
           "name_at_record": "れの",
           "rank": 17,
           "rank_at_record": 17,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20091,
+      "total_players": 20103,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37633,7 +37633,7 @@
         },
         {
           "player_key": "uid:qc6imarrn6qq457lrnmm",
-          "name": "ラストスコア",
+          "name": "Same Blue",
           "name_at_record": "なえなえーロたべる♪",
           "rank": 1,
           "rank_at_record": 1,
@@ -37843,7 +37843,7 @@
         },
         {
           "player_key": "uid:avrvpcadcx77ronennmm",
-          "name": "らら",
+          "name": "C_c",
           "name_at_record": "う",
           "rank": 1,
           "rank_at_record": 1,
@@ -37978,7 +37978,7 @@
         },
         {
           "player_key": "uid:qigx423svr7w4r5zxomm",
-          "name": "リーナチャン",
+          "name": "ミカリーナ",
           "name_at_record": "なえなえ",
           "rank": 4,
           "rank_at_record": 4,
@@ -40123,7 +40123,7 @@
         },
         {
           "player_key": "uid:acddfovtnpjvchp2qnmm",
-          "name": "4くみのほうせんくん",
+          "name": "4くみのばかちん",
           "name_at_record": "4くみのドブちんぱん",
           "rank": 6,
           "rank_at_record": 6,
@@ -41338,7 +41338,7 @@
         },
         {
           "player_key": "uid:qnpljfnus4hat2chanmm",
-          "name": "ヒー",
+          "name": "'_'",
           "name_at_record": "a_a",
           "rank": 51,
           "rank_at_record": 51,
@@ -42403,7 +42403,7 @@
         },
         {
           "player_key": "uid:astxvuqok4h77nfamnmm",
-          "name": "りり",
+          "name": "こんたこ",
           "name_at_record": "yuigot",
           "rank": 29,
           "rank_at_record": 29,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20756,
+      "total_players": 20767,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45273,7 +45273,7 @@
         },
         {
           "player_key": "uid:avrvpcadcx77ronennmm",
-          "name": "らら",
+          "name": "C_c",
           "name_at_record": "しろたん",
           "rank": 4,
           "rank_at_record": 4,
@@ -45453,7 +45453,7 @@
         },
         {
           "player_key": "uid:qc6imarrn6qq457lrnmm",
-          "name": "ラストスコア",
+          "name": "Same Blue",
           "name_at_record": "レゼ",
           "rank": 2,
           "rank_at_record": 2,
@@ -49413,7 +49413,7 @@
         },
         {
           "player_key": "uid:augcwl5pceisvcgzspmm",
-          "name": "RD1258~れの~",
+          "name": "れの",
           "name_at_record": "RD-3000",
           "rank": 20,
           "rank_at_record": 20,
@@ -49833,7 +49833,7 @@
         },
         {
           "player_key": "uid:qppnvl5pceisv2olpnmm",
-          "name": "おおさか　しずく",
+          "name": "かのじょぼしゅう!*",
           "name_at_record": "R34 25GT",
           "rank": 21,
           "rank_at_record": 21,
@@ -50973,7 +50973,7 @@
         },
         {
           "player_key": "uid:qttfmpursmipagbvekcn",
-          "name": "GCSH3624",
+          "name": "オマンチャイズ",
           "name_at_record": "GCSH3624",
           "rank": 20,
           "rank_at_record": 20,
@@ -52308,7 +52308,7 @@
         },
         {
           "player_key": "uid:astxvuqok4h77nfamnmm",
-          "name": "りり",
+          "name": "こんたこ",
           "name_at_record": "yuigot",
           "rank": 36,
           "rank_at_record": 36,
@@ -52338,7 +52338,7 @@
         },
         {
           "player_key": "uid:qigx423svr7w4r5zxomm",
-          "name": "リーナチャン",
+          "name": "ミカリーナ",
           "name_at_record": "れなちゃんねる",
           "rank": 35,
           "rank_at_record": 35,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18043538,
+    "valid_records": 18060384,
     "records_skipped_without_player_key": 0
   }
 }
