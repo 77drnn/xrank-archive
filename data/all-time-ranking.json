@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T23:14:57Z",
+  "generated_at": "2026-12-06T07:24:09Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39759,
+    "total_players": 39792,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -582,7 +582,7 @@
       },
       {
         "player_key": "uid:qvedzru4xn5nndxxnnmm",
-        "name": "Wönta-to",
+        "name": "c_C",
         "name_at_record": "かめどら",
         "rank": 1,
         "rank_at_record": 1,
@@ -1452,7 +1452,7 @@
       },
       {
         "player_key": "uid:qpbeuj7rhknjq3tianmm",
-        "name": "〃",
+        "name": "yunc*",
         "name_at_record": "-",
         "rank": 2,
         "rank_at_record": 2,
@@ -1542,7 +1542,7 @@
       },
       {
         "player_key": "uid:qc2w6jn73btyj2srunmm",
-        "name": "オトコダヤン",
+        "name": "ÿ",
         "name_at_record": "あみのふぁいなる",
         "rank": 4,
         "rank_at_record": 4,
@@ -1782,7 +1782,7 @@
       },
       {
         "player_key": "uid:q4uom3jeoznmomhhanmm",
-        "name": "yae",
+        "name": "ダークドレアム",
         "name_at_record": "やえち",
         "rank": 4,
         "rank_at_record": 4,
@@ -1992,7 +1992,7 @@
       },
       {
         "player_key": "uid:qnf6xpsazn3uiscianmm",
-        "name": "Intrusion",
+        "name": "R.tan",
         "name_at_record": "Time Left",
         "rank": 8,
         "rank_at_record": 8,
@@ -3042,7 +3042,7 @@
       },
       {
         "player_key": "uid:an3uhxsyk5ufqguhanmm",
-        "name": "Ω",
+        "name": "ゝ",
         "name_at_record": "∵ƒƒ∴ hatti",
         "rank": 10,
         "rank_at_record": 10,
@@ -6897,7 +6897,7 @@
       },
       {
         "player_key": "uid:qzgdfovesrnzgymhanmm",
-        "name": "パワタス",
+        "name": "そくひっさつ",
         "name_at_record": "わくわくミン",
         "rank": 27,
         "rank_at_record": 27,
@@ -11382,7 +11382,7 @@
       },
       {
         "player_key": "uid:qbclp47nxhwqg6gaj2pm",
-        "name": "Williams",
+        "name": "おにや",
         "name_at_record": "こいめのうびびー",
         "rank": 108,
         "rank_at_record": 108,
@@ -12057,7 +12057,7 @@
       },
       {
         "player_key": "uid:a4tormjgfmogc7bemnmm",
-        "name": "Aisese...",
+        "name": "とこちゃん！",
         "name_at_record": "ちゅ、ぴーたつや",
         "rank": 74,
         "rank_at_record": 74,
@@ -14397,7 +14397,7 @@
       },
       {
         "player_key": "uid:aogllvdhwcwivznhanmm",
-        "name": "KarouMitom",
+        "name": "まぁ、ひとりでやる",
         "name_at_record": "-=・_・=-",
         "rank": 159,
         "rank_at_record": 159,
@@ -14547,7 +14547,7 @@
       },
       {
         "player_key": "uid:q42qwx2t6k7koem4pnmm",
-        "name": "りん",
+        "name": "かみや",
         "name_at_record": "くらべられっこ",
         "rank": 87,
         "rank_at_record": 87,
@@ -20862,7 +20862,7 @@
       },
       {
         "player_key": "uid:q2ykbuve73vt3oikanmm",
-        "name": "はいな？",
+        "name": "ひのさわしろ",
         "name_at_record": "Marycia!",
         "rank": 106,
         "rank_at_record": 106,
@@ -21792,7 +21792,7 @@
       },
       {
         "player_key": "uid:qmhm2rqo2v4dw5bzfnmm",
-        "name": "エメ！",
+        "name": "るみだお",
         "name_at_record": "エメ！",
         "rank": 22,
         "rank_at_record": 22,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17559,
+      "total_players": 17581,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22893,7 +22893,7 @@
         },
         {
           "player_key": "uid:qvedzru4xn5nndxxnnmm",
-          "name": "Wönta-to",
+          "name": "c_C",
           "name_at_record": "かめどら",
           "rank": 1,
           "rank_at_record": 1,
@@ -23418,7 +23418,7 @@
         },
         {
           "player_key": "uid:qpbeuj7rhknjq3tianmm",
-          "name": "〃",
+          "name": "yunc*",
           "name_at_record": "-",
           "rank": 2,
           "rank_at_record": 2,
@@ -23718,7 +23718,7 @@
         },
         {
           "player_key": "uid:qnf6xpsazn3uiscianmm",
-          "name": "Intrusion",
+          "name": "R.tan",
           "name_at_record": "Time Left",
           "rank": 8,
           "rank_at_record": 8,
@@ -27243,7 +27243,7 @@
         },
         {
           "player_key": "uid:qzgdfovesrnzgymhanmm",
-          "name": "パワタス",
+          "name": "そくひっさつ",
           "name_at_record": "わくわくミン",
           "rank": 27,
           "rank_at_record": 27,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20081,
+      "total_players": 20104,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30488,7 +30488,7 @@
         },
         {
           "player_key": "uid:qvedzru4xn5nndxxnnmm",
-          "name": "Wönta-to",
+          "name": "c_C",
           "name_at_record": "かめたん",
           "rank": 3,
           "rank_at_record": 3,
@@ -30668,7 +30668,7 @@
         },
         {
           "player_key": "uid:qc2w6jn73btyj2srunmm",
-          "name": "オトコダヤン",
+          "name": "ÿ",
           "name_at_record": "あみのふぁいなる",
           "rank": 4,
           "rank_at_record": 4,
@@ -32588,7 +32588,7 @@
         },
         {
           "player_key": "uid:qpbeuj7rhknjq3tianmm",
-          "name": "〃",
+          "name": "yunc*",
           "name_at_record": "karina*",
           "rank": 18,
           "rank_at_record": 18,
@@ -33533,7 +33533,7 @@
         },
         {
           "player_key": "uid:an3uhxsyk5ufqguhanmm",
-          "name": "Ω",
+          "name": "ゝ",
           "name_at_record": "Switch2ほしい",
           "rank": 4,
           "rank_at_record": 4,
@@ -34613,7 +34613,7 @@
         },
         {
           "player_key": "uid:qnf6xpsazn3uiscianmm",
-          "name": "Intrusion",
+          "name": "R.tan",
           "name_at_record": "DARKEN",
           "rank": 15,
           "rank_at_record": 15,
@@ -35438,7 +35438,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "yae",
+          "name": "ダークドレアム",
           "name_at_record": "Yae",
           "rank": 10,
           "rank_at_record": 10,
@@ -36608,7 +36608,7 @@
         },
         {
           "player_key": "uid:aogllvdhwcwivznhanmm",
-          "name": "KarouMitom",
+          "name": "まぁ、ひとりでやる",
           "name_at_record": "-=・_・=-",
           "rank": 62,
           "rank_at_record": 62,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20103,
+      "total_players": 20119,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37813,7 +37813,7 @@
         },
         {
           "player_key": "uid:qvedzru4xn5nndxxnnmm",
-          "name": "Wönta-to",
+          "name": "c_C",
           "name_at_record": "Mekatang",
           "rank": 2,
           "rank_at_record": 2,
@@ -38023,7 +38023,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "yae",
+          "name": "ダークドレアム",
           "name_at_record": "やえち",
           "rank": 4,
           "rank_at_record": 4,
@@ -38428,7 +38428,7 @@
         },
         {
           "player_key": "uid:an3uhxsyk5ufqguhanmm",
-          "name": "Ω",
+          "name": "ゝ",
           "name_at_record": "∵ƒƒ∴ hatti",
           "rank": 10,
           "rank_at_record": 10,
@@ -43048,7 +43048,7 @@
         },
         {
           "player_key": "uid:qmhm2rqo2v4dw5bzfnmm",
-          "name": "エメ！",
+          "name": "るみだお",
           "name_at_record": "エメ！",
           "rank": 22,
           "rank_at_record": 22,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20767,
+      "total_players": 20781,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45423,7 +45423,7 @@
         },
         {
           "player_key": "uid:qvedzru4xn5nndxxnnmm",
-          "name": "Wönta-to",
+          "name": "c_C",
           "name_at_record": "かめた",
           "rank": 10,
           "rank_at_record": 10,
@@ -46728,7 +46728,7 @@
         },
         {
           "player_key": "uid:qpbeuj7rhknjq3tianmm",
-          "name": "〃",
+          "name": "yunc*",
           "name_at_record": "karina*",
           "rank": 17,
           "rank_at_record": 17,
@@ -46893,7 +46893,7 @@
         },
         {
           "player_key": "uid:an3uhxsyk5ufqguhanmm",
-          "name": "Ω",
+          "name": "ゝ",
           "name_at_record": "あつ",
           "rank": 5,
           "rank_at_record": 5,
@@ -47583,7 +47583,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "yae",
+          "name": "ダークドレアム",
           "name_at_record": "やえち",
           "rank": 12,
           "rank_at_record": 12,
@@ -51303,7 +51303,7 @@
         },
         {
           "player_key": "uid:qc2w6jn73btyj2srunmm",
-          "name": "オトコダヤン",
+          "name": "ÿ",
           "name_at_record": "あみのふぁいなる",
           "rank": 38,
           "rank_at_record": 38,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18060384,
+    "valid_records": 18077023,
     "records_skipped_without_player_key": 0
   }
 }
