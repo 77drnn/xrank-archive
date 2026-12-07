@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T23:19:32Z",
+  "generated_at": "2026-12-07T07:57:38Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39792,
+    "total_players": 39823,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -612,7 +612,7 @@
       },
       {
         "player_key": "uid:aax4c6m4kmdrpjfwinmm",
-        "name": "たいまんぼしゅう",
+        "name": "おかあさんにかんしゃ",
         "name_at_record": "スリュー^▽^",
         "rank": 5,
         "rank_at_record": 5,
@@ -1137,7 +1137,7 @@
       },
       {
         "player_key": "uid:a4z2uerpvsr4dcjhfnmm",
-        "name": "かれん",
+        "name": "れいちゃん",
         "name_at_record": "たちくらみTV",
         "rank": 6,
         "rank_at_record": 6,
@@ -2487,7 +2487,7 @@
       },
       {
         "player_key": "uid:apvqv3f7thr35vd5onmm",
-        "name": "LGBTうけいれない",
+        "name": "moxyzworld",
         "name_at_record": "トイ",
         "rank": 13,
         "rank_at_record": 13,
@@ -4497,7 +4497,7 @@
       },
       {
         "player_key": "uid:al3zhxsyk5ufqotvlnmm",
-        "name": "daylily",
+        "name": "Nakura",
         "name_at_record": "Can U Be",
         "rank": 11,
         "rank_at_record": 11,
@@ -4632,7 +4632,7 @@
       },
       {
         "player_key": "uid:qzeromwwot2cvy3hanmm",
-        "name": "ゆーch★",
+        "name": "N-ZAP85",
         "name_at_record": "ゆーch★",
         "rank": 5,
         "rank_at_record": 5,
@@ -8382,7 +8382,7 @@
       },
       {
         "player_key": "uid:aa675vfrlqdmcwwgbnmm",
-        "name": "blue sky",
+        "name": "ブルーハムハム",
         "name_at_record": "ちょいかた",
         "rank": 4,
         "rank_at_record": 4,
@@ -8742,7 +8742,7 @@
       },
       {
         "player_key": "uid:aairqcadcx77rgewfsmm",
-        "name": "しゃーぷpencil",
+        "name": "RK_みかんゼリ～☆",
         "name_at_record": "さはらぐみとつげき",
         "rank": 9,
         "rank_at_record": 9,
@@ -15447,7 +15447,7 @@
       },
       {
         "player_key": "uid:afnxipxt57ytviv6aomm",
-        "name": "すしすし★すしたん！",
+        "name": "ヒーローシューター",
         "name_at_record": "デロスサントス",
         "rank": 24,
         "rank_at_record": 24,
@@ -15912,7 +15912,7 @@
       },
       {
         "player_key": "uid:aphgxp7t65u3tr5hanmm",
-        "name": "であいがしら",
+        "name": "ドラゴンエナジー",
         "name_at_record": "ほのぼのはげさん",
         "rank": 141,
         "rank_at_record": 141,
@@ -16032,7 +16032,7 @@
       },
       {
         "player_key": "uid:qzdx2ish266yxz7mgnmm",
-        "name": "10",
+        "name": "ばんだな",
         "name_at_record": "Rita",
         "rank": 37,
         "rank_at_record": 37,
@@ -16632,7 +16632,7 @@
       },
       {
         "player_key": "uid:abbriij53r5pnlandivm",
-        "name": "まじょっこわどくん",
+        "name": "Sunrise",
         "name_at_record": "ゼクロム",
         "rank": 27,
         "rank_at_record": 27,
@@ -19017,7 +19017,7 @@
       },
       {
         "player_key": "uid:azjaqiurqakjnuepqnmm",
-        "name": "シュガーコート",
+        "name": "きみはゲームじゃない",
         "name_at_record": "ace。ぱぶろっぴ",
         "rank": 15,
         "rank_at_record": 15,
@@ -20967,7 +20967,7 @@
       },
       {
         "player_key": "uid:qviwomwwot2cvahimnmm",
-        "name": "まさやたうんようつべ",
+        "name": "AFTERIMAGE",
         "name_at_record": "まさやたうんようつべ",
         "rank": 36,
         "rank_at_record": 36,
@@ -21882,7 +21882,7 @@
       },
       {
         "player_key": "uid:adumnjzidkilo7buvnmm",
-        "name": "イエチイ",
+        "name": "8",
         "name_at_record": "symB",
         "rank": 58,
         "rank_at_record": 58,
@@ -21897,7 +21897,7 @@
       },
       {
         "player_key": "uid:ay63dimaoprqcqckanmm",
-        "name": "ともりあらいおん",
+        "name": "せんどうしゃ",
         "name_at_record": "ともりあらいおん",
         "rank": 88,
         "rank_at_record": 88,
@@ -21972,7 +21972,7 @@
       },
       {
         "player_key": "uid:aaxuezfxigrcoj3fsnmm",
-        "name": "   ROBBEC_",
+        "name": "ebbor",
         "name_at_record": "   ROBBEC_",
         "rank": 247,
         "rank_at_record": 247,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17581,
+      "total_players": 17597,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23703,7 +23703,7 @@
         },
         {
           "player_key": "uid:a4z2uerpvsr4dcjhfnmm",
-          "name": "かれん",
+          "name": "れいちゃん",
           "name_at_record": "zせんしかれーうどん",
           "rank": 13,
           "rank_at_record": 13,
@@ -24093,7 +24093,7 @@
         },
         {
           "player_key": "uid:apvqv3f7thr35vd5onmm",
-          "name": "LGBTうけいれない",
+          "name": "moxyzworld",
           "name_at_record": "トイ",
           "rank": 13,
           "rank_at_record": 13,
@@ -24303,7 +24303,7 @@
         },
         {
           "player_key": "uid:aax4c6m4kmdrpjfwinmm",
-          "name": "たいまんぼしゅう",
+          "name": "おかあさんにかんしゃ",
           "name_at_record": "3れんしょうくん",
           "rank": 18,
           "rank_at_record": 18,
@@ -25398,7 +25398,7 @@
         },
         {
           "player_key": "uid:al3zhxsyk5ufqotvlnmm",
-          "name": "daylily",
+          "name": "Nakura",
           "name_at_record": "Can U Be",
           "rank": 11,
           "rank_at_record": 11,
@@ -29148,7 +29148,7 @@
         },
         {
           "player_key": "uid:qzeromwwot2cvy3hanmm",
-          "name": "ゆーch★",
+          "name": "N-ZAP85",
           "name_at_record": "ゆーch^.^",
           "rank": 45,
           "rank_at_record": 45,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20104,
+      "total_players": 20126,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30473,7 +30473,7 @@
         },
         {
           "player_key": "uid:a4z2uerpvsr4dcjhfnmm",
-          "name": "かれん",
+          "name": "れいちゃん",
           "name_at_record": "たちくらみTV",
           "rank": 6,
           "rank_at_record": 6,
@@ -31703,7 +31703,7 @@
         },
         {
           "player_key": "uid:aax4c6m4kmdrpjfwinmm",
-          "name": "たいまんぼしゅう",
+          "name": "おかあさんにかんしゃ",
           "name_at_record": "スリュー",
           "rank": 9,
           "rank_at_record": 9,
@@ -32828,7 +32828,7 @@
         },
         {
           "player_key": "uid:aairqcadcx77rgewfsmm",
-          "name": "しゃーぷpencil",
+          "name": "RK_みかんゼリ～☆",
           "name_at_record": "さはらぐみとつげき",
           "rank": 9,
           "rank_at_record": 9,
@@ -34688,7 +34688,7 @@
         },
         {
           "player_key": "uid:qzeromwwot2cvy3hanmm",
-          "name": "ゆーch★",
+          "name": "N-ZAP85",
           "name_at_record": "ゆーch★",
           "rank": 23,
           "rank_at_record": 23,
@@ -34988,7 +34988,7 @@
         },
         {
           "player_key": "uid:afnxipxt57ytviv6aomm",
-          "name": "すしすし★すしたん！",
+          "name": "ヒーローシューター",
           "name_at_record": "overcome*♭",
           "rank": 10,
           "rank_at_record": 10,
@@ -36848,7 +36848,7 @@
         },
         {
           "player_key": "uid:qviwomwwot2cvahimnmm",
-          "name": "まさやたうんようつべ",
+          "name": "AFTERIMAGE",
           "name_at_record": "まさやたうんようつべ",
           "rank": 36,
           "rank_at_record": 36,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20119,
+      "total_players": 20129,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37708,7 +37708,7 @@
         },
         {
           "player_key": "uid:aax4c6m4kmdrpjfwinmm",
-          "name": "たいまんぼしゅう",
+          "name": "おかあさんにかんしゃ",
           "name_at_record": "スリュー^▽^",
           "rank": 5,
           "rank_at_record": 5,
@@ -38833,7 +38833,7 @@
         },
         {
           "player_key": "uid:qzeromwwot2cvy3hanmm",
-          "name": "ゆーch★",
+          "name": "N-ZAP85",
           "name_at_record": "ゆーch★",
           "rank": 5,
           "rank_at_record": 5,
@@ -39748,7 +39748,7 @@
         },
         {
           "player_key": "uid:aa675vfrlqdmcwwgbnmm",
-          "name": "blue sky",
+          "name": "ブルーハムハム",
           "name_at_record": "ちょいかた",
           "rank": 4,
           "rank_at_record": 4,
@@ -40528,7 +40528,7 @@
         },
         {
           "player_key": "uid:a4z2uerpvsr4dcjhfnmm",
-          "name": "かれん",
+          "name": "れいちゃん",
           "name_at_record": "たちくらみTV",
           "rank": 39,
           "rank_at_record": 39,
@@ -41503,7 +41503,7 @@
         },
         {
           "player_key": "uid:afnxipxt57ytviv6aomm",
-          "name": "すしすし★すしたん！",
+          "name": "ヒーローシューター",
           "name_at_record": "デロスサントス",
           "rank": 24,
           "rank_at_record": 24,
@@ -41758,7 +41758,7 @@
         },
         {
           "player_key": "uid:abbriij53r5pnlandivm",
-          "name": "まじょっこわどくん",
+          "name": "Sunrise",
           "name_at_record": "ゼクロム",
           "rank": 27,
           "rank_at_record": 27,
@@ -42298,7 +42298,7 @@
         },
         {
           "player_key": "uid:azjaqiurqakjnuepqnmm",
-          "name": "シュガーコート",
+          "name": "きみはゲームじゃない",
           "name_at_record": "ace。ぱぶろっぴ",
           "rank": 15,
           "rank_at_record": 15,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20781,
+      "total_players": 20796,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45288,7 +45288,7 @@
         },
         {
           "player_key": "uid:aax4c6m4kmdrpjfwinmm",
-          "name": "たいまんぼしゅう",
+          "name": "おかあさんにかんしゃ",
           "name_at_record": "スパッタリーつかい",
           "rank": 4,
           "rank_at_record": 4,
@@ -46578,7 +46578,7 @@
         },
         {
           "player_key": "uid:qzeromwwot2cvy3hanmm",
-          "name": "ゆーch★",
+          "name": "N-ZAP85",
           "name_at_record": "ゆーch☆",
           "rank": 4,
           "rank_at_record": 4,
@@ -47928,7 +47928,7 @@
         },
         {
           "player_key": "uid:a4z2uerpvsr4dcjhfnmm",
-          "name": "かれん",
+          "name": "れいちゃん",
           "name_at_record": "　　　　　　　かれん",
           "rank": 3,
           "rank_at_record": 3,
@@ -50358,7 +50358,7 @@
         },
         {
           "player_key": "uid:aa675vfrlqdmcwwgbnmm",
-          "name": "blue sky",
+          "name": "ブルーハムハム",
           "name_at_record": "さくら　はるか",
           "rank": 24,
           "rank_at_record": 24,
@@ -50913,7 +50913,7 @@
         },
         {
           "player_key": "uid:qvqcfmxsxqeeuo4jztom",
-          "name": "インクリング",
+          "name": "かわいcuteごめん",
           "name_at_record": "ゆゆ",
           "rank": 39,
           "rank_at_record": 39,
@@ -50988,7 +50988,7 @@
         },
         {
           "player_key": "uid:apvqv3f7thr35vd5onmm",
-          "name": "LGBTうけいれない",
+          "name": "moxyzworld",
           "name_at_record": "バレルもちたい; ;",
           "rank": 8,
           "rank_at_record": 8,
@@ -51078,7 +51078,7 @@
         },
         {
           "player_key": "uid:qprb7ow2gjxukskqhomm",
-          "name": "くろとっぴとぴと",
+          "name": "とっぴーなかんがえ",
           "name_at_record": "くろろろとっぴーむ",
           "rank": 11,
           "rank_at_record": 11,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18077023,
+    "valid_records": 18093203,
     "records_skipped_without_player_key": 0
   }
 }
