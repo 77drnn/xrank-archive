@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:21:51Z",
+  "generated_at": "2026-12-09T05:40:32Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39840,
+    "total_players": 39859,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -27,7 +27,7 @@
       },
       {
         "player_key": "uid:qdovn3umrfntlfgbqnmm",
-        "name": "ろぶすたああああああ",
+        "name": "C_C",
         "name_at_record": "rbst",
         "rank": 1,
         "rank_at_record": 1,
@@ -162,7 +162,7 @@
       },
       {
         "player_key": "uid:arxov3f7thr355jpmnmm",
-        "name": "4649",
+        "name": "4645",
         "name_at_record": "azribobo",
         "rank": 3,
         "rank_at_record": 3,
@@ -1677,7 +1677,7 @@
       },
       {
         "player_key": "uid:awefkem22amj2tqhanmm",
-        "name": "Booo!",
+        "name": "kairi♪",
         "name_at_record": "kairi♪",
         "rank": 11,
         "rank_at_record": 11,
@@ -1827,7 +1827,7 @@
       },
       {
         "player_key": "uid:qjxzomwwot2cvaqfqnmm",
-        "name": "ズルズキンぱまおか",
+        "name": "ハンニョムチキン",
         "name_at_record": "あぶりビン",
         "rank": 2,
         "rank_at_record": 2,
@@ -2637,7 +2637,7 @@
       },
       {
         "player_key": "uid:qb2hloaq5r2xb5qahomm",
-        "name": "せ",
+        "name": "(⌒,_ゝ⌒)",
         "name_at_record": "あ",
         "rank": 26,
         "rank_at_record": 26,
@@ -3072,7 +3072,7 @@
       },
       {
         "player_key": "uid:anhb533x4p6xjyugrpmm",
-        "name": "らっきーぱんだ",
+        "name": "まいけるがマイクける",
         "name_at_record": "お",
         "rank": 9,
         "rank_at_record": 9,
@@ -6642,7 +6642,7 @@
       },
       {
         "player_key": "uid:alnqoyr73kj3bs7ionmm",
-        "name": "Cyaegha",
+        "name": "トリルカ",
         "name_at_record": "トリルカ",
         "rank": 4,
         "rank_at_record": 4,
@@ -9912,7 +9912,7 @@
       },
       {
         "player_key": "uid:ahv5kbwubkiloxyokbnm",
-        "name": "マスカルたなか",
+        "name": "あしたもしごと0～0",
         "name_at_record": "ブンブンドライブン♪",
         "rank": 7,
         "rank_at_record": 7,
@@ -10707,7 +10707,7 @@
       },
       {
         "player_key": "uid:qwq4fkxwwgndelco43zm",
-        "name": "†ねこはいだい†",
+        "name": "ephemeral",
         "name_at_record": "あいす　　　　　のみ",
         "rank": 9,
         "rank_at_record": 9,
@@ -11982,7 +11982,7 @@
       },
       {
         "player_key": "uid:al6cuj7rhknjqlhhanmm",
-        "name": "`(^ . ^ )>",
+        "name": "イカノルディック",
         "name_at_record": "でぱまる",
         "rank": 34,
         "rank_at_record": 34,
@@ -13827,7 +13827,7 @@
       },
       {
         "player_key": "uid:ap4vloaq5r2xb5rrxsmm",
-        "name": "いけいけどんどん",
+        "name": "レント",
         "name_at_record": "しゅうまいEX",
         "rank": 59,
         "rank_at_record": 59,
@@ -16752,7 +16752,7 @@
       },
       {
         "player_key": "uid:qexgj67zv6b3qldfpnmm",
-        "name": "たせきしこう",
+        "name": "あ",
         "name_at_record": "かみってる！",
         "rank": 5,
         "rank_at_record": 5,
@@ -17817,7 +17817,7 @@
       },
       {
         "player_key": "uid:aixbfxnsmuwseyodsnmm",
-        "name": "きぼう",
+        "name": "endless",
         "name_at_record": "きぼう",
         "rank": 19,
         "rank_at_record": 19,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17602,
+      "total_players": 17612,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22548,7 +22548,7 @@
         },
         {
           "player_key": "uid:qdovn3umrfntlfgbqnmm",
-          "name": "ろぶすたああああああ",
+          "name": "C_C",
           "name_at_record": "ろぶたま",
           "rank": 1,
           "rank_at_record": 1,
@@ -22758,7 +22758,7 @@
         },
         {
           "player_key": "uid:arxov3f7thr355jpmnmm",
-          "name": "4649",
+          "name": "4645",
           "name_at_record": "azribobo",
           "rank": 3,
           "rank_at_record": 3,
@@ -23583,7 +23583,7 @@
         },
         {
           "player_key": "uid:qjxzomwwot2cvaqfqnmm",
-          "name": "ズルズキンぱまおか",
+          "name": "ハンニョムチキン",
           "name_at_record": "あぶりビン",
           "rank": 2,
           "rank_at_record": 2,
@@ -24018,7 +24018,7 @@
         },
         {
           "player_key": "uid:awefkem22amj2tqhanmm",
-          "name": "Booo!",
+          "name": "kairi♪",
           "name_at_record": "kairi♪",
           "rank": 21,
           "rank_at_record": 21,
@@ -24198,7 +24198,7 @@
         },
         {
           "player_key": "uid:qb2hloaq5r2xb5qahomm",
-          "name": "せ",
+          "name": "(⌒,_ゝ⌒)",
           "name_at_record": "あ",
           "rank": 26,
           "rank_at_record": 26,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20132,
+      "total_players": 20144,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30038,7 +30038,7 @@
         },
         {
           "player_key": "uid:qdovn3umrfntlfgbqnmm",
-          "name": "ろぶすたああああああ",
+          "name": "C_C",
           "name_at_record": "rbst",
           "rank": 1,
           "rank_at_record": 1,
@@ -30863,7 +30863,7 @@
         },
         {
           "player_key": "uid:awefkem22amj2tqhanmm",
-          "name": "Booo!",
+          "name": "kairi♪",
           "name_at_record": "kairi♪",
           "rank": 12,
           "rank_at_record": 12,
@@ -30908,7 +30908,7 @@
         },
         {
           "player_key": "uid:arxov3f7thr355jpmnmm",
-          "name": "4649",
+          "name": "4645",
           "name_at_record": "azribobo",
           "rank": 13,
           "rank_at_record": 13,
@@ -31598,7 +31598,7 @@
         },
         {
           "player_key": "uid:anhb533x4p6xjyugrpmm",
-          "name": "らっきーぱんだ",
+          "name": "まいけるがマイクける",
           "name_at_record": "お",
           "rank": 9,
           "rank_at_record": 9,
@@ -32078,7 +32078,7 @@
         },
         {
           "player_key": "uid:alnqoyr73kj3bs7ionmm",
-          "name": "Cyaegha",
+          "name": "トリルカ",
           "name_at_record": "トリルカ",
           "rank": 4,
           "rank_at_record": 4,
@@ -33218,7 +33218,7 @@
         },
         {
           "player_key": "uid:ahv5kbwubkiloxyokbnm",
-          "name": "マスカルたなか",
+          "name": "あしたもしごと0～0",
           "name_at_record": "ブンブンドライブン♪",
           "rank": 7,
           "rank_at_record": 7,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20145,
+      "total_players": 20154,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37543,7 +37543,7 @@
         },
         {
           "player_key": "uid:qdovn3umrfntlfgbqnmm",
-          "name": "ろぶすたああああああ",
+          "name": "C_C",
           "name_at_record": "ろぶた",
           "rank": 1,
           "rank_at_record": 1,
@@ -37603,7 +37603,7 @@
         },
         {
           "player_key": "uid:arxov3f7thr355jpmnmm",
-          "name": "4649",
+          "name": "4645",
           "name_at_record": "azribobo",
           "rank": 3,
           "rank_at_record": 3,
@@ -37993,7 +37993,7 @@
         },
         {
           "player_key": "uid:awefkem22amj2tqhanmm",
-          "name": "Booo!",
+          "name": "kairi♪",
           "name_at_record": "kairi♪",
           "rank": 11,
           "rank_at_record": 11,
@@ -38443,7 +38443,7 @@
         },
         {
           "player_key": "uid:anhb533x4p6xjyugrpmm",
-          "name": "らっきーぱんだ",
+          "name": "まいけるがマイクける",
           "name_at_record": "お",
           "rank": 9,
           "rank_at_record": 9,
@@ -39808,7 +39808,7 @@
         },
         {
           "player_key": "uid:qjxzomwwot2cvaqfqnmm",
-          "name": "ズルズキンぱまおか",
+          "name": "ハンニョムチキン",
           "name_at_record": "にゃびるじょー",
           "rank": 26,
           "rank_at_record": 26,
@@ -40303,7 +40303,7 @@
         },
         {
           "player_key": "uid:qwq4fkxwwgndelco43zm",
-          "name": "†ねこはいだい†",
+          "name": "ephemeral",
           "name_at_record": "あいす　　　　　のみ",
           "rank": 9,
           "rank_at_record": 9,
@@ -41788,7 +41788,7 @@
         },
         {
           "player_key": "uid:qexgj67zv6b3qldfpnmm",
-          "name": "たせきしこう",
+          "name": "あ",
           "name_at_record": "かみってる！",
           "rank": 5,
           "rank_at_record": 5,
@@ -42058,7 +42058,7 @@
         },
         {
           "player_key": "uid:aixbfxnsmuwseyodsnmm",
-          "name": "きぼう",
+          "name": "endless",
           "name_at_record": "きぼう",
           "rank": 19,
           "rank_at_record": 19,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20807,
+      "total_players": 20814,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45048,7 +45048,7 @@
         },
         {
           "player_key": "uid:qdovn3umrfntlfgbqnmm",
-          "name": "ろぶすたああああああ",
+          "name": "C_C",
           "name_at_record": "ろぶた",
           "rank": 1,
           "rank_at_record": 1,
@@ -45213,7 +45213,7 @@
         },
         {
           "player_key": "uid:arxov3f7thr355jpmnmm",
-          "name": "4649",
+          "name": "4645",
           "name_at_record": "azribobo",
           "rank": 2,
           "rank_at_record": 2,
@@ -45918,7 +45918,7 @@
         },
         {
           "player_key": "uid:awefkem22amj2tqhanmm",
-          "name": "Booo!",
+          "name": "kairi♪",
           "name_at_record": "すやすやカビゴン",
           "rank": 8,
           "rank_at_record": 8,
@@ -47643,7 +47643,7 @@
         },
         {
           "player_key": "uid:anhb533x4p6xjyugrpmm",
-          "name": "らっきーぱんだ",
+          "name": "まいけるがマイクける",
           "name_at_record": "さっちゃん　つべ∵",
           "rank": 18,
           "rank_at_record": 18,
@@ -51963,7 +51963,7 @@
         },
         {
           "player_key": "uid:qjxzomwwot2cvaqfqnmm",
-          "name": "ズルズキンぱまおか",
+          "name": "ハンニョムチキン",
           "name_at_record": "おみさん",
           "rank": 9,
           "rank_at_record": 9,
@@ -52068,7 +52068,7 @@
         },
         {
           "player_key": "uid:alnqoyr73kj3bs7ionmm",
-          "name": "Cyaegha",
+          "name": "トリルカ",
           "name_at_record": "furineko",
           "rank": 46,
           "rank_at_record": 46,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18108866,
+    "valid_records": 18123452,
     "records_skipped_without_player_key": 0
   }
 }
