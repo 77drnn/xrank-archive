@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T17:31:17Z",
+  "generated_at": "2026-12-14T07:47:14Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39949,
+    "total_players": 39964,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -492,7 +492,7 @@
       },
       {
         "player_key": "uid:ady5qxobziesqlfianmm",
-        "name": "pt0sp",
+        "name": "○ △ □ ◇ ▽",
         "name_at_record": "pt0sp",
         "rank": 2,
         "rank_at_record": 2,
@@ -642,7 +642,7 @@
       },
       {
         "player_key": "uid:auf7sjbgz7xovgvgonmm",
-        "name": "かつおエキスパウダー",
+        "name": "きづかい",
         "name_at_record": "OKP",
         "rank": 3,
         "rank_at_record": 3,
@@ -897,7 +897,7 @@
       },
       {
         "player_key": "uid:agh3357se6tlkh26pnmm",
-        "name": "うい",
+        "name": "トリッピー",
         "name_at_record": "キぞく_ちらちゃんね",
         "rank": 3,
         "rank_at_record": 3,
@@ -1167,7 +1167,7 @@
       },
       {
         "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-        "name": "アンニュイプリン",
+        "name": "Fluffy",
         "name_at_record": "Jangmo-o",
         "rank": 16,
         "rank_at_record": 16,
@@ -1782,7 +1782,7 @@
       },
       {
         "player_key": "uid:q4uom3jeoznmomhhanmm",
-        "name": "ダークドレアム",
+        "name": "といといやぇやぇ",
         "name_at_record": "やえち",
         "rank": 4,
         "rank_at_record": 4,
@@ -2622,7 +2622,7 @@
       },
       {
         "player_key": "uid:a7tnuox6afilfidhanmm",
-        "name": "Ex Catfood",
+        "name": "ちょくせん→オトコォ",
         "name_at_record": "こぞプラ_まる",
         "rank": 10,
         "rank_at_record": 10,
@@ -3687,7 +3687,7 @@
       },
       {
         "player_key": "uid:qwhutxcultmusc7nvsmm",
-        "name": "わすれられないの",
+        "name": "あのこ",
         "name_at_record": "わすれられないの",
         "rank": 2,
         "rank_at_record": 2,
@@ -3912,7 +3912,7 @@
       },
       {
         "player_key": "uid:a7p2aatzqusrostlcnmm",
-        "name": "ナナツカゼ",
+        "name": "ファムスール",
         "name_at_record": "ナナツカゼ",
         "rank": 12,
         "rank_at_record": 12,
@@ -4497,7 +4497,7 @@
       },
       {
         "player_key": "uid:al3zhxsyk5ufqotvlnmm",
-        "name": "daylily",
+        "name": "Nakura",
         "name_at_record": "Can U Be",
         "rank": 11,
         "rank_at_record": 11,
@@ -7557,7 +7557,7 @@
       },
       {
         "player_key": "uid:ae5eipxt57ytvacianmm",
-        "name": "がんばる",
+        "name": "シューター",
         "name_at_record": "RIG_ひいらぎ",
         "rank": 48,
         "rank_at_record": 48,
@@ -7827,7 +7827,7 @@
       },
       {
         "player_key": "uid:qlprbjx7ygk4plmi4tmm",
-        "name": "せいしんりょく",
+        "name": "むらさきしきぶーーん",
         "name_at_record": "フレアドライブ",
         "rank": 5,
         "rank_at_record": 5,
@@ -8007,7 +8007,7 @@
       },
       {
         "player_key": "uid:auctyneoaepfbwrianmm",
-        "name": "13",
+        "name": "いんせき",
         "name_at_record": "こぞプラ_うーーーめ",
         "rank": 85,
         "rank_at_record": 85,
@@ -8547,7 +8547,7 @@
       },
       {
         "player_key": "uid:qr34s3x76psxpcwkanmm",
-        "name": "こぞプラ_あまうり",
+        "name": "えてふえてめいじん",
         "name_at_record": "レジェンドOB",
         "rank": 13,
         "rank_at_record": 13,
@@ -8967,7 +8967,7 @@
       },
       {
         "player_key": "uid:artzbatzqusrosa7fsmm",
-        "name": "びっとぶい",
+        "name": "おちびちゃん！",
         "name_at_record": "gladiolus",
         "rank": 29,
         "rank_at_record": 29,
@@ -10647,7 +10647,7 @@
       },
       {
         "player_key": "uid:q7onjymna5bbbc7cdnmm",
-        "name": "なつかしい",
+        "name": "No.5",
         "name_at_record": "わたしはのりたま",
         "rank": 3,
         "rank_at_record": 3,
@@ -11547,7 +11547,7 @@
       },
       {
         "player_key": "uid:qw5o3z2uqf4kredhanmm",
-        "name": "みずこまつv^_^",
+        "name": "2",
         "name_at_record": "やまうちはるきおし！",
         "rank": 122,
         "rank_at_record": 122,
@@ -11847,7 +11847,7 @@
       },
       {
         "player_key": "uid:aa36i67zv6b3qdrhanmm",
-        "name": "ネバーランド",
+        "name": "マルシィ",
         "name_at_record": "にゃんちゆう",
         "rank": 99,
         "rank_at_record": 99,
@@ -12417,7 +12417,7 @@
       },
       {
         "player_key": "uid:agbneio7d5tnfnkoynmm",
-        "name": "Velvet",
+        "name": "DatThunder",
         "name_at_record": "tar pit",
         "rank": 5,
         "rank_at_record": 5,
@@ -13091,6 +13091,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:qbhzgosvz6f4orrky73m",
+        "name": "つき",
+        "name_at_record": "つき",
+        "rank": 2,
+        "rank_at_record": 2,
+        "x_power": 3281.7,
+        "weapon": "Dynamo Roller",
+        "name_id": "24475",
+        "rule": "splatzones",
+        "season": "p-18",
+        "at": "2026-12-13T15:22:27Z",
+        "date": "2026-12-13",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:q3qzqtwvob6skruxizqm",
         "name": "ばちみつのでし",
         "name_at_record": "ばちみつゆっけch",
@@ -13283,21 +13298,6 @@
         "season": "p-8",
         "at": "2024-08-23T11:21:34Z",
         "date": "2024-08-23",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qbhzgosvz6f4orrky73m",
-        "name": "つき",
-        "name_at_record": "ーωー",
-        "rank": 59,
-        "rank_at_record": 59,
-        "x_power": 3278.6,
-        "weapon": "Dynamo Roller",
-        "name_id": "1131",
-        "rule": "splatzones",
-        "season": "p-17",
-        "at": "2026-12-01T08:24:07Z",
-        "date": "2026-12-01",
         "source": "archive"
       },
       {
@@ -16752,7 +16752,7 @@
       },
       {
         "player_key": "uid:qexgj67zv6b3qldfpnmm",
-        "name": "あ",
+        "name": "たせきしこう",
         "name_at_record": "かみってる！",
         "rank": 5,
         "rank_at_record": 5,
@@ -17262,7 +17262,7 @@
       },
       {
         "player_key": "uid:quhmjfnus4hat27hanmm",
-        "name": "てらローラー",
+        "name": "バチンバチンチソチソ",
         "name_at_record": "てらローラー",
         "rank": 46,
         "rank_at_record": 46,
@@ -18162,7 +18162,7 @@
       },
       {
         "player_key": "uid:avnsgmsq5cfs7sxianmm",
-        "name": "purplepill",
+        "name": "メガおおうらY",
         "name_at_record": "A-might",
         "rank": 72,
         "rank_at_record": 72,
@@ -18342,7 +18342,7 @@
       },
       {
         "player_key": "uid:apguv6bktimdwywus2xm",
-        "name": "カエサル",
+        "name": "ラフルル・ラブ",
         "name_at_record": "ぬふぼフレンズこんぶ",
         "rank": 32,
         "rank_at_record": 32,
@@ -18822,7 +18822,7 @@
       },
       {
         "player_key": "uid:abgkqyefmynzh6y4uhjn",
-        "name": "え～",
+        "name": "あずま",
         "name_at_record": "え～",
         "rank": 21,
         "rank_at_record": 21,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17653,
+      "total_players": 17660,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22818,7 +22818,7 @@
         },
         {
           "player_key": "uid:ady5qxobziesqlfianmm",
-          "name": "pt0sp",
+          "name": "○ △ □ ◇ ▽",
           "name_at_record": "pt0sp",
           "rank": 2,
           "rank_at_record": 2,
@@ -23283,7 +23283,7 @@
         },
         {
           "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-          "name": "アンニュイプリン",
+          "name": "Fluffy",
           "name_at_record": "Jangmo-o",
           "rank": 16,
           "rank_at_record": 16,
@@ -24183,7 +24183,7 @@
         },
         {
           "player_key": "uid:a7tnuox6afilfidhanmm",
-          "name": "Ex Catfood",
+          "name": "ちょくせん→オトコォ",
           "name_at_record": "こぞプラ_まる",
           "rank": 10,
           "rank_at_record": 10,
@@ -24948,7 +24948,7 @@
         },
         {
           "player_key": "uid:a7p2aatzqusrostlcnmm",
-          "name": "ナナツカゼ",
+          "name": "ファムスール",
           "name_at_record": "ナナツカゼ",
           "rank": 12,
           "rank_at_record": 12,
@@ -25398,7 +25398,7 @@
         },
         {
           "player_key": "uid:al3zhxsyk5ufqotvlnmm",
-          "name": "daylily",
+          "name": "Nakura",
           "name_at_record": "Can U Be",
           "rank": 11,
           "rank_at_record": 11,
@@ -27678,7 +27678,7 @@
         },
         {
           "player_key": "uid:agh3357se6tlkh26pnmm",
-          "name": "うい",
+          "name": "トリッピー",
           "name_at_record": "zzしとちゃまGO！",
           "rank": 8,
           "rank_at_record": 8,
@@ -27723,7 +27723,7 @@
         },
         {
           "player_key": "uid:ae5eipxt57ytvacianmm",
-          "name": "がんばる",
+          "name": "シューター",
           "name_at_record": "RIG_ひいらぎ",
           "rank": 48,
           "rank_at_record": 48,
@@ -27888,7 +27888,7 @@
         },
         {
           "player_key": "uid:qlprbjx7ygk4plmi4tmm",
-          "name": "せいしんりょく",
+          "name": "むらさきしきぶーーん",
           "name_at_record": "フレアドライブ",
           "rank": 5,
           "rank_at_record": 5,
@@ -28008,7 +28008,7 @@
         },
         {
           "player_key": "uid:auctyneoaepfbwrianmm",
-          "name": "13",
+          "name": "いんせき",
           "name_at_record": "こぞプラ_うーーーめ",
           "rank": 85,
           "rank_at_record": 85,
@@ -28668,7 +28668,7 @@
         },
         {
           "player_key": "uid:artzbatzqusrosa7fsmm",
-          "name": "びっとぶい",
+          "name": "おちびちゃん！",
           "name_at_record": "gladiolus",
           "rank": 29,
           "rank_at_record": 29,
@@ -29178,7 +29178,7 @@
         },
         {
           "player_key": "uid:qr34s3x76psxpcwkanmm",
-          "name": "こぞプラ_あまうり",
+          "name": "えてふえてめいじん",
           "name_at_record": "あまうり",
           "rank": 73,
           "rank_at_record": 73,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20192,
+      "total_players": 20204,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30278,7 +30278,7 @@
         },
         {
           "player_key": "uid:auf7sjbgz7xovgvgonmm",
-          "name": "かつおエキスパウダー",
+          "name": "きづかい",
           "name_at_record": "OKP",
           "rank": 3,
           "rank_at_record": 3,
@@ -30353,7 +30353,7 @@
         },
         {
           "player_key": "uid:agh3357se6tlkh26pnmm",
-          "name": "うい",
+          "name": "トリッピー",
           "name_at_record": "キぞく_ちらちゃんね",
           "rank": 3,
           "rank_at_record": 3,
@@ -31823,7 +31823,7 @@
         },
         {
           "player_key": "uid:ady5qxobziesqlfianmm",
-          "name": "pt0sp",
+          "name": "○ △ □ ◇ ▽",
           "name_at_record": "pt0sp",
           "rank": 1,
           "rank_at_record": 1,
@@ -33728,7 +33728,7 @@
         },
         {
           "player_key": "uid:a7tnuox6afilfidhanmm",
-          "name": "Ex Catfood",
+          "name": "ちょくせん→オトコォ",
           "name_at_record": "はぐりん",
           "rank": 34,
           "rank_at_record": 34,
@@ -34853,7 +34853,7 @@
         },
         {
           "player_key": "uid:qr34s3x76psxpcwkanmm",
-          "name": "こぞプラ_あまうり",
+          "name": "えてふえてめいじん",
           "name_at_record": "あまうり",
           "rank": 40,
           "rank_at_record": 40,
@@ -35438,7 +35438,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "といといやぇやぇ",
           "name_at_record": "Yae",
           "rank": 10,
           "rank_at_record": 10,
@@ -35798,7 +35798,7 @@
         },
         {
           "player_key": "uid:qwhutxcultmusc7nvsmm",
-          "name": "わすれられないの",
+          "name": "あのこ",
           "name_at_record": "Player",
           "rank": 46,
           "rank_at_record": 46,
@@ -35858,7 +35858,7 @@
         },
         {
           "player_key": "uid:apguv6bktimdwywus2xm",
-          "name": "カエサル",
+          "name": "ラフルル・ラブ",
           "name_at_record": "ぬふぼフレンズこんぶ",
           "rank": 32,
           "rank_at_record": 32,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20199,
+      "total_players": 20210,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -38023,7 +38023,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "といといやぇやぇ",
           "name_at_record": "やえち",
           "rank": 4,
           "rank_at_record": 4,
@@ -38083,7 +38083,7 @@
         },
         {
           "player_key": "uid:agh3357se6tlkh26pnmm",
-          "name": "うい",
+          "name": "トリッピー",
           "name_at_record": "やみー♪",
           "rank": 5,
           "rank_at_record": 5,
@@ -38983,7 +38983,7 @@
         },
         {
           "player_key": "uid:auf7sjbgz7xovgvgonmm",
-          "name": "かつおエキスパウダー",
+          "name": "きづかい",
           "name_at_record": "ネギテロどん",
           "rank": 8,
           "rank_at_record": 8,
@@ -40273,7 +40273,7 @@
         },
         {
           "player_key": "uid:q7onjymna5bbbc7cdnmm",
-          "name": "なつかしい",
+          "name": "No.5",
           "name_at_record": "わたしはのりたま",
           "rank": 3,
           "rank_at_record": 3,
@@ -41203,7 +41203,7 @@
         },
         {
           "player_key": "uid:ae5eipxt57ytvacianmm",
-          "name": "がんばる",
+          "name": "シューター",
           "name_at_record": "RIG_ひいらぎ",
           "rank": 22,
           "rank_at_record": 22,
@@ -41788,7 +41788,7 @@
         },
         {
           "player_key": "uid:qexgj67zv6b3qldfpnmm",
-          "name": "あ",
+          "name": "たせきしこう",
           "name_at_record": "かみってる！",
           "rank": 5,
           "rank_at_record": 5,
@@ -41893,7 +41893,7 @@
         },
         {
           "player_key": "uid:quhmjfnus4hat27hanmm",
-          "name": "てらローラー",
+          "name": "バチンバチンチソチソ",
           "name_at_record": "てらローラー",
           "rank": 46,
           "rank_at_record": 46,
@@ -42118,7 +42118,7 @@
         },
         {
           "player_key": "uid:ady5qxobziesqlfianmm",
-          "name": "pt0sp",
+          "name": "○ △ □ ◇ ▽",
           "name_at_record": "pt0sp",
           "rank": 9,
           "rank_at_record": 9,
@@ -42238,7 +42238,7 @@
         },
         {
           "player_key": "uid:abgkqyefmynzh6y4uhjn",
-          "name": "え～",
+          "name": "あずま",
           "name_at_record": "え～",
           "rank": 21,
           "rank_at_record": 21,
@@ -42673,7 +42673,7 @@
         },
         {
           "player_key": "uid:qr34s3x76psxpcwkanmm",
-          "name": "こぞプラ_あまうり",
+          "name": "えてふえてめいじん",
           "name_at_record": "あまうり",
           "rank": 45,
           "rank_at_record": 45,
@@ -42778,7 +42778,7 @@
         },
         {
           "player_key": "uid:qwhutxcultmusc7nvsmm",
-          "name": "わすれられないの",
+          "name": "あのこ",
           "name_at_record": "S",
           "rank": 30,
           "rank_at_record": 30,
@@ -44503,7 +44503,7 @@
         },
         {
           "player_key": "uid:a7tnuox6afilfidhanmm",
-          "name": "Ex Catfood",
+          "name": "ちょくせん→オトコォ",
           "name_at_record": "こぞプラ_まる",
           "rank": 38,
           "rank_at_record": 38,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20864,
+      "total_players": 20876,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45558,7 +45558,7 @@
         },
         {
           "player_key": "uid:qwhutxcultmusc7nvsmm",
-          "name": "わすれられないの",
+          "name": "あのこ",
           "name_at_record": "わすれられないの",
           "rank": 2,
           "rank_at_record": 2,
@@ -46503,7 +46503,7 @@
         },
         {
           "player_key": "uid:a7tnuox6afilfidhanmm",
-          "name": "Ex Catfood",
+          "name": "ちょくせん→オトコォ",
           "name_at_record": "まる",
           "rank": 12,
           "rank_at_record": 12,
@@ -46653,7 +46653,7 @@
         },
         {
           "player_key": "uid:qr34s3x76psxpcwkanmm",
-          "name": "こぞプラ_あまうり",
+          "name": "えてふえてめいじん",
           "name_at_record": "レジェンドOB",
           "rank": 13,
           "rank_at_record": 13,
@@ -47583,7 +47583,7 @@
         },
         {
           "player_key": "uid:q4uom3jeoznmomhhanmm",
-          "name": "ダークドレアム",
+          "name": "といといやぇやぇ",
           "name_at_record": "やえち",
           "rank": 12,
           "rank_at_record": 12,
@@ -48543,7 +48543,7 @@
         },
         {
           "player_key": "uid:auf7sjbgz7xovgvgonmm",
-          "name": "かつおエキスパウダー",
+          "name": "きづかい",
           "name_at_record": "ネェゥギトゥロどぉん",
           "rank": 7,
           "rank_at_record": 7,
@@ -49038,7 +49038,7 @@
         },
         {
           "player_key": "uid:ae5eipxt57ytvacianmm",
-          "name": "がんばる",
+          "name": "シューター",
           "name_at_record": "RIG_ひいらぎ",
           "rank": 35,
           "rank_at_record": 35,
@@ -49578,7 +49578,7 @@
         },
         {
           "player_key": "uid:agh3357se6tlkh26pnmm",
-          "name": "うい",
+          "name": "トリッピー",
           "name_at_record": "しと",
           "rank": 9,
           "rank_at_record": 9,
@@ -49683,7 +49683,7 @@
         },
         {
           "player_key": "uid:awl5ipxt57ytvazyyomm",
-          "name": "ぐぅぐぅ★にせぶなな",
+          "name": "あられ・・・・・・・",
           "name_at_record": "★セブンってなな？★",
           "rank": 28,
           "rank_at_record": 28,
@@ -50493,7 +50493,7 @@
         },
         {
           "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-          "name": "アンニュイプリン",
+          "name": "Fluffy",
           "name_at_record": "Hyejin",
           "rank": 34,
           "rank_at_record": 34,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18182825,
+    "valid_records": 18197667,
     "records_skipped_without_player_key": 0
   }
 }
