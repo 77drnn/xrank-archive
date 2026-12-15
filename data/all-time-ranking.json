@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T07:47:14Z",
+  "generated_at": "2026-12-15T05:00:59Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 39964,
+    "total_players": 39975,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -1167,7 +1167,7 @@
       },
       {
         "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-        "name": "Fluffy",
+        "name": "アンニュイプリン",
         "name_at_record": "Jangmo-o",
         "rank": 16,
         "rank_at_record": 16,
@@ -1947,7 +1947,7 @@
       },
       {
         "player_key": "uid:qfm3uox6afilfyzptnmm",
-        "name": "アージュドール",
+        "name": "いあいいっせん",
         "name_at_record": "ゆのべっちゅー",
         "rank": 2,
         "rank_at_record": 2,
@@ -2577,7 +2577,7 @@
       },
       {
         "player_key": "uid:aysi4kzxkao7afkydnmm",
-        "name": "ぱるむ",
+        "name": "ぴの",
         "name_at_record": "きんにく",
         "rank": 5,
         "rank_at_record": 5,
@@ -4827,7 +4827,7 @@
       },
       {
         "player_key": "uid:qsk25noclwmkrb7s6cqm",
-        "name": "ねこせんしゃ",
+        "name": "ヘルクラウド",
         "name_at_record": "じょうがさきノア",
         "rank": 9,
         "rank_at_record": 9,
@@ -6612,7 +6612,7 @@
       },
       {
         "player_key": "uid:qn5tcpbmqo7obynnr5pm",
-        "name": "いにみにまにも♭",
+        "name": "Avant ♭",
         "name_at_record": "ksp★てみ",
         "rank": 3,
         "rank_at_record": 3,
@@ -6732,7 +6732,7 @@
       },
       {
         "player_key": "uid:ayipajx7ygk4plmsknmm",
-        "name": "たちうおwドラゴン",
+        "name": "フィジカルギフテッド",
         "name_at_record": "たちうおwドラゴン",
         "rank": 13,
         "rank_at_record": 13,
@@ -8531,6 +8531,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:qbhzgosvz6f4orrky73m",
+        "name": "つき",
+        "name_at_record": "つき",
+        "rank": 2,
+        "rank_at_record": 2,
+        "x_power": 3352.3,
+        "weapon": "Dynamo Roller",
+        "name_id": "24475",
+        "rule": "splatzones",
+        "season": "p-18",
+        "at": "2026-12-14T22:22:07Z",
+        "date": "2026-12-14",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:qrj52ish266yxrs2qnmm",
         "name": "アドベントカレンダー",
         "name_at_record": "すきだらけ",
@@ -9147,7 +9162,7 @@
       },
       {
         "player_key": "uid:aeiqkwdjucqifdf4aawm",
-        "name": "Deb",
+        "name": "なすかわてんしんはん",
         "name_at_record": "マシマシ",
         "rank": 28,
         "rank_at_record": 28,
@@ -12582,7 +12597,7 @@
       },
       {
         "player_key": "uid:qfcdjypciea6j37scumm",
-        "name": "よしもとメロンこえる",
+        "name": "まぐれシューター",
         "name_at_record": "みんてぃあ♪(りべ)",
         "rank": 100,
         "rank_at_record": 100,
@@ -13088,21 +13103,6 @@
         "season": "p-16",
         "at": "2026-08-31T19:20:24Z",
         "date": "2026-08-31",
-        "source": "archive"
-      },
-      {
-        "player_key": "uid:qbhzgosvz6f4orrky73m",
-        "name": "つき",
-        "name_at_record": "つき",
-        "rank": 2,
-        "rank_at_record": 2,
-        "x_power": 3281.7,
-        "weapon": "Dynamo Roller",
-        "name_id": "24475",
-        "rule": "splatzones",
-        "season": "p-18",
-        "at": "2026-12-13T15:22:27Z",
-        "date": "2026-12-13",
         "source": "archive"
       },
       {
@@ -16257,7 +16257,7 @@
       },
       {
         "player_key": "uid:qpnmumhacqzircbianmm",
-        "name": "えりかちゃん",
+        "name": "ダブルエッグさとう",
         "name_at_record": "ピンクツインテちゃん",
         "rank": 121,
         "rank_at_record": 121,
@@ -16542,7 +16542,7 @@
       },
       {
         "player_key": "uid:ap3pqdwyfmpizasunwmm",
-        "name": "じこちゅうのきわみ",
+        "name": "みどうすじ　あきら",
         "name_at_record": "つよくなるために",
         "rank": 64,
         "rank_at_record": 64,
@@ -16752,7 +16752,7 @@
       },
       {
         "player_key": "uid:qexgj67zv6b3qldfpnmm",
-        "name": "たせきしこう",
+        "name": "あ",
         "name_at_record": "かみってる！",
         "rank": 5,
         "rank_at_record": 5,
@@ -18342,7 +18342,7 @@
       },
       {
         "player_key": "uid:apguv6bktimdwywus2xm",
-        "name": "ラフルル・ラブ",
+        "name": "カエサル",
         "name_at_record": "ぬふぼフレンズこんぶ",
         "rank": 32,
         "rank_at_record": 32,
@@ -19392,7 +19392,7 @@
       },
       {
         "player_key": "uid:awxxtjbgz7xov6gsyqmm",
-        "name": "uVwXyzAcbd",
+        "name": "よわ",
         "name_at_record": "uVwXyzAcbd",
         "rank": 24,
         "rank_at_record": 24,
@@ -21537,7 +21537,7 @@
       },
       {
         "player_key": "uid:aagdz5djeix6fdllsnmm",
-        "name": "ずっしりカボチャ",
+        "name": "スカウトのせんく",
         "name_at_record": "ずっしりカボチャ",
         "rank": 96,
         "rank_at_record": 96,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17660,
+      "total_players": 17665,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23283,7 +23283,7 @@
         },
         {
           "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-          "name": "Fluffy",
+          "name": "アンニュイプリン",
           "name_at_record": "Jangmo-o",
           "rank": 16,
           "rank_at_record": 16,
@@ -23673,7 +23673,7 @@
         },
         {
           "player_key": "uid:qfm3uox6afilfyzptnmm",
-          "name": "アージュドール",
+          "name": "いあいいっせん",
           "name_at_record": "ゆのべっちゅー",
           "rank": 2,
           "rank_at_record": 2,
@@ -28337,6 +28337,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:qbhzgosvz6f4orrky73m",
+          "name": "つき",
+          "name_at_record": "つき",
+          "rank": 2,
+          "rank_at_record": 2,
+          "x_power": 3352.3,
+          "weapon": "Dynamo Roller",
+          "name_id": "24475",
+          "rule": "splatzones",
+          "season": "p-18",
+          "at": "2026-12-14T22:22:07Z",
+          "date": "2026-12-14",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qrj52ish266yxrs2qnmm",
           "name": "アドベントカレンダー",
           "name_at_record": "すきだらけ",
@@ -28503,7 +28518,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "ふゆう",
           "rank": 31,
           "rank_at_record": 31,
@@ -28818,7 +28833,7 @@
         },
         {
           "player_key": "uid:aeiqkwdjucqifdf4aawm",
-          "name": "Deb",
+          "name": "なすかわてんしんはん",
           "name_at_record": "マシマシ",
           "rank": 28,
           "rank_at_record": 28,
@@ -30000,26 +30015,11 @@
           "at": "2026-08-01T00:20:39Z",
           "date": "2026-08-01",
           "source": "archive"
-        },
-        {
-          "player_key": "uid:qggxi2wdok3y5gsllnmm",
-          "name": "DDD",
-          "name_at_record": "S-DADEDA92",
-          "rank": 76,
-          "rank_at_record": 76,
-          "x_power": 3314.4,
-          "weapon": "S-BLAST '92",
-          "name_id": "1633",
-          "rule": "splatzones",
-          "season": "p-8",
-          "at": "2024-08-31T04:21:24Z",
-          "date": "2024-08-31",
-          "source": "archive"
         }
       ]
     },
     "towercontrol": {
-      "total_players": 20204,
+      "total_players": 20208,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -32138,7 +32138,7 @@
         },
         {
           "player_key": "uid:ayipajx7ygk4plmsknmm",
-          "name": "たちうおwドラゴン",
+          "name": "フィジカルギフテッド",
           "name_at_record": "たちうおwドラゴン",
           "rank": 13,
           "rank_at_record": 13,
@@ -33788,7 +33788,7 @@
         },
         {
           "player_key": "uid:qsk25noclwmkrb7s6cqm",
-          "name": "ねこせんしゃ",
+          "name": "ヘルクラウド",
           "name_at_record": "おれがるすならかてた",
           "rank": 21,
           "rank_at_record": 21,
@@ -35858,7 +35858,7 @@
         },
         {
           "player_key": "uid:apguv6bktimdwywus2xm",
-          "name": "ラフルル・ラブ",
+          "name": "カエサル",
           "name_at_record": "ぬふぼフレンズこんぶ",
           "rank": 32,
           "rank_at_record": 32,
@@ -36593,7 +36593,7 @@
         },
         {
           "player_key": "uid:awxxtjbgz7xov6gsyqmm",
-          "name": "uVwXyzAcbd",
+          "name": "よわ",
           "name_at_record": "709",
           "rank": 32,
           "rank_at_record": 32,
@@ -37028,7 +37028,7 @@
         },
         {
           "player_key": "uid:qfcdjypciea6j37scumm",
-          "name": "よしもとメロンこえる",
+          "name": "まぐれシューター",
           "name_at_record": "みんてぃあ♪(りべ)",
           "rank": 43,
           "rank_at_record": 43,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20210,
+      "total_players": 20218,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -38248,7 +38248,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "きんにく",
           "rank": 5,
           "rank_at_record": 5,
@@ -38893,7 +38893,7 @@
         },
         {
           "player_key": "uid:qsk25noclwmkrb7s6cqm",
-          "name": "ねこせんしゃ",
+          "name": "ヘルクラウド",
           "name_at_record": "じょうがさきノア",
           "rank": 9,
           "rank_at_record": 9,
@@ -39283,7 +39283,7 @@
         },
         {
           "player_key": "uid:qn5tcpbmqo7obynnr5pm",
-          "name": "いにみにまにも♭",
+          "name": "Avant ♭",
           "name_at_record": "ksp★てみ",
           "rank": 3,
           "rank_at_record": 3,
@@ -41788,7 +41788,7 @@
         },
         {
           "player_key": "uid:qexgj67zv6b3qldfpnmm",
-          "name": "たせきしこう",
+          "name": "あ",
           "name_at_record": "かみってる！",
           "rank": 5,
           "rank_at_record": 5,
@@ -42463,7 +42463,7 @@
         },
         {
           "player_key": "uid:awxxtjbgz7xov6gsyqmm",
-          "name": "uVwXyzAcbd",
+          "name": "よわ",
           "name_at_record": "uVwXyzAcbd",
           "rank": 24,
           "rank_at_record": 24,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20876,
+      "total_players": 20884,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -48123,7 +48123,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "ふゆう",
           "rank": 14,
           "rank_at_record": 14,
@@ -48528,7 +48528,7 @@
         },
         {
           "player_key": "uid:qfcdjypciea6j37scumm",
-          "name": "よしもとメロンこえる",
+          "name": "まぐれシューター",
           "name_at_record": "よしもとメロンこえる",
           "rank": 18,
           "rank_at_record": 18,
@@ -48648,7 +48648,7 @@
         },
         {
           "player_key": "uid:qsk25noclwmkrb7s6cqm",
-          "name": "ねこせんしゃ",
+          "name": "ヘルクラウド",
           "name_at_record": "すのー",
           "rank": 29,
           "rank_at_record": 29,
@@ -49068,7 +49068,7 @@
         },
         {
           "player_key": "uid:q4lfj4kdafo5zey2onmm",
-          "name": "317",
+          "name": "マテンロウ！！！",
           "name_at_record": "むちさん",
           "rank": 41,
           "rank_at_record": 41,
@@ -50493,7 +50493,7 @@
         },
         {
           "player_key": "uid:qxijrwmmxdc4jcr7oqnm",
-          "name": "Fluffy",
+          "name": "アンニュイプリン",
           "name_at_record": "Hyejin",
           "rank": 34,
           "rank_at_record": 34,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18197667,
+    "valid_records": 18212214,
     "records_skipped_without_player_key": 0
   }
 }
