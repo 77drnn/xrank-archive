@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T00:34:29Z",
+  "generated_at": "2026-12-18T06:32:03Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40006,
+    "total_players": 40021,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -552,7 +552,7 @@
       },
       {
         "player_key": "uid:ajirwibpoxyqs4x24opm",
-        "name": "ガボン",
+        "name": "ダークハムスター",
         "name_at_record": "かばん　ようつべ",
         "rank": 3,
         "rank_at_record": 3,
@@ -1557,7 +1557,7 @@
       },
       {
         "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-        "name": "うえー",
+        "name": "まうしせんぱい",
         "name_at_record": "りふ",
         "rank": 4,
         "rank_at_record": 4,
@@ -3027,7 +3027,7 @@
       },
       {
         "player_key": "uid:qxkusxcultmuss6jenmm",
-        "name": "トゲキッス",
+        "name": "ブリジュラス",
         "name_at_record": "トゲキッス",
         "rank": 10,
         "rank_at_record": 10,
@@ -3987,7 +3987,7 @@
       },
       {
         "player_key": "uid:qz5twd4vm44hxad3nnmm",
-        "name": "Liella!",
+        "name": "★バランスとるマン★",
         "name_at_record": "こぞプラ_ようた",
         "rank": 6,
         "rank_at_record": 6,
@@ -4686,8 +4686,8 @@
         "name_id": "24475",
         "rule": "splatzones",
         "season": "p-18",
-        "at": "2026-12-16T20:22:33Z",
-        "date": "2026-12-16",
+        "at": "2026-12-17T00:22:29Z",
+        "date": "2026-12-17",
         "source": "archive"
       },
       {
@@ -5262,7 +5262,7 @@
       },
       {
         "player_key": "uid:qscbnjzidkilo76ognmm",
-        "name": "がんせいひろう",
+        "name": "ビーツちゃん",
         "name_at_record": "ドーパミンちゅうどく",
         "rank": 11,
         "rank_at_record": 11,
@@ -6747,7 +6747,7 @@
       },
       {
         "player_key": "uid:ayipajx7ygk4plmsknmm",
-        "name": "たちうおwドラゴン",
+        "name": "フィジカルギフテッド",
         "name_at_record": "たちうおwドラゴン",
         "rank": 13,
         "rank_at_record": 13,
@@ -7887,7 +7887,7 @@
       },
       {
         "player_key": "uid:qag7w3zvcg2y2uvngppm",
-        "name": "GODZILLA",
+        "name": "アーティスト",
         "name_at_record": "こぞプラ_パニパニ",
         "rank": 23,
         "rank_at_record": 23,
@@ -8682,7 +8682,7 @@
       },
       {
         "player_key": "uid:aaqyaatzqusro2rianmm",
-        "name": "ラスト・ザ・テイオウ",
+        "name": "EZwww3òpóa",
         "name_at_record": "テイオウマスター",
         "rank": 12,
         "rank_at_record": 12,
@@ -9792,7 +9792,7 @@
       },
       {
         "player_key": "uid:qebt357se6tlk7aianmm",
-        "name": "ナシマーズせいさい",
+        "name": "しえんしれいβ",
         "name_at_record": "カニカニハンコハンコ",
         "rank": 49,
         "rank_at_record": 49,
@@ -10812,7 +10812,7 @@
       },
       {
         "player_key": "uid:qwi2gmsq5cfs72wbqnmm",
-        "name": "ぺろみたん",
+        "name": "とげぴー",
         "name_at_record": "ペロミたん♪",
         "rank": 9,
         "rank_at_record": 9,
@@ -11112,7 +11112,7 @@
       },
       {
         "player_key": "uid:aidezru4xn5nndaxonmm",
-        "name": "おこちゃまランチ",
+        "name": "ねむねむにゃんこ",
         "name_at_record": "ハルハルンルン",
         "rank": 5,
         "rank_at_record": 5,
@@ -12432,7 +12432,7 @@
       },
       {
         "player_key": "uid:agbneio7d5tnfnkoynmm",
-        "name": "Velvet",
+        "name": "DatThunder",
         "name_at_record": "tar pit",
         "rank": 5,
         "rank_at_record": 5,
@@ -14007,7 +14007,7 @@
       },
       {
         "player_key": "uid:aib3423svr7w4boatpmm",
-        "name": "うるとらあやぴ。",
+        "name": "はせがわ　るい",
         "name_at_record": "りんりかんのけつじょ",
         "rank": 4,
         "rank_at_record": 4,
@@ -14967,7 +14967,7 @@
       },
       {
         "player_key": "uid:anhrtmqwxzbqf26tunmm",
-        "name": "アッハ",
+        "name": "のんのんびより",
         "name_at_record": "67",
         "rank": 40,
         "rank_at_record": 40,
@@ -15852,7 +15852,7 @@
       },
       {
         "player_key": "uid:arwiezfxigrcobihanmm",
-        "name": "Pale Blue♭",
+        "name": "カラフシティ♭",
         "name_at_record": "Happiness♭",
         "rank": 43,
         "rank_at_record": 43,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17674,
+      "total_players": 17682,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23613,7 +23613,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "ダークハムスター",
           "rank": 4,
           "rank_at_record": 4,
@@ -24393,7 +24393,7 @@
         },
         {
           "player_key": "uid:qxkusxcultmuss6jenmm",
-          "name": "トゲキッス",
+          "name": "ブリジュラス",
           "name_at_record": "トゲキッス",
           "rank": 10,
           "rank_at_record": 10,
@@ -24423,7 +24423,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "うえー",
           "rank": 13,
           "rank_at_record": 13,
@@ -25617,8 +25617,8 @@
           "name_id": "24475",
           "rule": "splatzones",
           "season": "p-18",
-          "at": "2026-12-16T20:22:33Z",
-          "date": "2026-12-16",
+          "at": "2026-12-17T00:22:29Z",
+          "date": "2026-12-17",
           "source": "archive"
         },
         {
@@ -27393,7 +27393,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "ミライ☆ころちゃん∞",
           "rank": 27,
           "rank_at_record": 27,
@@ -27918,7 +27918,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "こぞプラ_パニパニ",
           "rank": 23,
           "rank_at_record": 23,
@@ -29238,7 +29238,7 @@
         },
         {
           "player_key": "uid:qebt357se6tlk7aianmm",
-          "name": "ナシマーズせいさい",
+          "name": "しえんしれいβ",
           "name_at_record": "カニカニハンコハンコ",
           "rank": 49,
           "rank_at_record": 49,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20227,
+      "total_players": 20236,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30218,7 +30218,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "かばん　ようつべ",
           "rank": 3,
           "rank_at_record": 3,
@@ -31538,7 +31538,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "まどさんとけっこん！",
           "rank": 5,
           "rank_at_record": 5,
@@ -31748,7 +31748,7 @@
         },
         {
           "player_key": "uid:qscbnjzidkilo76ognmm",
-          "name": "がんせいひろう",
+          "name": "ビーツちゃん",
           "name_at_record": "ドーパミンちゅうどく",
           "rank": 11,
           "rank_at_record": 11,
@@ -32138,7 +32138,7 @@
         },
         {
           "player_key": "uid:ayipajx7ygk4plmsknmm",
-          "name": "たちうおwドラゴン",
+          "name": "フィジカルギフテッド",
           "name_at_record": "たちうおwドラゴン",
           "rank": 13,
           "rank_at_record": 13,
@@ -33698,7 +33698,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "トドとるマン",
           "rank": 48,
           "rank_at_record": 48,
@@ -34268,7 +34268,7 @@
         },
         {
           "player_key": "uid:aib3423svr7w4boatpmm",
-          "name": "うるとらあやぴ。",
+          "name": "はせがわ　るい",
           "name_at_record": "りんりかんのけつじょ",
           "rank": 4,
           "rank_at_record": 4,
@@ -34793,7 +34793,7 @@
         },
         {
           "player_key": "uid:aaqyaatzqusro2rianmm",
-          "name": "ラスト・ザ・テイオウ",
+          "name": "EZwww3òpóa",
           "name_at_record": "ファイナル　ゾロア",
           "rank": 27,
           "rank_at_record": 27,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20235,
+      "total_players": 20243,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37963,7 +37963,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "りふ",
           "rank": 4,
           "rank_at_record": 4,
@@ -38128,7 +38128,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "クアトロ・エスパーダ",
           "rank": 5,
           "rank_at_record": 5,
@@ -39853,7 +39853,7 @@
         },
         {
           "player_key": "uid:aaqyaatzqusro2rianmm",
-          "name": "ラスト・ザ・テイオウ",
+          "name": "EZwww3òpóa",
           "name_at_record": "テイオウマスター",
           "rank": 12,
           "rank_at_record": 12,
@@ -40363,7 +40363,7 @@
         },
         {
           "player_key": "uid:aidezru4xn5nndaxonmm",
-          "name": "おこちゃまランチ",
+          "name": "ねむねむにゃんこ",
           "name_at_record": "ハルハルンルン",
           "rank": 5,
           "rank_at_record": 5,
@@ -40573,7 +40573,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "ちょう！ゆうたひめ！",
           "rank": 10,
           "rank_at_record": 10,
@@ -41488,7 +41488,7 @@
         },
         {
           "player_key": "uid:aib3423svr7w4boatpmm",
-          "name": "うるとらあやぴ。",
+          "name": "はせがわ　るい",
           "name_at_record": "りんりかんのけつじょ",
           "rank": 8,
           "rank_at_record": 8,
@@ -42283,7 +42283,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "キャベ2",
           "rank": 22,
           "rank_at_record": 22,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20896,
+      "total_players": 20905,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45483,7 +45483,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "める",
           "rank": 2,
           "rank_at_record": 2,
@@ -45633,7 +45633,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "こぞプラ_ようた",
           "rank": 6,
           "rank_at_record": 6,
@@ -46938,7 +46938,7 @@
         },
         {
           "player_key": "uid:qwi2gmsq5cfs72wbqnmm",
-          "name": "ぺろみたん",
+          "name": "とげぴー",
           "name_at_record": "ペロミたん♪",
           "rank": 9,
           "rank_at_record": 9,
@@ -47748,7 +47748,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "ダイバーダウン",
           "rank": 14,
           "rank_at_record": 14,
@@ -49653,7 +49653,7 @@
         },
         {
           "player_key": "uid:aib3423svr7w4boatpmm",
-          "name": "うるとらあやぴ。",
+          "name": "はせがわ　るい",
           "name_at_record": "りんりかんのけつじょ",
           "rank": 13,
           "rank_at_record": 13,
@@ -52383,7 +52383,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "ウルトラプライド",
           "rank": 24,
           "rank_at_record": 24,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18239570,
+    "valid_records": 18252972,
     "records_skipped_without_player_key": 0
   }
 }
