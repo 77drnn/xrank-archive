@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T22:05:06Z",
+  "generated_at": "2026-12-20T00:54:00Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40031,
+    "total_players": 40062,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -1692,7 +1692,7 @@
       },
       {
         "player_key": "uid:ao6yyneoaepfbglhonmm",
-        "name": "したぶれちゅう",
+        "name": "きょうからがんばる！",
         "name_at_record": ".←ナタデココ",
         "rank": 4,
         "rank_at_record": 4,
@@ -3942,7 +3942,7 @@
       },
       {
         "player_key": "uid:a4h4lbzzyam5g6ejanmm",
-        "name": "ヌワユキ",
+        "name": "ぱぶろにあ",
         "name_at_record": "ヌワユキ",
         "rank": 25,
         "rank_at_record": 25,
@@ -3957,7 +3957,7 @@
       },
       {
         "player_key": "uid:q27akymna5bbbsdujomm",
-        "name": "chizuko",
+        "name": "みひふ",
         "name_at_record": "Teeqzy",
         "rank": 14,
         "rank_at_record": 14,
@@ -3987,7 +3987,7 @@
       },
       {
         "player_key": "uid:qz5twd4vm44hxad3nnmm",
-        "name": "Liella!",
+        "name": "★バランスとるマン★",
         "name_at_record": "こぞプラ_ようた",
         "rank": 6,
         "rank_at_record": 6,
@@ -4737,7 +4737,7 @@
       },
       {
         "player_key": "uid:ae46xpsazn3uicbkanmm",
-        "name": "Oimo_みーちゃん",
+        "name": "Meetya",
         "name_at_record": "meetya",
         "rank": 32,
         "rank_at_record": 32,
@@ -5412,7 +5412,7 @@
       },
       {
         "player_key": "uid:akyqunetciafaprfspmm",
-        "name": "キョダイセンリツ",
+        "name": "かがやけ",
         "name_at_record": "しーやま",
         "rank": 8,
         "rank_at_record": 8,
@@ -7767,7 +7767,7 @@
       },
       {
         "player_key": "uid:avowlzvwvc27i3yusomm",
-        "name": "やばい",
+        "name": "かたおやパン",
         "name_at_record": "ながせ",
         "rank": 20,
         "rank_at_record": 20,
@@ -7887,7 +7887,7 @@
       },
       {
         "player_key": "uid:qag7w3zvcg2y2uvngppm",
-        "name": "アーティスト",
+        "name": "GODZILLA",
         "name_at_record": "こぞプラ_パニパニ",
         "rank": 23,
         "rank_at_record": 23,
@@ -9012,7 +9012,7 @@
       },
       {
         "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-        "name": "わいどろーらーこらぼ",
+        "name": "ワイドローラーオメガ",
         "name_at_record": "ワイドローラーオメガ",
         "rank": 14,
         "rank_at_record": 14,
@@ -13092,7 +13092,7 @@
       },
       {
         "player_key": "uid:amhi4bjpxuvul27obwom",
-        "name": "ジンジャーアイランド",
+        "name": "らみち　ふぁば",
         "name_at_record": "Surges",
         "rank": 19,
         "rank_at_record": 19,
@@ -15117,7 +15117,7 @@
       },
       {
         "player_key": "uid:qddwtjbgz7xovgq2bqmm",
-        "name": "さよーならまたいつか",
+        "name": "　し　ら　る　か",
         "name_at_record": "　し　ら　る　か",
         "rank": 48,
         "rank_at_record": 48,
@@ -16647,7 +16647,7 @@
       },
       {
         "player_key": "uid:abhf7jff4nwm5gts3oln",
-        "name": "つよいひととやりたい",
+        "name": "～",
         "name_at_record": "つよいひととやりたい",
         "rank": 57,
         "rank_at_record": 57,
@@ -17277,7 +17277,7 @@
       },
       {
         "player_key": "uid:ql66larrn6qq457hanmm",
-        "name": "w",
+        "name": "217",
         "name_at_record": "ρ",
         "rank": 58,
         "rank_at_record": 58,
@@ -21012,7 +21012,7 @@
       },
       {
         "player_key": "uid:qbbx3z2uqf4kreufpnmm",
-        "name": "スーダイレ",
+        "name": "イカ",
         "name_at_record": "ちゃムこた",
         "rank": 71,
         "rank_at_record": 71,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17692,
+      "total_players": 17699,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -24978,7 +24978,7 @@
         },
         {
           "player_key": "uid:a4h4lbzzyam5g6ejanmm",
-          "name": "ヌワユキ",
+          "name": "ぱぶろにあ",
           "name_at_record": "ヌワユキ",
           "rank": 25,
           "rank_at_record": 25,
@@ -24993,7 +24993,7 @@
         },
         {
           "player_key": "uid:q27akymna5bbbsdujomm",
-          "name": "chizuko",
+          "name": "みひふ",
           "name_at_record": "Teeqzy",
           "rank": 14,
           "rank_at_record": 14,
@@ -25668,7 +25668,7 @@
         },
         {
           "player_key": "uid:ae46xpsazn3uicbkanmm",
-          "name": "Oimo_みーちゃん",
+          "name": "Meetya",
           "name_at_record": "meetya",
           "rank": 32,
           "rank_at_record": 32,
@@ -26313,7 +26313,7 @@
         },
         {
           "player_key": "uid:akyqunetciafaprfspmm",
-          "name": "キョダイセンリツ",
+          "name": "かがやけ",
           "name_at_record": "ひめたるよびごえたち",
           "rank": 42,
           "rank_at_record": 42,
@@ -27393,7 +27393,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "ミライ☆ころちゃん∞",
           "rank": 27,
           "rank_at_record": 27,
@@ -27843,7 +27843,7 @@
         },
         {
           "player_key": "uid:avowlzvwvc27i3yusomm",
-          "name": "やばい",
+          "name": "かたおやパン",
           "name_at_record": "ながせ",
           "rank": 20,
           "rank_at_record": 20,
@@ -27918,7 +27918,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "アーティスト",
+          "name": "GODZILLA",
           "name_at_record": "こぞプラ_パニパニ",
           "rank": 23,
           "rank_at_record": 23,
@@ -28713,7 +28713,7 @@
         },
         {
           "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-          "name": "わいどろーらーこらぼ",
+          "name": "ワイドローラーオメガ",
           "name_at_record": "ワイドローラーオメガ",
           "rank": 14,
           "rank_at_record": 14,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20242,
+      "total_players": 20252,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -33698,7 +33698,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "トドとるマン",
           "rank": 48,
           "rank_at_record": 48,
@@ -33908,7 +33908,7 @@
         },
         {
           "player_key": "uid:amhi4bjpxuvul27obwom",
-          "name": "ジンジャーアイランド",
+          "name": "らみち　ふぁば",
           "name_at_record": "Surges",
           "rank": 19,
           "rank_at_record": 19,
@@ -34148,7 +34148,7 @@
         },
         {
           "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-          "name": "わいどろーらーこらぼ",
+          "name": "ワイドローラーオメガ",
           "name_at_record": "ワイドローラーオメガ",
           "rank": 27,
           "rank_at_record": 27,
@@ -35453,7 +35453,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "したぶれちゅう",
+          "name": "きょうからがんばる！",
           "name_at_record": "ミジュマル",
           "rank": 33,
           "rank_at_record": 33,
@@ -36863,7 +36863,7 @@
         },
         {
           "player_key": "uid:qbbx3z2uqf4kreufpnmm",
-          "name": "スーダイレ",
+          "name": "イカ",
           "name_at_record": "ちゃムこた",
           "rank": 71,
           "rank_at_record": 71,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20248,
+      "total_players": 20264,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -38008,7 +38008,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "したぶれちゅう",
+          "name": "きょうからがんばる！",
           "name_at_record": ".←ナタデココ",
           "rank": 4,
           "rank_at_record": 4,
@@ -38968,7 +38968,7 @@
         },
         {
           "player_key": "uid:akyqunetciafaprfspmm",
-          "name": "キョダイセンリツ",
+          "name": "かがやけ",
           "name_at_record": "しーやま",
           "rank": 8,
           "rank_at_record": 8,
@@ -40573,7 +40573,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "アーティスト",
+          "name": "GODZILLA",
           "name_at_record": "ちょう！ゆうたひめ！",
           "rank": 10,
           "rank_at_record": 10,
@@ -40794,6 +40794,21 @@
           "season": "p-6",
           "at": "2024-02-12T17:21:56Z",
           "date": "2024-02-12",
+          "source": "archive"
+        },
+        {
+          "player_key": "uid:qqfyqxfmqfoyosyyxfrm",
+          "name": "ルアシェイア",
+          "name_at_record": "ルアシェイア",
+          "rank": 1,
+          "rank_at_record": 1,
+          "x_power": 3285.2,
+          "weapon": "N-ZAP '85",
+          "name_id": "2904",
+          "rule": "rainmaker",
+          "season": "p-18",
+          "at": "2026-12-19T17:22:24Z",
+          "date": "2026-12-19",
           "source": "archive"
         },
         {
@@ -41712,21 +41727,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:qqfyqxfmqfoyosyyxfrm",
-          "name": "ルアシェイア",
-          "name_at_record": "ルアシェイア",
-          "rank": 1,
-          "rank_at_record": 1,
-          "x_power": 3241.8,
-          "weapon": "N-ZAP '85",
-          "name_id": "2904",
-          "rule": "rainmaker",
-          "season": "p-18",
-          "at": "2026-12-18T10:22:37Z",
-          "date": "2026-12-18",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:agx5jnyghvzbaimmonmm",
           "name": "デデンアルちゃんくん",
           "name_at_record": "デデンアルちゃんくん",
@@ -42283,7 +42283,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "キャベ2",
           "rank": 22,
           "rank_at_record": 22,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20911,
+      "total_players": 20925,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45633,7 +45633,7 @@
         },
         {
           "player_key": "uid:qz5twd4vm44hxad3nnmm",
-          "name": "Liella!",
+          "name": "★バランスとるマン★",
           "name_at_record": "こぞプラ_ようた",
           "rank": 6,
           "rank_at_record": 6,
@@ -48483,7 +48483,7 @@
         },
         {
           "player_key": "uid:a4h4lbzzyam5g6ejanmm",
-          "name": "ヌワユキ",
+          "name": "ぱぶろにあ",
           "name_at_record": "らんまる",
           "rank": 18,
           "rank_at_record": 18,
@@ -49143,7 +49143,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "したぶれちゅう",
+          "name": "きょうからがんばる！",
           "name_at_record": "ミジュマル",
           "rank": 38,
           "rank_at_record": 38,
@@ -49203,7 +49203,7 @@
         },
         {
           "player_key": "uid:akyqunetciafaprfspmm",
-          "name": "キョダイセンリツ",
+          "name": "かがやけ",
           "name_at_record": "Corrin",
           "rank": 15,
           "rank_at_record": 15,
@@ -49338,7 +49338,7 @@
         },
         {
           "player_key": "uid:qex235gfmsalr2gmjfjn",
-          "name": "モプDで3200ch",
+          "name": "またさいたま2000",
           "name_at_record": "これでも仝2なんです",
           "rank": 23,
           "rank_at_record": 23,
@@ -52383,7 +52383,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "アーティスト",
+          "name": "GODZILLA",
           "name_at_record": "ウルトラプライド",
           "rank": 24,
           "rank_at_record": 24,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18267557,
+    "valid_records": 18282124,
     "records_skipped_without_player_key": 0
   }
 }
