@@ -1551,9 +1551,10 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "latest_archive_day": "2026-12-19",
+  "latest_archive_day": "2026-12-20",
   "backfill_started": true,
   "backfill_complete": true,
   "history_format_version": 2

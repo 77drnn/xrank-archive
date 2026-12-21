@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:20:25Z",
+  "generated_at": "2026-12-21T02:02:05Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40062,
+    "total_players": 40077,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -117,7 +117,7 @@
       },
       {
         "player_key": "uid:qaixskgujfdm6duhanmm",
-        "name": "のりたん∞∀∞",
+        "name": "のりたしょうぐん^^",
         "name_at_record": "にゃむにゃむぶーすと",
         "rank": 2,
         "rank_at_record": 2,
@@ -852,7 +852,7 @@
       },
       {
         "player_key": "uid:qqicypsazn3ui2kvknmm",
-        "name": "Dandelions",
+        "name": "81Slay GOD",
         "name_at_record": "えいえんのなぽキッズ",
         "rank": 2,
         "rank_at_record": 2,
@@ -1032,7 +1032,7 @@
       },
       {
         "player_key": "uid:a2uplolxolklhyhhanmm",
-        "name": "なんでもヨコーテ",
+        "name": "だまされていたのよ。",
         "name_at_record": "でんりきたい",
         "rank": 10,
         "rank_at_record": 10,
@@ -1557,7 +1557,7 @@
       },
       {
         "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-        "name": "まうしせんぱい",
+        "name": "うえー",
         "name_at_record": "りふ",
         "rank": 4,
         "rank_at_record": 4,
@@ -1692,7 +1692,7 @@
       },
       {
         "player_key": "uid:ao6yyneoaepfbglhonmm",
-        "name": "きょうからがんばる！",
+        "name": "したぶれちゅう",
         "name_at_record": ".←ナタデココ",
         "rank": 4,
         "rank_at_record": 4,
@@ -2142,7 +2142,7 @@
       },
       {
         "player_key": "uid:qtvvpqnqnytmjxnhanmm",
-        "name": "iruuuuuuka",
+        "name": "DolphinFly",
         "name_at_record": "DolphinFly",
         "rank": 1,
         "rank_at_record": 1,
@@ -2577,7 +2577,7 @@
       },
       {
         "player_key": "uid:aysi4kzxkao7afkydnmm",
-        "name": "ぱるむ",
+        "name": "ぴの",
         "name_at_record": "きんにく",
         "rank": 5,
         "rank_at_record": 5,
@@ -2592,7 +2592,7 @@
       },
       {
         "player_key": "uid:aqbutnetciafaxihanmm",
-        "name": "エリミネイト",
+        "name": "エドワーズ",
         "name_at_record": "Menheraa",
         "rank": 12,
         "rank_at_record": 12,
@@ -2922,7 +2922,7 @@
       },
       {
         "player_key": "uid:ajkhhzeo4u6iuwqlstwm",
-        "name": "しゆ",
+        "name": "ひな",
         "name_at_record": "´∀`⊃⊂`⌒´",
         "rank": 4,
         "rank_at_record": 4,
@@ -3477,7 +3477,7 @@
       },
       {
         "player_key": "uid:qzacypsazn3uis65jnmm",
-        "name": "くあっどつかい",
+        "name": "I'm back",
         "name_at_record": "くあっどつかい",
         "rank": 14,
         "rank_at_record": 14,
@@ -5247,7 +5247,7 @@
       },
       {
         "player_key": "uid:q3gs2rqo2v4dwndoqnmm",
-        "name": "マロ",
+        "name": "ともだちぼしゅう",
         "name_at_record": "はんそでデビュー",
         "rank": 4,
         "rank_at_record": 4,
@@ -6117,7 +6117,7 @@
       },
       {
         "player_key": "uid:qfw4ndh2u7n26lpgccen",
-        "name": "∴∵∴∵∴∵∴∵∴",
+        "name": "てんちゃんだぽょ☆ミ",
         "name_at_record": "∴∵∴∵∴∵∴∵∴",
         "rank": 17,
         "rank_at_record": 17,
@@ -7887,7 +7887,7 @@
       },
       {
         "player_key": "uid:qag7w3zvcg2y2uvngppm",
-        "name": "GODZILLA",
+        "name": "アーティスト",
         "name_at_record": "こぞプラ_パニパニ",
         "rank": 23,
         "rank_at_record": 23,
@@ -9012,7 +9012,7 @@
       },
       {
         "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-        "name": "ワイドローラーオメガ",
+        "name": "わいどろーらーこらぼ",
         "name_at_record": "ワイドローラーオメガ",
         "rank": 14,
         "rank_at_record": 14,
@@ -9312,7 +9312,7 @@
       },
       {
         "player_key": "uid:qqhmajx7ygk4p36lanmm",
-        "name": "ダークこうへいMAN",
+        "name": "ムハンマドこうへい",
         "name_at_record": "じゅんしひさしぶり！",
         "rank": 50,
         "rank_at_record": 50,
@@ -10827,7 +10827,7 @@
       },
       {
         "player_key": "uid:am7twd4vm44hxik5nnmm",
-        "name": "たこやきせんぱい",
+        "name": "ダブルエッグせんぱい",
         "name_at_record": "はほう　くか",
         "rank": 32,
         "rank_at_record": 32,
@@ -13092,7 +13092,7 @@
       },
       {
         "player_key": "uid:amhi4bjpxuvul27obwom",
-        "name": "らみち　ふぁば",
+        "name": "ジンジャーアイランド",
         "name_at_record": "Surges",
         "rank": 19,
         "rank_at_record": 19,
@@ -13692,7 +13692,7 @@
       },
       {
         "player_key": "uid:q7yqipxt57ytvqdysnmm",
-        "name": "pO$i*tiロn~",
+        "name": "をんがく",
         "name_at_record": "pO$i*tiロn~",
         "rank": 53,
         "rank_at_record": 53,
@@ -16752,7 +16752,7 @@
       },
       {
         "player_key": "uid:qexgj67zv6b3qldfpnmm",
-        "name": "たせきしこう",
+        "name": "あ",
         "name_at_record": "かみってる！",
         "rank": 5,
         "rank_at_record": 5,
@@ -19617,7 +19617,7 @@
       },
       {
         "player_key": "uid:qy6z3glj64eiowknzmmm",
-        "name": "Kvr",
+        "name": "K",
         "name_at_record": "Kiver",
         "rank": 126,
         "rank_at_record": 126,
@@ -19812,7 +19812,7 @@
       },
       {
         "player_key": "uid:a5sgjjnf4x6w5tccaggn",
-        "name": "かけぬけるスタジアム",
+        "name": "やまもとゆうきEX",
         "name_at_record": "タキナカーノ",
         "rank": 42,
         "rank_at_record": 42,
@@ -21012,7 +21012,7 @@
       },
       {
         "player_key": "uid:qbbx3z2uqf4kreufpnmm",
-        "name": "イカ",
+        "name": "スーダイレ",
         "name_at_record": "ちゃムこた",
         "rank": 71,
         "rank_at_record": 71,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17699,
+      "total_players": 17707,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22563,7 +22563,7 @@
         },
         {
           "player_key": "uid:qaixskgujfdm6duhanmm",
-          "name": "のりたん∞∀∞",
+          "name": "のりたしょうぐん^^",
           "name_at_record": "にゃむにゃむぶーすと",
           "rank": 2,
           "rank_at_record": 2,
@@ -23193,7 +23193,7 @@
         },
         {
           "player_key": "uid:a2uplolxolklhyhhanmm",
-          "name": "なんでもヨコーテ",
+          "name": "だまされていたのよ。",
           "name_at_record": "でんりきたい",
           "rank": 10,
           "rank_at_record": 10,
@@ -24078,7 +24078,7 @@
         },
         {
           "player_key": "uid:qtvvpqnqnytmjxnhanmm",
-          "name": "iruuuuuuka",
+          "name": "DolphinFly",
           "name_at_record": "DolphinFly",
           "rank": 3,
           "rank_at_record": 3,
@@ -24168,7 +24168,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "Menheraa",
           "rank": 12,
           "rank_at_record": 12,
@@ -24423,7 +24423,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "まうしせんぱい",
+          "name": "うえー",
           "name_at_record": "うえー",
           "rank": 13,
           "rank_at_record": 13,
@@ -24753,7 +24753,7 @@
         },
         {
           "player_key": "uid:qzacypsazn3uis65jnmm",
-          "name": "くあっどつかい",
+          "name": "I'm back",
           "name_at_record": "くあっどつかい",
           "rank": 14,
           "rank_at_record": 14,
@@ -26703,7 +26703,7 @@
         },
         {
           "player_key": "uid:qfw4ndh2u7n26lpgccen",
-          "name": "∴∵∴∵∴∵∴∵∴",
+          "name": "てんちゃんだぽょ☆ミ",
           "name_at_record": "∴∵∴∵∴∵∴∵∴",
           "rank": 17,
           "rank_at_record": 17,
@@ -27918,7 +27918,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "こぞプラ_パニパニ",
           "rank": 23,
           "rank_at_record": 23,
@@ -28518,7 +28518,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "ふゆう",
           "rank": 31,
           "rank_at_record": 31,
@@ -28713,7 +28713,7 @@
         },
         {
           "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-          "name": "ワイドローラーオメガ",
+          "name": "わいどろーらーこらぼ",
           "name_at_record": "ワイドローラーオメガ",
           "rank": 14,
           "rank_at_record": 14,
@@ -28938,7 +28938,7 @@
         },
         {
           "player_key": "uid:qqhmajx7ygk4p36lanmm",
-          "name": "ダークこうへいMAN",
+          "name": "ムハンマドこうへい",
           "name_at_record": "じゅんしひさしぶり！",
           "rank": 50,
           "rank_at_record": 50,
@@ -29958,7 +29958,7 @@
         },
         {
           "player_key": "uid:am7twd4vm44hxik5nnmm",
-          "name": "たこやきせんぱい",
+          "name": "ダブルエッグせんぱい",
           "name_at_record": "はほう　くか",
           "rank": 32,
           "rank_at_record": 32,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20252,
+      "total_players": 20261,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30338,7 +30338,7 @@
         },
         {
           "player_key": "uid:qqicypsazn3ui2kvknmm",
-          "name": "Dandelions",
+          "name": "81Slay GOD",
           "name_at_record": "えいえんのなぽキッズ",
           "rank": 2,
           "rank_at_record": 2,
@@ -31208,7 +31208,7 @@
         },
         {
           "player_key": "uid:ajkhhzeo4u6iuwqlstwm",
-          "name": "しゆ",
+          "name": "ひな",
           "name_at_record": "´∀`⊃⊂`⌒´",
           "rank": 4,
           "rank_at_record": 4,
@@ -31538,7 +31538,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "まうしせんぱい",
+          "name": "うえー",
           "name_at_record": "まどさんとけっこん！",
           "rank": 5,
           "rank_at_record": 5,
@@ -32063,7 +32063,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "Crazy slot",
           "rank": 6,
           "rank_at_record": 6,
@@ -33908,7 +33908,7 @@
         },
         {
           "player_key": "uid:amhi4bjpxuvul27obwom",
-          "name": "らみち　ふぁば",
+          "name": "ジンジャーアイランド",
           "name_at_record": "Surges",
           "rank": 19,
           "rank_at_record": 19,
@@ -34148,7 +34148,7 @@
         },
         {
           "player_key": "uid:aq4m5eb2l5zzjd27onmm",
-          "name": "ワイドローラーオメガ",
+          "name": "わいどろーらーこらぼ",
           "name_at_record": "ワイドローラーオメガ",
           "rank": 27,
           "rank_at_record": 27,
@@ -35453,7 +35453,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "きょうからがんばる！",
+          "name": "したぶれちゅう",
           "name_at_record": "ミジュマル",
           "rank": 33,
           "rank_at_record": 33,
@@ -36863,7 +36863,7 @@
         },
         {
           "player_key": "uid:qbbx3z2uqf4kreufpnmm",
-          "name": "イカ",
+          "name": "スーダイレ",
           "name_at_record": "ちゃムこた",
           "rank": 71,
           "rank_at_record": 71,
@@ -36908,7 +36908,7 @@
         },
         {
           "player_key": "uid:qy6z3glj64eiowknzmmm",
-          "name": "Kvr",
+          "name": "K",
           "name_at_record": "Kiver",
           "rank": 44,
           "rank_at_record": 44,
@@ -37208,7 +37208,7 @@
         },
         {
           "player_key": "uid:qtvvpqnqnytmjxnhanmm",
-          "name": "iruuuuuuka",
+          "name": "DolphinFly",
           "name_at_record": "DolphinFly",
           "rank": 38,
           "rank_at_record": 38,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20264,
+      "total_players": 20274,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37963,7 +37963,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "まうしせんぱい",
+          "name": "うえー",
           "name_at_record": "りふ",
           "rank": 4,
           "rank_at_record": 4,
@@ -38008,7 +38008,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "きょうからがんばる！",
+          "name": "したぶれちゅう",
           "name_at_record": ".←ナタデココ",
           "rank": 4,
           "rank_at_record": 4,
@@ -38143,7 +38143,7 @@
         },
         {
           "player_key": "uid:qtvvpqnqnytmjxnhanmm",
-          "name": "iruuuuuuka",
+          "name": "DolphinFly",
           "name_at_record": "DolphinFly",
           "rank": 1,
           "rank_at_record": 1,
@@ -38248,7 +38248,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "きんにく",
           "rank": 5,
           "rank_at_record": 5,
@@ -40573,7 +40573,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "ちょう！ゆうたひめ！",
           "rank": 10,
           "rank_at_record": 10,
@@ -40588,7 +40588,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "シャルナーク",
           "rank": 6,
           "rank_at_record": 6,
@@ -41053,7 +41053,7 @@
         },
         {
           "player_key": "uid:qqicypsazn3ui2kvknmm",
-          "name": "Dandelions",
+          "name": "81Slay GOD",
           "name_at_record": "・ - ・ ・  -",
           "rank": 12,
           "rank_at_record": 12,
@@ -41788,7 +41788,7 @@
         },
         {
           "player_key": "uid:qexgj67zv6b3qldfpnmm",
-          "name": "たせきしこう",
+          "name": "あ",
           "name_at_record": "かみってる！",
           "rank": 5,
           "rank_at_record": 5,
@@ -43858,7 +43858,7 @@
         },
         {
           "player_key": "uid:a4rrumhacqzirsxmmnmm",
-          "name": "ぼくですかみですTV",
+          "name": "インムキングもぶた",
           "name_at_record": "イキりキッズ",
           "rank": 20,
           "rank_at_record": 20,
@@ -44038,7 +44038,7 @@
         },
         {
           "player_key": "uid:q3gs2rqo2v4dwndoqnmm",
-          "name": "マロ",
+          "name": "ともだちぼしゅう",
           "name_at_record": "コチム",
           "rank": 27,
           "rank_at_record": 27,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20925,
+      "total_players": 20930,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45978,7 +45978,7 @@
         },
         {
           "player_key": "uid:q3gs2rqo2v4dwndoqnmm",
-          "name": "マロ",
+          "name": "ともだちぼしゅう",
           "name_at_record": "はんそでデビュー",
           "rank": 4,
           "rank_at_record": 4,
@@ -47748,7 +47748,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "まうしせんぱい",
+          "name": "うえー",
           "name_at_record": "ダイバーダウン",
           "rank": 14,
           "rank_at_record": 14,
@@ -47808,7 +47808,7 @@
         },
         {
           "player_key": "uid:qtvvpqnqnytmjxnhanmm",
-          "name": "iruuuuuuka",
+          "name": "DolphinFly",
           "name_at_record": "DolphinFly",
           "rank": 15,
           "rank_at_record": 15,
@@ -48123,7 +48123,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぱるむ",
+          "name": "ぴの",
           "name_at_record": "ふゆう",
           "rank": 14,
           "rank_at_record": 14,
@@ -49143,7 +49143,7 @@
         },
         {
           "player_key": "uid:ao6yyneoaepfbglhonmm",
-          "name": "きょうからがんばる！",
+          "name": "したぶれちゅう",
           "name_at_record": "ミジュマル",
           "rank": 38,
           "rank_at_record": 38,
@@ -51063,7 +51063,7 @@
         },
         {
           "player_key": "uid:q7yqipxt57ytvqdysnmm",
-          "name": "pO$i*tiロn~",
+          "name": "をんがく",
           "name_at_record": "ぷーくーち",
           "rank": 29,
           "rank_at_record": 29,
@@ -52353,7 +52353,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "えいえんのはな",
           "rank": 50,
           "rank_at_record": 50,
@@ -52383,7 +52383,7 @@
         },
         {
           "player_key": "uid:qag7w3zvcg2y2uvngppm",
-          "name": "GODZILLA",
+          "name": "アーティスト",
           "name_at_record": "ウルトラプライド",
           "rank": 24,
           "rank_at_record": 24,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18282124,
+    "valid_records": 18296962,
     "records_skipped_without_player_key": 0
   }
 }
