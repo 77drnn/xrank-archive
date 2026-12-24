@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:52:47Z",
+  "generated_at": "2026-12-24T03:14:27Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40102,
+    "total_players": 40119,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -132,7 +132,7 @@
       },
       {
         "player_key": "uid:azt4eovtnpjvcpgdfnmm",
-        "name": "わをんあいうえお、。",
+        "name": "ぴかちゅうかわいい！",
         "name_at_record": "いしのようなもの",
         "rank": 1,
         "rank_at_record": 1,
@@ -552,7 +552,7 @@
       },
       {
         "player_key": "uid:ajirwibpoxyqs4x24opm",
-        "name": "ガボン",
+        "name": "ダークハムスター",
         "name_at_record": "かばん　ようつべ",
         "rank": 3,
         "rank_at_record": 3,
@@ -1557,7 +1557,7 @@
       },
       {
         "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-        "name": "うえー",
+        "name": "まうしせんぱい",
         "name_at_record": "りふ",
         "rank": 4,
         "rank_at_record": 4,
@@ -2577,7 +2577,7 @@
       },
       {
         "player_key": "uid:aysi4kzxkao7afkydnmm",
-        "name": "ぴの",
+        "name": "ぱるむ",
         "name_at_record": "きんにく",
         "rank": 5,
         "rank_at_record": 5,
@@ -2592,7 +2592,7 @@
       },
       {
         "player_key": "uid:aqbutnetciafaxihanmm",
-        "name": "エリミネイト",
+        "name": "エドワーズ",
         "name_at_record": "Menheraa",
         "rank": 12,
         "rank_at_record": 12,
@@ -4812,7 +4812,7 @@
       },
       {
         "player_key": "uid:ag6jfovtnpjvc7pe2nmm",
-        "name": "あざらしせんせい",
+        "name": "トナカイのω",
         "name_at_record": "1",
         "rank": 29,
         "rank_at_record": 29,
@@ -6342,7 +6342,7 @@
       },
       {
         "player_key": "uid:ahei5hnfm3yy653gzzgn",
-        "name": "Lads",
+        "name": "ねこまどう",
         "name_at_record": "Lads",
         "rank": 4,
         "rank_at_record": 4,
@@ -7872,7 +7872,7 @@
       },
       {
         "player_key": "uid:ai27znbfmoxyfrbdykkn",
-        "name": "らぎ",
+        "name": "silent",
         "name_at_record": "らぎ",
         "rank": 12,
         "rank_at_record": 12,
@@ -7932,7 +7932,7 @@
       },
       {
         "player_key": "uid:q6pszqpyy32j77kvlbpm",
-        "name": "Suicune",
+        "name": "ツン",
         "name_at_record": "おさかなさん",
         "rank": 68,
         "rank_at_record": 68,
@@ -9432,7 +9432,7 @@
       },
       {
         "player_key": "uid:qmwrlx5yfk4lrvw2onmm",
-        "name": "パパラッチたなか;;",
+        "name": "ンアー",
         "name_at_record": "パパラッチたなか;;",
         "rank": 16,
         "rank_at_record": 16,
@@ -14412,7 +14412,7 @@
       },
       {
         "player_key": "uid:qavn443tmcu3yjqupnmm",
-        "name": "スクイクかっこいい",
+        "name": "しざ",
         "name_at_record": "このへや、まどない",
         "rank": 20,
         "rank_at_record": 20,
@@ -18597,7 +18597,7 @@
       },
       {
         "player_key": "uid:qqcnrmjgfmogcxy5hnmm",
-        "name": "Silver",
+        "name": ".",
         "name_at_record": "Azure",
         "rank": 71,
         "rank_at_record": 71,
@@ -19467,7 +19467,7 @@
       },
       {
         "player_key": "uid:ah4lfmhf4pbxcyrefcin",
-        "name": "たなかけいと",
+        "name": "あ",
         "name_at_record": "さとうしゅうや",
         "rank": 56,
         "rank_at_record": 56,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17725,
+      "total_players": 17733,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -23613,7 +23613,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "ダークハムスター",
           "rank": 4,
           "rank_at_record": 4,
@@ -24168,7 +24168,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "Menheraa",
           "rank": 12,
           "rank_at_record": 12,
@@ -24228,7 +24228,7 @@
         },
         {
           "player_key": "uid:azt4eovtnpjvcpgdfnmm",
-          "name": "わをんあいうえお、。",
+          "name": "ぴかちゅうかわいい！",
           "name_at_record": "いしのようなもの",
           "rank": 3,
           "rank_at_record": 3,
@@ -24423,7 +24423,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "うえー",
           "rank": 13,
           "rank_at_record": 13,
@@ -25728,7 +25728,7 @@
         },
         {
           "player_key": "uid:ag6jfovtnpjvc7pe2nmm",
-          "name": "あざらしせんせい",
+          "name": "トナカイのω",
           "name_at_record": "1",
           "rank": 29,
           "rank_at_record": 29,
@@ -27963,7 +27963,7 @@
         },
         {
           "player_key": "uid:q6pszqpyy32j77kvlbpm",
-          "name": "Suicune",
+          "name": "ツン",
           "name_at_record": "おさかなさん",
           "rank": 68,
           "rank_at_record": 68,
@@ -28518,7 +28518,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぴの",
+          "name": "ぱるむ",
           "name_at_record": "ふゆう",
           "rank": 31,
           "rank_at_record": 31,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20280,
+      "total_players": 20285,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30218,7 +30218,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "かばん　ようつべ",
           "rank": 3,
           "rank_at_record": 3,
@@ -30248,7 +30248,7 @@
         },
         {
           "player_key": "uid:azt4eovtnpjvcpgdfnmm",
-          "name": "わをんあいうえお、。",
+          "name": "ぴかちゅうかわいい！",
           "name_at_record": "いしのようなもの",
           "rank": 3,
           "rank_at_record": 3,
@@ -31538,7 +31538,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "まどさんとけっこん！",
           "rank": 5,
           "rank_at_record": 5,
@@ -32063,7 +32063,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "Crazy slot",
           "rank": 6,
           "rank_at_record": 6,
@@ -32993,7 +32993,7 @@
         },
         {
           "player_key": "uid:qmwrlx5yfk4lrvw2onmm",
-          "name": "パパラッチたなか;;",
+          "name": "ンアー",
           "name_at_record": "パパラッチたなか;;",
           "rank": 16,
           "rank_at_record": 16,
@@ -35948,7 +35948,7 @@
         },
         {
           "player_key": "uid:qqcnrmjgfmogcxy5hnmm",
-          "name": "Silver",
+          "name": ".",
           "name_at_record": "Azure",
           "rank": 71,
           "rank_at_record": 71,
@@ -37148,7 +37148,7 @@
         },
         {
           "player_key": "uid:ag6jfovtnpjvc7pe2nmm",
-          "name": "あざらしせんせい",
+          "name": "トナカイのω",
           "name_at_record": "ゆに",
           "rank": 13,
           "rank_at_record": 13,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20289,
+      "total_players": 20298,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37573,7 +37573,7 @@
         },
         {
           "player_key": "uid:azt4eovtnpjvcpgdfnmm",
-          "name": "わをんあいうえお、。",
+          "name": "ぴかちゅうかわいい！",
           "name_at_record": "いしのようなもの",
           "rank": 1,
           "rank_at_record": 1,
@@ -37963,7 +37963,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "りふ",
           "rank": 4,
           "rank_at_record": 4,
@@ -38128,7 +38128,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "クアトロ・エスパーダ",
           "rank": 5,
           "rank_at_record": 5,
@@ -38248,7 +38248,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぴの",
+          "name": "ぱるむ",
           "name_at_record": "きんにく",
           "rank": 5,
           "rank_at_record": 5,
@@ -39583,7 +39583,7 @@
         },
         {
           "player_key": "uid:ai27znbfmoxyfrbdykkn",
-          "name": "らぎ",
+          "name": "silent",
           "name_at_record": "らぎ",
           "rank": 12,
           "rank_at_record": 12,
@@ -40588,7 +40588,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "シャルナーク",
           "rank": 6,
           "rank_at_record": 6,
@@ -41023,7 +41023,7 @@
         },
         {
           "player_key": "uid:qmwrlx5yfk4lrvw2onmm",
-          "name": "パパラッチたなか;;",
+          "name": "ンアー",
           "name_at_record": "パパラッチたなか;;",
           "rank": 34,
           "rank_at_record": 34,
@@ -42928,7 +42928,7 @@
         },
         {
           "player_key": "uid:qqcnrmjgfmogcxy5hnmm",
-          "name": "Silver",
+          "name": ".",
           "name_at_record": "Azure",
           "rank": 75,
           "rank_at_record": 75,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20942,
+      "total_players": 20950,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45483,7 +45483,7 @@
         },
         {
           "player_key": "uid:ajirwibpoxyqs4x24opm",
-          "name": "ガボン",
+          "name": "ダークハムスター",
           "name_at_record": "める",
           "rank": 2,
           "rank_at_record": 2,
@@ -45663,7 +45663,7 @@
         },
         {
           "player_key": "uid:azt4eovtnpjvcpgdfnmm",
-          "name": "わをんあいうえお、。",
+          "name": "ぴかちゅうかわいい！",
           "name_at_record": "いしのようなもの",
           "rank": 2,
           "rank_at_record": 2,
@@ -46203,7 +46203,7 @@
         },
         {
           "player_key": "uid:ahei5hnfm3yy653gzzgn",
-          "name": "Lads",
+          "name": "ねこまどう",
           "name_at_record": "Lads",
           "rank": 4,
           "rank_at_record": 4,
@@ -47478,7 +47478,7 @@
         },
         {
           "player_key": "uid:qavn443tmcu3yjqupnmm",
-          "name": "スクイクかっこいい",
+          "name": "しざ",
           "name_at_record": "このへや、まどない",
           "rank": 20,
           "rank_at_record": 20,
@@ -47748,7 +47748,7 @@
         },
         {
           "player_key": "uid:qyzxfxnsmuwseqe7csmm",
-          "name": "うえー",
+          "name": "まうしせんぱい",
           "name_at_record": "ダイバーダウン",
           "rank": 14,
           "rank_at_record": 14,
@@ -48123,7 +48123,7 @@
         },
         {
           "player_key": "uid:aysi4kzxkao7afkydnmm",
-          "name": "ぴの",
+          "name": "ぱるむ",
           "name_at_record": "ふゆう",
           "rank": 14,
           "rank_at_record": 14,
@@ -49698,7 +49698,7 @@
         },
         {
           "player_key": "uid:qmwrlx5yfk4lrvw2onmm",
-          "name": "パパラッチたなか;;",
+          "name": "ンアー",
           "name_at_record": "t",
           "rank": 12,
           "rank_at_record": 12,
@@ -51678,7 +51678,7 @@
         },
         {
           "player_key": "uid:qqctt3x76psxp2nfromm",
-          "name": "のあ",
+          "name": "みあ",
           "name_at_record": "のあ",
           "rank": 10,
           "rank_at_record": 10,
@@ -52353,7 +52353,7 @@
         },
         {
           "player_key": "uid:aqbutnetciafaxihanmm",
-          "name": "エリミネイト",
+          "name": "エドワーズ",
           "name_at_record": "えいえんのはな",
           "rank": 50,
           "rank_at_record": 50,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18323640,
+    "valid_records": 18337557,
     "records_skipped_without_player_key": 0
   }
 }
