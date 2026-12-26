@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:55:41Z",
+  "generated_at": "2026-12-26T05:44:35Z",
   "source": "https://assets.splatoon3.ink/data/xrank/",
   "scope": "X Match rankings only; no Splatfest, gear, or schedule data",
   "latest_season": "p-18",
@@ -447,11 +447,11 @@
       }
     }
   ],
-  "archive_days_processed": 1557,
+  "archive_days_processed": 1558,
   "archive_days_total": 1508,
   "archive_days_remaining": 0,
   "archive_backfill_started": true,
   "archive_backfill_complete": true,
-  "archive_latest_day": "2026-12-24",
+  "archive_latest_day": "2026-12-25",
   "failures": []
 }
