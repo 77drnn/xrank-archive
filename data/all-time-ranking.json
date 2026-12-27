@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T21:44:36Z",
+  "generated_at": "2026-12-27T01:28:55Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40154,
+    "total_players": 40168,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -1332,7 +1332,7 @@
       },
       {
         "player_key": "uid:qabpfovesrnzgajgsnmm",
-        "name": "41",
+        "name": "ボンボンB2",
         "name_at_record": "さとちゃんねる",
         "rank": 4,
         "rank_at_record": 4,
@@ -3342,7 +3342,7 @@
       },
       {
         "player_key": "uid:q55wkl3dqukskb37uomm",
-        "name": "よわいですごめん",
+        "name": "Tettyちらしch",
         "name_at_record": "こうせいくん",
         "rank": 4,
         "rank_at_record": 4,
@@ -8517,7 +8517,7 @@
       },
       {
         "player_key": "uid:ahijrmjgfmogchshanmm",
-        "name": "でんき",
+        "name": "あいのまけイヌ",
         "name_at_record": "でんき",
         "rank": 31,
         "rank_at_record": 31,
@@ -12432,7 +12432,7 @@
       },
       {
         "player_key": "uid:agbneio7d5tnfnkoynmm",
-        "name": "DatThunder",
+        "name": "Velvet",
         "name_at_record": "tar pit",
         "rank": 5,
         "rank_at_record": 5,
@@ -13512,7 +13512,7 @@
       },
       {
         "player_key": "uid:ajmv6jjiicwslkwvonmm",
-        "name": "ヤンデレとありーる",
+        "name": "else",
         "name_at_record": "PKS'zとありーる",
         "rank": 17,
         "rank_at_record": 17,
@@ -20006,6 +20006,21 @@
         "source": "archive"
       },
       {
+        "player_key": "uid:aevjz2hf4tuhjyonetkn",
+        "name": "りふさんまだすき",
+        "name_at_record": "りふさんまだすき",
+        "rank": 7,
+        "rank_at_record": 7,
+        "x_power": 3214.3,
+        "weapon": "N-ZAP '85",
+        "name_id": "2850",
+        "rule": "splatzones",
+        "season": "p-18",
+        "at": "2026-12-26T03:22:02Z",
+        "date": "2026-12-26",
+        "source": "archive"
+      },
+      {
         "player_key": "uid:qm7yonqxrjlcbmuvbx5m",
         "name": "イカガール！",
         "name_at_record": "ruWurtS",
@@ -20082,7 +20097,7 @@
       },
       {
         "player_key": "uid:ank6qxobziesqdrjanmm",
-        "name": "GO★GOおかぽ",
+        "name": "おかぽダイナソー",
         "name_at_record": "おかぽ！",
         "rank": 169,
         "rank_at_record": 169,
@@ -22092,7 +22107,7 @@
       },
       {
         "player_key": "uid:amxh6gofmke5rlbvdvfn",
-        "name": "Reply",
+        "name": "r a y",
         "name_at_record": "いぬはいだい",
         "rank": 34,
         "rank_at_record": 34,
@@ -22494,27 +22509,12 @@
         "at": "2024-05-31T13:21:27Z",
         "date": "2024-05-31",
         "source": "archive"
-      },
-      {
-        "player_key": "uid:qc5u652wr46c2hnfonmm",
-        "name": "ヵキクヶコ",
-        "name_at_record": "らてらてしてるー♪",
-        "rank": 132,
-        "rank_at_record": 132,
-        "x_power": 3201.1,
-        "weapon": "Hydra Splatling",
-        "name_id": "5515",
-        "rule": "splatzones",
-        "season": "p-7",
-        "at": "2024-05-22T10:21:32Z",
-        "date": "2024-05-22",
-        "source": "archive"
       }
     ]
   },
   "rules": {
     "splatzones": {
-      "total_players": 17741,
+      "total_players": 17745,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -24663,7 +24663,7 @@
         },
         {
           "player_key": "uid:q55wkl3dqukskb37uomm",
-          "name": "よわいですごめん",
+          "name": "Tettyちらしch",
           "name_at_record": "こうせいくん",
           "rank": 4,
           "rank_at_record": 4,
@@ -27138,7 +27138,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "ボンボンB2",
           "name_at_record": "デュランダル",
           "rank": 41,
           "rank_at_record": 41,
@@ -28338,7 +28338,7 @@
         },
         {
           "player_key": "uid:ahijrmjgfmogchshanmm",
-          "name": "でんき",
+          "name": "あいのまけイヌ",
           "name_at_record": "でんき",
           "rank": 31,
           "rank_at_record": 31,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20300,
+      "total_players": 20311,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30623,7 +30623,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "ボンボンB2",
           "name_at_record": "ボンボンB2",
           "rank": 5,
           "rank_at_record": 5,
@@ -36668,7 +36668,7 @@
         },
         {
           "player_key": "uid:q55wkl3dqukskb37uomm",
-          "name": "よわいですごめん",
+          "name": "Tettyちらしch",
           "name_at_record": "ちんたうるす",
           "rank": 62,
           "rank_at_record": 62,
@@ -37283,7 +37283,7 @@
         },
         {
           "player_key": "uid:amxh6gofmke5rlbvdvfn",
-          "name": "Reply",
+          "name": "r a y",
           "name_at_record": "いぬはいだい",
           "rank": 34,
           "rank_at_record": 34,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20314,
+      "total_players": 20324,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37858,7 +37858,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "ボンボンB2",
           "name_at_record": "さとちゃんねる",
           "rank": 4,
           "rank_at_record": 4,
@@ -40933,7 +40933,7 @@
         },
         {
           "player_key": "uid:ajmv6jjiicwslkwvonmm",
-          "name": "ヤンデレとありーる",
+          "name": "else",
           "name_at_record": "PKS'zとありーる",
           "rank": 17,
           "rank_at_record": 17,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20968,
+      "total_players": 20971,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -46368,7 +46368,7 @@
         },
         {
           "player_key": "uid:qabpfovesrnzgajgsnmm",
-          "name": "41",
+          "name": "ボンボンB2",
           "name_at_record": "Booo!",
           "rank": 7,
           "rank_at_record": 7,
@@ -50568,7 +50568,7 @@
         },
         {
           "player_key": "uid:amxh6gofmke5rlbvdvfn",
-          "name": "Reply",
+          "name": "r a y",
           "name_at_record": "r a y",
           "rank": 24,
           "rank_at_record": 24,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18365783,
+    "valid_records": 18380370,
     "records_skipped_without_player_key": 0
   }
 }
