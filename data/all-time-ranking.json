@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:02:54Z",
+  "generated_at": "2026-12-31T02:36:37Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40204,
+    "total_players": 40218,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -2382,7 +2382,7 @@
       },
       {
         "player_key": "uid:avh2357se6tlk7mbpnmm",
-        "name": "りちうむいおん",
+        "name": "しめんそか",
         "name_at_record": "don't know",
         "rank": 4,
         "rank_at_record": 4,
@@ -2397,7 +2397,7 @@
       },
       {
         "player_key": "uid:qvjdh3535kb2bl3vgfnm",
-        "name": "envy",
+        "name": "かすわれ",
         "name_at_record": "†にーかす†",
         "rank": 5,
         "rank_at_record": 5,
@@ -2547,7 +2547,7 @@
       },
       {
         "player_key": "uid:a27bxbbonesl2lglvnmm",
-        "name": "Tidal Hour",
+        "name": "きっとらいせはもっと",
         "name_at_record": "りお",
         "rank": 20,
         "rank_at_record": 20,
@@ -3447,7 +3447,7 @@
       },
       {
         "player_key": "uid:autmh33t4kj6k7kmonmm",
-        "name": "みずいろ",
+        "name": "フィローネ",
         "name_at_record": "みず~",
         "rank": 4,
         "rank_at_record": 4,
@@ -3642,7 +3642,7 @@
       },
       {
         "player_key": "uid:awksb72jhu3narrianmm",
-        "name": "ぺつ",
+        "name": "ぶー",
         "name_at_record": "まめた",
         "rank": 19,
         "rank_at_record": 19,
@@ -9132,7 +9132,7 @@
       },
       {
         "player_key": "uid:a4t3dimaoprqcqvianmm",
-        "name": "96TVchVT",
+        "name": "あたまのわるいひと",
         "name_at_record": "96TVchVT",
         "rank": 14,
         "rank_at_record": 14,
@@ -9852,7 +9852,7 @@
       },
       {
         "player_key": "uid:atn4kldyq7y5tquiqnmm",
-        "name": "ぐると",
+        "name": "☆.",
         "name_at_record": "ぐると",
         "rank": 52,
         "rank_at_record": 52,
@@ -11712,7 +11712,7 @@
       },
       {
         "player_key": "uid:adh6i4kdafo5ze2hanmm",
-        "name": "something",
+        "name": "PatMen",
         "name_at_record": "こばやし　たけひろ",
         "rank": 51,
         "rank_at_record": 51,
@@ -13767,7 +13767,7 @@
       },
       {
         "player_key": "uid:q37476nhst35rimeonmm",
-        "name": "うのくろつち",
+        "name": "Petrichor",
         "name_at_record": "ドライビングきもち",
         "rank": 15,
         "rank_at_record": 15,
@@ -19902,7 +19902,7 @@
       },
       {
         "player_key": "uid:ajkllvdhwcwivbthanmm",
-        "name": "ばーけつばけつ",
+        "name": "tani!",
         "name_at_record": "たに！",
         "rank": 113,
         "rank_at_record": 113,
@@ -22514,7 +22514,7 @@
   },
   "rules": {
     "splatzones": {
-      "total_players": 17759,
+      "total_players": 17762,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -24033,7 +24033,7 @@
         },
         {
           "player_key": "uid:qvjdh3535kb2bl3vgfnm",
-          "name": "envy",
+          "name": "かすわれ",
           "name_at_record": "†にーかす†",
           "rank": 5,
           "rank_at_record": 5,
@@ -24138,7 +24138,7 @@
         },
         {
           "player_key": "uid:a27bxbbonesl2lglvnmm",
-          "name": "Tidal Hour",
+          "name": "きっとらいせはもっと",
           "name_at_record": "りお",
           "rank": 20,
           "rank_at_record": 20,
@@ -24858,7 +24858,7 @@
         },
         {
           "player_key": "uid:awksb72jhu3narrianmm",
-          "name": "ぺつ",
+          "name": "ぶー",
           "name_at_record": "まめた",
           "rank": 19,
           "rank_at_record": 19,
@@ -29283,7 +29283,7 @@
         },
         {
           "player_key": "uid:atn4kldyq7y5tquiqnmm",
-          "name": "ぐると",
+          "name": "☆.",
           "name_at_record": "ぐると",
           "rank": 52,
           "rank_at_record": 52,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20334,
+      "total_players": 20344,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -31043,7 +31043,7 @@
         },
         {
           "player_key": "uid:avh2357se6tlk7mbpnmm",
-          "name": "りちうむいおん",
+          "name": "しめんそか",
           "name_at_record": "don't know",
           "rank": 4,
           "rank_at_record": 4,
@@ -31613,7 +31613,7 @@
         },
         {
           "player_key": "uid:a27bxbbonesl2lglvnmm",
-          "name": "Tidal Hour",
+          "name": "きっとらいせはもっと",
           "name_at_record": "Loveit?",
           "rank": 8,
           "rank_at_record": 8,
@@ -33968,7 +33968,7 @@
         },
         {
           "player_key": "uid:qvjdh3535kb2bl3vgfnm",
-          "name": "envy",
+          "name": "かすわれ",
           "name_at_record": "rzxmq",
           "rank": 19,
           "rank_at_record": 19,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20344,
+      "total_players": 20352,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -39313,7 +39313,7 @@
         },
         {
           "player_key": "uid:a27bxbbonesl2lglvnmm",
-          "name": "Tidal Hour",
+          "name": "きっとらいせはもっと",
           "name_at_record": "mesmerizer",
           "rank": 14,
           "rank_at_record": 14,
@@ -39913,7 +39913,7 @@
         },
         {
           "player_key": "uid:a4t3dimaoprqcqvianmm",
-          "name": "96TVchVT",
+          "name": "あたまのわるいひと",
           "name_at_record": "96TVchVT",
           "rank": 14,
           "rank_at_record": 14,
@@ -41458,7 +41458,7 @@
         },
         {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "みずいろ",
+          "name": "フィローネ",
           "name_at_record": "みず~",
           "rank": 26,
           "rank_at_record": 26,
@@ -41908,7 +41908,7 @@
         },
         {
           "player_key": "uid:qvjdh3535kb2bl3vgfnm",
-          "name": "envy",
+          "name": "かすわれ",
           "name_at_record": "†にーかす†",
           "rank": 20,
           "rank_at_record": 20,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 20993,
+      "total_players": 21001,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45513,7 +45513,7 @@
         },
         {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "みずいろ",
+          "name": "フィローネ",
           "name_at_record": "みず~",
           "rank": 4,
           "rank_at_record": 4,
@@ -46593,7 +46593,7 @@
         },
         {
           "player_key": "uid:a27bxbbonesl2lglvnmm",
-          "name": "Tidal Hour",
+          "name": "きっとらいせはもっと",
           "name_at_record": "mesmerizer",
           "rank": 14,
           "rank_at_record": 14,
@@ -48513,7 +48513,7 @@
         },
         {
           "player_key": "uid:a4t3dimaoprqcqvianmm",
-          "name": "96TVchVT",
+          "name": "あたまのわるいひと",
           "name_at_record": "いわのおもさあんしん",
           "rank": 21,
           "rank_at_record": 21,
@@ -49218,7 +49218,7 @@
         },
         {
           "player_key": "uid:qvjdh3535kb2bl3vgfnm",
-          "name": "envy",
+          "name": "かすわれ",
           "name_at_record": "envy",
           "rank": 21,
           "rank_at_record": 21,
@@ -51918,7 +51918,7 @@
         },
         {
           "player_key": "uid:ar5yzjgngjbbmrszakqm",
-          "name": "WANTCHU",
+          "name": "かみさまのダンス",
           "name_at_record": "ふうれん",
           "rank": 26,
           "rank_at_record": 26,
@@ -52536,7 +52536,7 @@
   },
   "stats": {
     "archive_files": 8320,
-    "valid_records": 18421710,
+    "valid_records": 18435511,
     "records_skipped_without_player_key": 0
   }
 }
