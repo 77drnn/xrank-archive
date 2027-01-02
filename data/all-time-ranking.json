@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T22:44:15Z",
+  "generated_at": "2027-01-02T03:25:19Z",
   "source": "splatoon3.ink P-season public archive-history",
   "identity_policy": "Exact player_key only; no fallback to 4-digit player ID, name, or nameId.",
   "limits": {
@@ -8,7 +8,7 @@
     "per_rule": 500
   },
   "overall": {
-    "total_players": 40236,
+    "total_players": 40242,
     "players": [
       {
         "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -402,7 +402,7 @@
       },
       {
         "player_key": "uid:al5u652wr46c2hyfonmm",
-        "name": "　　ニースパ",
+        "name": "ハムスター",
         "name_at_record": "ニースパ！",
         "rank": 2,
         "rank_at_record": 2,
@@ -2367,7 +2367,7 @@
       },
       {
         "player_key": "uid:qvkp3z2uqf4krethanmm",
-        "name": "VENM",
+        "name": "くろくろ",
         "name_at_record": "SLTzexyやばい",
         "rank": 9,
         "rank_at_record": 9,
@@ -2652,7 +2652,7 @@
       },
       {
         "player_key": "uid:ad4vwrenb3fdjl6wkqpm",
-        "name": "あやたかのみたい",
+        "name": "ちゃばしら",
         "name_at_record": "あやたかのみたい",
         "rank": 16,
         "rank_at_record": 16,
@@ -3447,7 +3447,7 @@
       },
       {
         "player_key": "uid:autmh33t4kj6k7kmonmm",
-        "name": "フィローネ",
+        "name": "みずいろ",
         "name_at_record": "みず~",
         "rank": 4,
         "rank_at_record": 4,
@@ -5337,7 +5337,7 @@
       },
       {
         "player_key": "uid:q6ll6fqplcu3qt4npnmm",
-        "name": "うごきにくいです",
+        "name": "↓はたらいてください",
         "name_at_record": "を",
         "rank": 19,
         "rank_at_record": 19,
@@ -10167,7 +10167,7 @@
       },
       {
         "player_key": "uid:qer7l72e4gcoe5uuteqm",
-        "name": "しょうたにおうへい",
+        "name": "プニッツ",
         "name_at_record": "ヨウそ",
         "rank": 78,
         "rank_at_record": 78,
@@ -10617,7 +10617,7 @@
       },
       {
         "player_key": "uid:a4mxwbbonesl2tfeknmm",
-        "name": "Odd",
+        "name": "тюлень",
         "name_at_record": "emu",
         "rank": 10,
         "rank_at_record": 10,
@@ -10917,7 +10917,7 @@
       },
       {
         "player_key": "uid:qwogypsazn3uicwdqnmm",
-        "name": "はにかみショート",
+        "name": "みるにぎり",
         "name_at_record": "メラゾーマ",
         "rank": 52,
         "rank_at_record": 52,
@@ -12357,7 +12357,7 @@
       },
       {
         "player_key": "uid:q6yioyyieljlmqvkanmm",
-        "name": "kizuru",
+        "name": "ってかんじ",
         "name_at_record": "Fearless",
         "rank": 83,
         "rank_at_record": 83,
@@ -13092,7 +13092,7 @@
       },
       {
         "player_key": "uid:amhi4bjpxuvul27obwom",
-        "name": "らみち　ふぁば",
+        "name": "ジンジャーアイランド",
         "name_at_record": "Surges",
         "rank": 19,
         "rank_at_record": 19,
@@ -15462,7 +15462,7 @@
       },
       {
         "player_key": "uid:afnxipxt57ytviv6aomm",
-        "name": "ヒーローシューター",
+        "name": "あおくかけろ！",
         "name_at_record": "デロスサントス",
         "rank": 24,
         "rank_at_record": 24,
@@ -18522,7 +18522,7 @@
       },
       {
         "player_key": "uid:acvfuile7evjr2gu573m",
-        "name": "仝ヵ",
+        "name": "てんにちかう",
         "name_at_record": "★µ★",
         "rank": 30,
         "rank_at_record": 30,
@@ -19242,7 +19242,7 @@
       },
       {
         "player_key": "uid:aofepa6u6is5daqo5tom",
-        "name": "さぽーにゃ",
+        "name": "あけおめぽーにゃ！",
         "name_at_record": "さぽーにゃ",
         "rank": 18,
         "rank_at_record": 18,
@@ -19958,6 +19958,21 @@
         "season": "p-6",
         "at": "2024-02-29T11:21:25Z",
         "date": "2024-02-29",
+        "source": "archive"
+      },
+      {
+        "player_key": "uid:q2fhggff4m5csksjtjhn",
+        "name": "mk",
+        "name_at_record": "mk",
+        "rank": 12,
+        "rank_at_record": 12,
+        "x_power": 3214.8,
+        "weapon": "Rapid Blaster Pro Deco",
+        "name_id": "1113",
+        "rule": "splatzones",
+        "season": "p-18",
+        "at": "2027-01-01T10:22:04Z",
+        "date": "2027-01-01",
         "source": "archive"
       },
       {
@@ -22092,7 +22107,7 @@
       },
       {
         "player_key": "uid:q4ngj2wdok3y56p4domm",
-        "name": "たのぷれ",
+        "name": "もちぶきありません",
         "name_at_record": "  Lol",
         "rank": 88,
         "rank_at_record": 88,
@@ -22494,27 +22509,12 @@
         "at": "2024-05-26T14:21:33Z",
         "date": "2024-05-26",
         "source": "archive"
-      },
-      {
-        "player_key": "uid:quhjcweit4ifisja7cpm",
-        "name": "Galge",
-        "name_at_record": "ぷらいまり",
-        "rank": 200,
-        "rank_at_record": 200,
-        "x_power": 3201.3,
-        "weapon": "Ballpoint Splatling",
-        "name_id": "7623",
-        "rule": "splatzones",
-        "season": "p-7",
-        "at": "2024-05-31T13:21:27Z",
-        "date": "2024-05-31",
-        "source": "archive"
       }
     ]
   },
   "rules": {
     "splatzones": {
-      "total_players": 17770,
+      "total_players": 17772,
       "players": [
         {
           "player_key": "uid:qtgromwwot2cvq5hanmm",
@@ -22983,7 +22983,7 @@
         },
         {
           "player_key": "uid:al5u652wr46c2hyfonmm",
-          "name": "　　ニースパ",
+          "name": "ハムスター",
           "name_at_record": "ニートスパッタリー",
           "rank": 3,
           "rank_at_record": 3,
@@ -23988,7 +23988,7 @@
         },
         {
           "player_key": "uid:qvkp3z2uqf4krethanmm",
-          "name": "VENM",
+          "name": "くろくろ",
           "name_at_record": "SLTzexyやばい",
           "rank": 9,
           "rank_at_record": 9,
@@ -26013,7 +26013,7 @@
         },
         {
           "player_key": "uid:q6ll6fqplcu3qt4npnmm",
-          "name": "うごきにくいです",
+          "name": "↓はたらいてください",
           "name_at_record": "を",
           "rank": 19,
           "rank_at_record": 19,
@@ -29538,7 +29538,7 @@
         },
         {
           "player_key": "uid:qer7l72e4gcoe5uuteqm",
-          "name": "しょうたにおうへい",
+          "name": "プニッツ",
           "name_at_record": "ヨウそ",
           "rank": 78,
           "rank_at_record": 78,
@@ -30019,7 +30019,7 @@
       ]
     },
     "towercontrol": {
-      "total_players": 20348,
+      "total_players": 20351,
       "players": [
         {
           "player_key": "uid:qiaupcadcx77rotcknmm",
@@ -30308,7 +30308,7 @@
         },
         {
           "player_key": "uid:al5u652wr46c2hyfonmm",
-          "name": "　　ニースパ",
+          "name": "ハムスター",
           "name_at_record": "　　ニースパ",
           "rank": 3,
           "rank_at_record": 3,
@@ -31103,7 +31103,7 @@
         },
         {
           "player_key": "uid:ad4vwrenb3fdjl6wkqpm",
-          "name": "あやたかのみたい",
+          "name": "ちゃばしら",
           "name_at_record": "あやたかのみたい",
           "rank": 16,
           "rank_at_record": 16,
@@ -31223,7 +31223,7 @@
         },
         {
           "player_key": "uid:qvkp3z2uqf4krethanmm",
-          "name": "VENM",
+          "name": "くろくろ",
           "name_at_record": "しろしろ",
           "rank": 12,
           "rank_at_record": 12,
@@ -33008,7 +33008,7 @@
         },
         {
           "player_key": "uid:q6ll6fqplcu3qt4npnmm",
-          "name": "うごきにくいです",
+          "name": "↓はたらいてください",
           "name_at_record": "カバーくるなじゃま",
           "rank": 27,
           "rank_at_record": 27,
@@ -33578,7 +33578,7 @@
         },
         {
           "player_key": "uid:qwogypsazn3uicwdqnmm",
-          "name": "はにかみショート",
+          "name": "みるにぎり",
           "name_at_record": "まいか",
           "rank": 22,
           "rank_at_record": 22,
@@ -33908,7 +33908,7 @@
         },
         {
           "player_key": "uid:amhi4bjpxuvul27obwom",
-          "name": "らみち　ふぁば",
+          "name": "ジンジャーアイランド",
           "name_at_record": "Surges",
           "rank": 19,
           "rank_at_record": 19,
@@ -34988,7 +34988,7 @@
         },
         {
           "player_key": "uid:afnxipxt57ytviv6aomm",
-          "name": "ヒーローシューター",
+          "name": "あおくかけろ！",
           "name_at_record": "overcome*♭",
           "rank": 10,
           "rank_at_record": 10,
@@ -37524,7 +37524,7 @@
       ]
     },
     "rainmaker": {
-      "total_players": 20360,
+      "total_players": 20366,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -37663,7 +37663,7 @@
         },
         {
           "player_key": "uid:al5u652wr46c2hyfonmm",
-          "name": "　　ニースパ",
+          "name": "ハムスター",
           "name_at_record": "ニースパ！",
           "rank": 2,
           "rank_at_record": 2,
@@ -38803,7 +38803,7 @@
         },
         {
           "player_key": "uid:ad4vwrenb3fdjl6wkqpm",
-          "name": "あやたかのみたい",
+          "name": "ちゃばしら",
           "name_at_record": "GREEN DAY",
           "rank": 10,
           "rank_at_record": 10,
@@ -39508,7 +39508,7 @@
         },
         {
           "player_key": "uid:q6ll6fqplcu3qt4npnmm",
-          "name": "うごきにくいです",
+          "name": "↓はたらいてください",
           "name_at_record": "カバーくるなじゃま",
           "rank": 21,
           "rank_at_record": 21,
@@ -40258,7 +40258,7 @@
         },
         {
           "player_key": "uid:a4mxwbbonesl2tfeknmm",
-          "name": "Odd",
+          "name": "тюлень",
           "name_at_record": "emu",
           "rank": 10,
           "rank_at_record": 10,
@@ -41458,7 +41458,7 @@
         },
         {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "フィローネ",
+          "name": "みずいろ",
           "name_at_record": "みず~",
           "rank": 26,
           "rank_at_record": 26,
@@ -41518,7 +41518,7 @@
         },
         {
           "player_key": "uid:afnxipxt57ytviv6aomm",
-          "name": "ヒーローシューター",
+          "name": "あおくかけろ！",
           "name_at_record": "デロスサントス",
           "rank": 24,
           "rank_at_record": 24,
@@ -42178,7 +42178,7 @@
         },
         {
           "player_key": "uid:acvfuile7evjr2gu573m",
-          "name": "仝ヵ",
+          "name": "てんにちかう",
           "name_at_record": "★µ★",
           "rank": 30,
           "rank_at_record": 30,
@@ -45029,7 +45029,7 @@
       ]
     },
     "clamblitz": {
-      "total_players": 21007,
+      "total_players": 21011,
       "players": [
         {
           "player_key": "uid:aqzwgam6r5acpcwhanmm",
@@ -45513,7 +45513,7 @@
         },
         {
           "player_key": "uid:autmh33t4kj6k7kmonmm",
-          "name": "フィローネ",
+          "name": "みずいろ",
           "name_at_record": "みず~",
           "rank": 4,
           "rank_at_record": 4,
@@ -46143,7 +46143,7 @@
         },
         {
           "player_key": "uid:q6ll6fqplcu3qt4npnmm",
-          "name": "うごきにくいです",
+          "name": "↓はたらいてください",
           "name_at_record": "おれのパージだよ？？",
           "rank": 9,
           "rank_at_record": 9,
@@ -46638,7 +46638,7 @@
         },
         {
           "player_key": "uid:al5u652wr46c2hyfonmm",
-          "name": "　　ニースパ",
+          "name": "ハムスター",
           "name_at_record": "ニースパ",
           "rank": 12,
           "rank_at_record": 12,
@@ -48258,7 +48258,7 @@
         },
         {
           "player_key": "uid:ad4vwrenb3fdjl6wkqpm",
-          "name": "あやたかのみたい",
+          "name": "ちゃばしら",
           "name_at_record": "GREEN DAY",
           "rank": 17,
           "rank_at_record": 17,
@@ -48303,7 +48303,7 @@
         },
         {
           "player_key": "uid:aofepa6u6is5daqo5tom",
-          "name": "さぽーにゃ",
+          "name": "あけおめぽーにゃ！",
           "name_at_record": "さぽーにゃ",
           "rank": 18,
           "rank_at_record": 18,
@@ -48663,7 +48663,7 @@
         },
         {
           "player_key": "uid:acvfuile7evjr2gu573m",
-          "name": "仝ヵ",
+          "name": "てんにちかう",
           "name_at_record": "あ",
           "rank": 26,
           "rank_at_record": 26,
@@ -49623,7 +49623,7 @@
         },
         {
           "player_key": "uid:qvkp3z2uqf4krethanmm",
-          "name": "VENM",
+          "name": "くろくろ",
           "name_at_record": "しろしろ",
           "rank": 30,
           "rank_at_record": 30,
@@ -49713,7 +49713,7 @@
         },
         {
           "player_key": "uid:qwogypsazn3uicwdqnmm",
-          "name": "はにかみショート",
+          "name": "みるにぎり",
           "name_at_record": "きあら",
           "rank": 25,
           "rank_at_record": 25,
@@ -51332,6 +51332,21 @@
           "source": "archive"
         },
         {
+          "player_key": "uid:adwbd6m4kmdrpr6iqnmm",
+          "name": "いつまでも",
+          "name_at_record": "いつまでも",
+          "rank": 8,
+          "rank_at_record": 8,
+          "x_power": 3130.8,
+          "weapon": "Rapid Blaster",
+          "name_id": "9829",
+          "rule": "clamblitz",
+          "season": "p-18",
+          "at": "2027-01-01T14:22:21Z",
+          "date": "2027-01-01",
+          "source": "archive"
+        },
+        {
           "player_key": "uid:qvzt6ow2gjxukkvfpnmm",
           "name": "こうねんきひみこ",
           "name_at_record": "こうねんきひみこ",
@@ -52262,21 +52277,6 @@
           "source": "archive"
         },
         {
-          "player_key": "uid:adwbd6m4kmdrpr6iqnmm",
-          "name": "いつまでも",
-          "name_at_record": "りな youtube",
-          "rank": 55,
-          "rank_at_record": 55,
-          "x_power": 3120.1,
-          "weapon": "Foil Squeezer",
-          "name_id": "6239",
-          "rule": "clamblitz",
-          "season": "p-7",
-          "at": "2024-05-28T15:21:42Z",
-          "date": "2024-05-28",
-          "source": "archive"
-        },
-        {
           "player_key": "uid:q6agmzqax7eqdlrf6c3m",
           "name": "ドーンだyo！！",
           "name_at_record": "ドーンだyo！！",
@@ -52535,8 +52535,8 @@
     }
   },
   "stats": {
-    "archive_files": 8320,
-    "valid_records": 18449056,
+    "archive_files": 8448,
+    "valid_records": 18461526,
     "records_skipped_without_player_key": 0
   }
 }
